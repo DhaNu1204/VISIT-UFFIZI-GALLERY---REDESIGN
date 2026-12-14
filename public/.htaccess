@@ -6,9 +6,18 @@
 RewriteEngine On
 
 # ========================================
-# WWW TO NON-WWW REDIRECT (Optional)
+# CANONICAL REDIRECTS - one 301 to https://visituffizi.com/
+# Each target is absolute, so www and root are fixed in the same hop.
+# (http -> https is forced by Hostinger before this file runs.)
 # ========================================
-RewriteCond %{HTTP_HOST} ^www\.visituffizi\.com [NC]
+# Bare root, either host -> /en/
+RewriteRule ^$ https://visituffizi.com/en/ [L,R=301]
+
+# Locale root without trailing slash, either host -> with slash
+RewriteRule ^(en|it|de|fr|es)$ https://visituffizi.com/$1/ [L,R=301]
+
+# www -> non-www, same path (host matched by name)
+RewriteCond %{HTTP_HOST} ^www\.visituffizi\.com$ [NC]
 RewriteRule ^(.*)$ https://visituffizi.com/$1 [L,R=301]
 
 # ========================================
@@ -76,11 +85,6 @@ RedirectMatch 301 ^/it/dante-alighieri/?$ /it/artists/dante-alighieri/
 RedirectMatch 301 ^/it/piero-della-francesca/?$ /it/artists/piero-della-francesca/
 RedirectMatch 301 ^/it/filippo-brunelleschi-biography-artwork/?$ /it/artists/filippo-brunelleschi/
 RedirectMatch 301 ^/it/caravaggio/?$ /it/artists/caravaggio/
-
-# ========================================
-# ROOT REDIRECT TO ENGLISH
-# ========================================
-RedirectMatch 301 ^/?$ /en/
 
 # ========================================
 # SERVE STATIC FILES
