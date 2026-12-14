@@ -10,6 +10,11 @@
  *  - Google Analytics 4: loaded only when the CMP reports analytics_storage =
  *    GRANTED (requires "Enable consent mode for analytics purposes" in the
  *    AdSense European regulations message settings).
+ *  - Microsoft Clarity: same rule as Google Analytics (analytics consent).
+ *    After loading, Clarity is told the choice with its Consent API v2
+ *    (analytics_Storage granted, ad_Storage always denied: the site does not
+ *    use Microsoft Advertising). On withdrawal it is told "denied" and its
+ *    first-party cookies are deleted.
  *  - GetYourGuide widgets/script: loaded only when the visitor has given
  *    publisher consent for TCF purpose 1 (store and/or access information on a
  *    device). Requires the message to ask consent "for the use of data by your
@@ -29,6 +34,8 @@
 export const ALLOW_WHEN_CMP_NOT_APPLICABLE = false;
 
 export const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+/** Microsoft Clarity project for visituffizi.com. Loaded only with analytics consent. */
+export const CLARITY_PROJECT_ID = "zt4w1pzge3";
 export const GYG_PARTNER_ID = "Z35Q282";
 export const GYG_SCRIPT_SRC =
   "https://widget.getyourguide.com/dist/pa.umd.production.min.js";
@@ -42,6 +49,7 @@ type VUWindow = Window & {
   __tcfapi?: (...args: any[]) => void;
   dataLayer?: unknown[];
   gtag?: (...args: unknown[]) => void;
+  clarity?: any;
   __vuAnalyticsOn?: boolean;
   __vuGygAllowed?: boolean;
 };
@@ -72,12 +80,25 @@ export function loadGygScript() {
   appendScript(GYG_SCRIPT_SRC, { "data-gyg-partner-id": GYG_PARTNER_ID });
 }
 
+function loadClarity(w: VUWindow) {
+  w.clarity =
+    w.clarity ||
+    function (...args: unknown[]) {
+      (w.clarity.q = w.clarity.q || []).push(args);
+    };
+  appendScript(`https://www.clarity.ms/tag/${CLARITY_PROJECT_ID}`);
+  w.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
+}
+
 function deleteAnalyticsCookies() {
   const host = location.hostname;
   document.cookie
     .split(";")
     .map((c) => c.split("=")[0].trim())
-    .filter((n) => n === "_ga" || n.startsWith("_ga_"))
+    .filter(
+      (n) =>
+        n === "_ga" || n.startsWith("_ga_") || n === "_clck" || n === "_clsk"
+    )
     .forEach((n) => {
       for (const d of ["", host, "." + host]) {
         document.cookie = `${n}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/;${d ? ` domain=${d};` : ""}`;
@@ -103,7 +124,7 @@ export function startConsentHandling() {
   w.googlefc = w.googlefc || {};
   w.googlefc.callbackQueue = w.googlefc.callbackQueue || [];
 
-  let gaLoaded = false;
+  let analyticsLoaded = false;
 
   const evaluateAnalytics = () => {
     let allowed = false;
@@ -119,19 +140,23 @@ export function startConsentHandling() {
       allowed = false;
     }
 
-    if (allowed && !gaLoaded && GA_MEASUREMENT_ID) {
-      gaLoaded = true;
+    if (allowed && !analyticsLoaded) {
+      analyticsLoaded = true;
       w.__vuAnalyticsOn = true;
-      appendScript(
-        `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`
-      );
-      w.gtag?.("consent", "update", { analytics_storage: "granted" });
-      w.gtag?.("js", new Date());
-      w.gtag?.("config", GA_MEASUREMENT_ID);
-    } else if (!allowed && gaLoaded) {
-      // Consent withdrawn: stop Analytics and remove its cookies.
+      if (GA_MEASUREMENT_ID) {
+        appendScript(
+          `https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`
+        );
+        w.gtag?.("consent", "update", { analytics_storage: "granted" });
+        w.gtag?.("js", new Date());
+        w.gtag?.("config", GA_MEASUREMENT_ID);
+      }
+      loadClarity(w);
+    } else if (!allowed && analyticsLoaded) {
+      // Consent withdrawn: stop Analytics and Clarity and remove their cookies.
       w.__vuAnalyticsOn = false;
       w.gtag?.("consent", "update", { analytics_storage: "denied" });
+      w.clarity?.("consentv2", { ad_Storage: "denied", analytics_Storage: "denied" });
       deleteAnalyticsCookies();
       reloadOnce();
     }

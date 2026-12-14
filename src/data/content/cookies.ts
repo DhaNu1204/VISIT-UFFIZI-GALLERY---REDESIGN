@@ -48,9 +48,9 @@ const en: CookiesContent = {
       "title": "3. How you choose, change or withdraw consent",
       "paragraphs": [
         "When you first visit from the EEA, the UK or Switzerland, a consent message from Google appears. Google's consent platform is certified by Google and works with the IAB Transparency and Consent Framework (TCF).",
-        "You can accept, refuse, or choose by purpose and by partner in the message's options. Refusing is as easy as accepting. Until you choose, and if you refuse or close the message, we do not load Google Analytics, advertising cookies or the GetYourGuide widgets.",
-        "You can change or withdraw your choice at any time with the \"Privacy & cookie settings\" link at the bottom of every page. When you withdraw consent to analytics, the Google Analytics cookies on this site are deleted. Withdrawing consent does not affect processing that took place before.",
-        "If you visit from outside the EEA, the UK and Switzerland, Google does not show the consent message. In that case we do not load Google Analytics or the GetYourGuide widgets."
+        "You can accept, refuse, or choose by purpose and by partner in the message's options. Refusing is as easy as accepting. Until you choose, and if you refuse or close the message, we do not load Google Analytics, Microsoft Clarity, advertising cookies or the GetYourGuide widgets.",
+        "You can change or withdraw your choice at any time with the \"Privacy & cookie settings\" link at the bottom of every page. When you withdraw consent to analytics, the Google Analytics and Microsoft Clarity cookies on this site are deleted. Withdrawing consent does not affect processing that took place before.",
+        "If you visit from outside the EEA, the UK and Switzerland, Google does not show the consent message. In that case we do not load Google Analytics, Microsoft Clarity or the GetYourGuide widgets."
       ]
     },
     {
@@ -129,9 +129,10 @@ const en: CookiesContent = {
       }
     },
     {
-      "title": "6. Analytics cookies: Google Analytics 4 (only with consent)",
+      "title": "6. Analytics cookies: Google Analytics 4 and Microsoft Clarity (only with consent)",
       "paragraphs": [
-        "We use Google Analytics 4 to see which pages are read and how visitors find the site, in aggregated statistics. Google acts as our data processor for this service. Google Analytics is loaded only after you consent to analytics. According to Google, Google Analytics 4 does not log or store IP addresses."
+        "We use Google Analytics 4 to see which pages are read and how visitors find the site, in aggregated statistics. Google acts as our data processor for this service. Google Analytics is loaded only after you consent to analytics. According to Google, Google Analytics 4 does not log or store IP addresses.",
+        "We also use Microsoft Clarity, also only after you consent to analytics. Clarity records how pages are used (clicks, scrolling, mouse movements and pages viewed) as session recordings and heatmaps, so that we can find pages that are hard to use. Text on the page and text you type are masked. Microsoft Corporation acts as an independent controller for Clarity data and may also use it for its own purposes, including advertising, as described in the Microsoft Privacy Statement (https://privacy.microsoft.com/privacystatement). Clarity is told that advertising storage is refused. When you withdraw consent, Clarity is told and its cookies on this site are deleted."
       ],
       "table": {
         "headers": [
@@ -152,6 +153,36 @@ const en: CookiesContent = {
             "Google Analytics",
             "Keeps the session state for this site's Analytics property",
             "2 years"
+          ],
+          [
+            "_clck",
+            "Microsoft Clarity (first-party)",
+            "Keeps the Clarity user ID and preferences for this site",
+            "Set by Microsoft"
+          ],
+          [
+            "_clsk",
+            "Microsoft Clarity (first-party)",
+            "Links the pages viewed in one visit into one recording",
+            "Set by Microsoft"
+          ],
+          [
+            "CLID",
+            "Microsoft (third-party)",
+            "Records the first time Clarity saw this browser on any site using Clarity",
+            "Set by Microsoft"
+          ],
+          [
+            "MUID",
+            "Microsoft (third-party)",
+            "Identifies browsers across Microsoft sites; used by Microsoft for advertising, site analytics and operations",
+            "Set by Microsoft"
+          ],
+          [
+            "ANONCHK, MR, SM",
+            "Microsoft (third-party)",
+            "Technical cookies Microsoft uses to manage and synchronise MUID",
+            "Set by Microsoft"
           ]
         ]
       }
@@ -216,9 +247,9 @@ const it: CookiesContent = {
       "title": "3. Come scegliere, modificare o revocare il consenso",
       "paragraphs": [
         "Alla prima visita dallo Spazio economico europeo, dal Regno Unito o dalla Svizzera compare un messaggio di consenso di Google. La piattaforma di consenso di Google è certificata da Google e utilizza l'IAB Transparency and Consent Framework (TCF).",
-        "Puoi accettare, rifiutare oppure scegliere per finalità e per fornitore nelle opzioni del messaggio. Rifiutare è facile quanto accettare. Finché non scegli, e se rifiuti o chiudi il messaggio, non carichiamo Google Analytics, cookie pubblicitari né i widget di GetYourGuide.",
-        "Puoi modificare o revocare la scelta in qualsiasi momento con il link \"Impostazioni privacy e cookie\" in fondo a ogni pagina. Se revochi il consenso alle statistiche, i cookie di Google Analytics su questo sito vengono cancellati. La revoca non pregiudica il trattamento svolto in precedenza.",
-        "Se visiti il sito da fuori SEE, Regno Unito e Svizzera, Google non mostra il messaggio di consenso. In quel caso non carichiamo Google Analytics né i widget di GetYourGuide."
+        "Puoi accettare, rifiutare oppure scegliere per finalità e per fornitore nelle opzioni del messaggio. Rifiutare è facile quanto accettare. Finché non scegli, e se rifiuti o chiudi il messaggio, non carichiamo Google Analytics, Microsoft Clarity, cookie pubblicitari né i widget di GetYourGuide.",
+        "Puoi modificare o revocare la scelta in qualsiasi momento con il link \"Impostazioni privacy e cookie\" in fondo a ogni pagina. Se revochi il consenso alle statistiche, i cookie di Google Analytics e Microsoft Clarity su questo sito vengono cancellati. La revoca non pregiudica il trattamento svolto in precedenza.",
+        "Se visiti il sito da fuori SEE, Regno Unito e Svizzera, Google non mostra il messaggio di consenso. In quel caso non carichiamo Google Analytics, Microsoft Clarity né i widget di GetYourGuide."
       ]
     },
     {
@@ -297,9 +328,10 @@ const it: CookiesContent = {
       }
     },
     {
-      "title": "6. Cookie statistici: Google Analytics 4 (solo con consenso)",
+      "title": "6. Cookie statistici: Google Analytics 4 e Microsoft Clarity (solo con consenso)",
       "paragraphs": [
-        "Usiamo Google Analytics 4 per capire, in forma statistica aggregata, quali pagine vengono lette e come i visitatori arrivano al sito. Per questo servizio Google agisce come nostro responsabile del trattamento. Google Analytics viene caricato solo dopo il tuo consenso alle statistiche. Secondo Google, Google Analytics 4 non registra né conserva gli indirizzi IP."
+        "Usiamo Google Analytics 4 per capire, in forma statistica aggregata, quali pagine vengono lette e come i visitatori arrivano al sito. Per questo servizio Google agisce come nostro responsabile del trattamento. Google Analytics viene caricato solo dopo il tuo consenso alle statistiche. Secondo Google, Google Analytics 4 non registra né conserva gli indirizzi IP.",
+        "Usiamo anche Microsoft Clarity, anch'esso solo dopo il tuo consenso alle statistiche. Clarity registra come vengono usate le pagine (clic, scorrimento, movimenti del mouse e pagine viste) sotto forma di registrazioni di sessione e mappe di calore, per capire quali pagine sono difficili da usare. I testi della pagina e quelli che digiti vengono mascherati. Microsoft Corporation agisce come titolare autonomo per i dati di Clarity e può usarli anche per scopi propri, inclusa la pubblicità, come descritto nell'Informativa sulla privacy di Microsoft (https://privacy.microsoft.com/privacystatement). A Clarity viene comunicato che la memorizzazione per la pubblicità è rifiutata. Se revochi il consenso, Clarity viene informato e i suoi cookie su questo sito vengono cancellati."
       ],
       "table": {
         "headers": [
@@ -320,6 +352,36 @@ const it: CookiesContent = {
             "Google Analytics",
             "Mantiene lo stato della sessione per la proprietà Analytics di questo sito",
             "2 anni"
+          ],
+          [
+            "_clck",
+            "Microsoft Clarity (prima parte)",
+            "Conserva l'ID utente Clarity e le preferenze per questo sito",
+            "Stabilita da Microsoft"
+          ],
+          [
+            "_clsk",
+            "Microsoft Clarity (prima parte)",
+            "Collega le pagine viste in una visita in un'unica registrazione",
+            "Stabilita da Microsoft"
+          ],
+          [
+            "CLID",
+            "Microsoft (terza parte)",
+            "Registra la prima volta che Clarity ha visto questo browser su un sito che usa Clarity",
+            "Stabilita da Microsoft"
+          ],
+          [
+            "MUID",
+            "Microsoft (terza parte)",
+            "Identifica i browser sui siti Microsoft; usato da Microsoft per pubblicità, statistiche e funzionamento",
+            "Stabilita da Microsoft"
+          ],
+          [
+            "ANONCHK, MR, SM",
+            "Microsoft (terza parte)",
+            "Cookie tecnici usati da Microsoft per gestire e sincronizzare MUID",
+            "Stabilita da Microsoft"
           ]
         ]
       }
@@ -384,9 +446,9 @@ const de: CookiesContent = {
       "title": "3. So treffen, ändern oder widerrufen Sie Ihre Entscheidung",
       "paragraphs": [
         "Beim ersten Besuch aus dem EWR, dem Vereinigten Königreich oder der Schweiz erscheint eine Einwilligungsmeldung von Google. Googles Einwilligungsplattform ist von Google zertifiziert und nutzt das IAB Transparency and Consent Framework (TCF).",
-        "Sie können zustimmen, ablehnen oder in den Optionen der Meldung nach Zweck und Anbieter auswählen. Ablehnen ist so einfach wie Zustimmen. Solange Sie nicht entschieden haben, und wenn Sie ablehnen oder die Meldung schließen, laden wir weder Google Analytics noch Werbe-Cookies noch die GetYourGuide-Widgets.",
-        "Sie können Ihre Entscheidung jederzeit über den Link \"Datenschutz- und Cookie-Einstellungen\" unten auf jeder Seite ändern oder widerrufen. Wenn Sie die Einwilligung zur Statistik widerrufen, werden die Google-Analytics-Cookies dieser Website gelöscht. Der Widerruf berührt nicht die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung.",
-        "Bei Besuchen von außerhalb des EWR, des Vereinigten Königreichs und der Schweiz zeigt Google keine Einwilligungsmeldung an. In diesem Fall laden wir weder Google Analytics noch die GetYourGuide-Widgets."
+        "Sie können zustimmen, ablehnen oder in den Optionen der Meldung nach Zweck und Anbieter auswählen. Ablehnen ist so einfach wie Zustimmen. Solange Sie nicht entschieden haben, und wenn Sie ablehnen oder die Meldung schließen, laden wir weder Google Analytics noch Microsoft Clarity noch Werbe-Cookies noch die GetYourGuide-Widgets.",
+        "Sie können Ihre Entscheidung jederzeit über den Link \"Datenschutz- und Cookie-Einstellungen\" unten auf jeder Seite ändern oder widerrufen. Wenn Sie die Einwilligung zur Statistik widerrufen, werden die Cookies von Google Analytics und Microsoft Clarity dieser Website gelöscht. Der Widerruf berührt nicht die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung.",
+        "Bei Besuchen von außerhalb des EWR, des Vereinigten Königreichs und der Schweiz zeigt Google keine Einwilligungsmeldung an. In diesem Fall laden wir weder Google Analytics noch Microsoft Clarity noch die GetYourGuide-Widgets."
       ]
     },
     {
@@ -465,9 +527,10 @@ const de: CookiesContent = {
       }
     },
     {
-      "title": "6. Statistik-Cookies: Google Analytics 4 (nur mit Einwilligung)",
+      "title": "6. Statistik-Cookies: Google Analytics 4 und Microsoft Clarity (nur mit Einwilligung)",
       "paragraphs": [
-        "Wir nutzen Google Analytics 4, um in zusammengefassten Statistiken zu sehen, welche Seiten gelesen werden und wie Besucher die Website finden. Google ist für diesen Dienst unser Auftragsverarbeiter. Google Analytics wird erst nach Ihrer Einwilligung zur Statistik geladen. Laut Google protokolliert und speichert Google Analytics 4 keine IP-Adressen."
+        "Wir nutzen Google Analytics 4, um in zusammengefassten Statistiken zu sehen, welche Seiten gelesen werden und wie Besucher die Website finden. Google ist für diesen Dienst unser Auftragsverarbeiter. Google Analytics wird erst nach Ihrer Einwilligung zur Statistik geladen. Laut Google protokolliert und speichert Google Analytics 4 keine IP-Adressen.",
+        "Wir nutzen außerdem Microsoft Clarity, ebenfalls erst nach Ihrer Einwilligung zur Statistik. Clarity zeichnet auf, wie die Seiten genutzt werden (Klicks, Scrollen, Mausbewegungen und aufgerufene Seiten), als Sitzungsaufzeichnungen und Heatmaps, damit wir schwer bedienbare Seiten erkennen. Texte auf der Seite und von Ihnen eingegebene Texte werden maskiert. Microsoft Corporation ist für die Clarity-Daten eigenständiger Verantwortlicher und kann sie auch für eigene Zwecke nutzen, einschließlich Werbung, wie in der Microsoft-Datenschutzerklärung beschrieben (https://privacy.microsoft.com/privacystatement). Clarity wird mitgeteilt, dass die Speicherung für Werbung abgelehnt ist. Wenn Sie die Einwilligung widerrufen, wird Clarity informiert und seine Cookies auf dieser Website werden gelöscht."
       ],
       "table": {
         "headers": [
@@ -488,6 +551,36 @@ const de: CookiesContent = {
             "Google Analytics",
             "Speichert den Sitzungsstatus für die Analytics-Property dieser Website",
             "2 Jahre"
+          ],
+          [
+            "_clck",
+            "Microsoft Clarity (Erstanbieter)",
+            "Speichert die Clarity-Nutzer-ID und Einstellungen für diese Website",
+            "Von Microsoft festgelegt"
+          ],
+          [
+            "_clsk",
+            "Microsoft Clarity (Erstanbieter)",
+            "Verbindet die bei einem Besuch aufgerufenen Seiten zu einer Aufzeichnung",
+            "Von Microsoft festgelegt"
+          ],
+          [
+            "CLID",
+            "Microsoft (Drittanbieter)",
+            "Speichert, wann Clarity diesen Browser erstmals auf einer Clarity-Website gesehen hat",
+            "Von Microsoft festgelegt"
+          ],
+          [
+            "MUID",
+            "Microsoft (Drittanbieter)",
+            "Erkennt Browser auf Microsoft-Websites; von Microsoft für Werbung, Statistik und Betrieb genutzt",
+            "Von Microsoft festgelegt"
+          ],
+          [
+            "ANONCHK, MR, SM",
+            "Microsoft (Drittanbieter)",
+            "Technische Cookies, mit denen Microsoft MUID verwaltet und synchronisiert",
+            "Von Microsoft festgelegt"
           ]
         ]
       }
@@ -552,9 +645,9 @@ const fr: CookiesContent = {
       "title": "3. Comment choisir, modifier ou retirer votre consentement",
       "paragraphs": [
         "Lors de votre première visite depuis l'EEE, le Royaume-Uni ou la Suisse, un message de consentement de Google s'affiche. La plateforme de consentement de Google est certifiée par Google et utilise l'IAB Transparency and Consent Framework (TCF).",
-        "Vous pouvez accepter, refuser ou choisir par finalité et par partenaire dans les options du message. Refuser est aussi simple qu'accepter. Tant que vous n'avez pas choisi, et si vous refusez ou fermez le message, nous ne chargeons ni Google Analytics, ni cookies publicitaires, ni les widgets GetYourGuide.",
-        "Vous pouvez modifier ou retirer votre choix à tout moment avec le lien « Paramètres de confidentialité et cookies » en bas de chaque page. Si vous retirez votre consentement à la mesure d'audience, les cookies Google Analytics de ce site sont supprimés. Le retrait ne remet pas en cause le traitement effectué auparavant.",
-        "Si vous visitez le site depuis l'extérieur de l'EEE, du Royaume-Uni et de la Suisse, Google n'affiche pas de message de consentement. Dans ce cas, nous ne chargeons ni Google Analytics ni les widgets GetYourGuide."
+        "Vous pouvez accepter, refuser ou choisir par finalité et par partenaire dans les options du message. Refuser est aussi simple qu'accepter. Tant que vous n'avez pas choisi, et si vous refusez ou fermez le message, nous ne chargeons ni Google Analytics, ni Microsoft Clarity, ni cookies publicitaires, ni les widgets GetYourGuide.",
+        "Vous pouvez modifier ou retirer votre choix à tout moment avec le lien « Paramètres de confidentialité et cookies » en bas de chaque page. Si vous retirez votre consentement à la mesure d'audience, les cookies Google Analytics et Microsoft Clarity de ce site sont supprimés. Le retrait ne remet pas en cause le traitement effectué auparavant.",
+        "Si vous visitez le site depuis l'extérieur de l'EEE, du Royaume-Uni et de la Suisse, Google n'affiche pas de message de consentement. Dans ce cas, nous ne chargeons ni Google Analytics, ni Microsoft Clarity, ni les widgets GetYourGuide."
       ]
     },
     {
@@ -633,9 +726,10 @@ const fr: CookiesContent = {
       }
     },
     {
-      "title": "6. Cookies de mesure d'audience : Google Analytics 4 (uniquement avec consentement)",
+      "title": "6. Cookies de mesure d'audience : Google Analytics 4 et Microsoft Clarity (uniquement avec consentement)",
       "paragraphs": [
-        "Nous utilisons Google Analytics 4 pour savoir, sous forme de statistiques agrégées, quelles pages sont lues et comment les visiteurs trouvent le site. Pour ce service, Google agit en tant que sous-traitant. Google Analytics n'est chargé qu'après votre consentement à la mesure d'audience. Selon Google, Google Analytics 4 n'enregistre ni ne stocke les adresses IP."
+        "Nous utilisons Google Analytics 4 pour savoir, sous forme de statistiques agrégées, quelles pages sont lues et comment les visiteurs trouvent le site. Pour ce service, Google agit en tant que sous-traitant. Google Analytics n'est chargé qu'après votre consentement à la mesure d'audience. Selon Google, Google Analytics 4 n'enregistre ni ne stocke les adresses IP.",
+        "Nous utilisons aussi Microsoft Clarity, également uniquement après votre consentement à la mesure d'audience. Clarity enregistre l'utilisation des pages (clics, défilement, mouvements de souris et pages consultées) sous forme d'enregistrements de session et de cartes de chaleur, afin de repérer les pages difficiles à utiliser. Les textes de la page et ceux que vous saisissez sont masqués. Microsoft Corporation agit en tant que responsable indépendant pour les données Clarity et peut aussi les utiliser à ses propres fins, y compris la publicité, comme décrit dans la Déclaration de confidentialité de Microsoft (https://privacy.microsoft.com/privacystatement). Clarity est informé que le stockage à des fins publicitaires est refusé. Si vous retirez votre consentement, Clarity en est informé et ses cookies sur ce site sont supprimés."
       ],
       "table": {
         "headers": [
@@ -656,6 +750,36 @@ const fr: CookiesContent = {
             "Google Analytics",
             "Conserve l'état de la session pour la propriété Analytics de ce site",
             "2 ans"
+          ],
+          [
+            "_clck",
+            "Microsoft Clarity (internes)",
+            "Conserve l'identifiant utilisateur Clarity et les préférences pour ce site",
+            "Fixée par Microsoft"
+          ],
+          [
+            "_clsk",
+            "Microsoft Clarity (internes)",
+            "Relie les pages vues pendant une visite en un seul enregistrement",
+            "Fixée par Microsoft"
+          ],
+          [
+            "CLID",
+            "Microsoft (tiers)",
+            "Enregistre la première fois que Clarity a vu ce navigateur sur un site utilisant Clarity",
+            "Fixée par Microsoft"
+          ],
+          [
+            "MUID",
+            "Microsoft (tiers)",
+            "Identifie les navigateurs sur les sites Microsoft ; utilisé par Microsoft pour la publicité, la mesure d'audience et le fonctionnement",
+            "Fixée par Microsoft"
+          ],
+          [
+            "ANONCHK, MR, SM",
+            "Microsoft (tiers)",
+            "Cookies techniques utilisés par Microsoft pour gérer et synchroniser MUID",
+            "Fixée par Microsoft"
           ]
         ]
       }
@@ -720,9 +844,9 @@ const es: CookiesContent = {
       "title": "3. Cómo elegir, cambiar o retirar el consentimiento",
       "paragraphs": [
         "En tu primera visita desde el EEE, el Reino Unido o Suiza aparece un mensaje de consentimiento de Google. La plataforma de consentimiento de Google está certificada por Google y utiliza el IAB Transparency and Consent Framework (TCF).",
-        "Puedes aceptar, rechazar o elegir por finalidad y por proveedor en las opciones del mensaje. Rechazar es tan fácil como aceptar. Hasta que elijas, y si rechazas o cierras el mensaje, no cargamos Google Analytics, cookies publicitarias ni los widgets de GetYourGuide.",
-        "Puedes cambiar o retirar tu decisión en cualquier momento con el enlace \"Configuración de privacidad y cookies\" al pie de cada página. Si retiras el consentimiento a la analítica, se eliminan las cookies de Google Analytics de este sitio. La retirada no afecta al tratamiento realizado antes.",
-        "Si visitas el sitio desde fuera del EEE, el Reino Unido y Suiza, Google no muestra el mensaje de consentimiento. En ese caso no cargamos Google Analytics ni los widgets de GetYourGuide."
+        "Puedes aceptar, rechazar o elegir por finalidad y por proveedor en las opciones del mensaje. Rechazar es tan fácil como aceptar. Hasta que elijas, y si rechazas o cierras el mensaje, no cargamos Google Analytics, Microsoft Clarity, cookies publicitarias ni los widgets de GetYourGuide.",
+        "Puedes cambiar o retirar tu decisión en cualquier momento con el enlace \"Configuración de privacidad y cookies\" al pie de cada página. Si retiras el consentimiento a la analítica, se eliminan las cookies de Google Analytics y Microsoft Clarity de este sitio. La retirada no afecta al tratamiento realizado antes.",
+        "Si visitas el sitio desde fuera del EEE, el Reino Unido y Suiza, Google no muestra el mensaje de consentimiento. En ese caso no cargamos Google Analytics, Microsoft Clarity ni los widgets de GetYourGuide."
       ]
     },
     {
@@ -801,9 +925,10 @@ const es: CookiesContent = {
       }
     },
     {
-      "title": "6. Cookies analíticas: Google Analytics 4 (solo con consentimiento)",
+      "title": "6. Cookies analíticas: Google Analytics 4 y Microsoft Clarity (solo con consentimiento)",
       "paragraphs": [
-        "Usamos Google Analytics 4 para ver, en estadísticas agregadas, qué páginas se leen y cómo llegan los visitantes al sitio. Google actúa como nuestro encargado del tratamiento para este servicio. Google Analytics solo se carga después de tu consentimiento a la analítica. Según Google, Google Analytics 4 no registra ni almacena direcciones IP."
+        "Usamos Google Analytics 4 para ver, en estadísticas agregadas, qué páginas se leen y cómo llegan los visitantes al sitio. Google actúa como nuestro encargado del tratamiento para este servicio. Google Analytics solo se carga después de tu consentimiento a la analítica. Según Google, Google Analytics 4 no registra ni almacena direcciones IP.",
+        "También usamos Microsoft Clarity, igualmente solo después de tu consentimiento a la analítica. Clarity registra cómo se usan las páginas (clics, desplazamiento, movimientos del ratón y páginas vistas) como grabaciones de sesión y mapas de calor, para detectar las páginas difíciles de usar. Los textos de la página y los que escribes se ocultan. Microsoft Corporation actúa como responsable independiente de los datos de Clarity y puede usarlos también para sus propios fines, incluida la publicidad, según la Declaración de privacidad de Microsoft (https://privacy.microsoft.com/privacystatement). A Clarity se le comunica que el almacenamiento con fines publicitarios está rechazado. Si retiras el consentimiento, Clarity es informado y sus cookies en este sitio se eliminan."
       ],
       "table": {
         "headers": [
@@ -824,6 +949,36 @@ const es: CookiesContent = {
             "Google Analytics",
             "Mantiene el estado de la sesión para la propiedad de Analytics de este sitio",
             "2 años"
+          ],
+          [
+            "_clck",
+            "Microsoft Clarity (propias)",
+            "Guarda el ID de usuario de Clarity y las preferencias para este sitio",
+            "Fijada por Microsoft"
+          ],
+          [
+            "_clsk",
+            "Microsoft Clarity (propias)",
+            "Une las páginas vistas en una visita en una sola grabación",
+            "Fijada por Microsoft"
+          ],
+          [
+            "CLID",
+            "Microsoft (de terceros)",
+            "Registra la primera vez que Clarity vio este navegador en un sitio que usa Clarity",
+            "Fijada por Microsoft"
+          ],
+          [
+            "MUID",
+            "Microsoft (de terceros)",
+            "Identifica navegadores en los sitios de Microsoft; Microsoft lo usa para publicidad, analítica y funcionamiento",
+            "Fijada por Microsoft"
+          ],
+          [
+            "ANONCHK, MR, SM",
+            "Microsoft (de terceros)",
+            "Cookies técnicas que Microsoft usa para gestionar y sincronizar MUID",
+            "Fijada por Microsoft"
           ]
         ]
       }
