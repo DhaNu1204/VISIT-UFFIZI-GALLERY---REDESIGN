@@ -2,6 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { trackAffiliateClick } from "@/lib/analytics";
+import { bookingRel } from "@/lib/links";
 
 type Props = {
   type: "tickets" | "tour";
@@ -19,7 +20,7 @@ export default function BookingCard({
   title,
   price,
   link,
-  urgent,
+  urgent: _urgent,
   duration,
   includes,
   position = "booking-card",
@@ -37,42 +38,39 @@ export default function BookingCard({
 
   return (
     <div className="my-8 overflow-hidden rounded-xl border border-gold/20 bg-white shadow-md">
-      {urgent && (
-        <div className="bg-burgundy px-4 py-2 text-center text-sm font-semibold text-white">
-          Popular — sells out fast
-        </div>
-      )}
+      {/* The "urgent" prop is kept for compatibility but no longer renders an
+          unsubstantiated "sells out fast" claim. */}
       <div className="p-6">
         <div className="mb-1 text-xs font-semibold uppercase tracking-wider text-gold">
-          {type === "tickets" ? "Timed-Entry Ticket" : "Guided Experience"}
+          {type === "tickets" ? t("skipTheLine") : t("guidedExperience")}
         </div>
         <h3 className="mb-3 text-xl font-bold text-navy">{title}</h3>
 
         {(duration || includes) && (
           <div className="mb-4 space-y-1 text-sm text-charcoal/70">
-            {duration && <p>Duration: {duration}</p>}
-            {includes && <p>Includes: {includes}</p>}
+            {duration && <p>{t("duration")}: {duration}</p>}
+            {includes && <p>{t("includes")}: {includes}</p>}
           </div>
         )}
 
         <div className="flex items-end justify-between">
           {price && (
             <div>
-              <span className="text-sm text-charcoal/50">From</span>
+              <span className="text-sm text-charcoal/50">{t("from")}</span>
               <span className="ml-1 text-2xl font-bold text-navy">
                 &euro;{price}
               </span>
-              <span className="text-sm text-charcoal/50"> /person</span>
+              <span className="text-sm text-charcoal/50"> {t("perPerson")}</span>
             </div>
           )}
           <a
             href={link}
             target="_blank"
-            rel="nofollow sponsored noopener"
+            rel={bookingRel(link)}
             onClick={handleClick}
             className="inline-block rounded-lg bg-burgundy px-6 py-3 text-sm font-bold text-white shadow transition-all hover:bg-burgundy/90 hover:shadow-lg"
           >
-            Book Now
+            {t("bookNow")}
           </a>
         </div>
 

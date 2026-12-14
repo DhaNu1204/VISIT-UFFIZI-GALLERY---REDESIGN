@@ -1,7 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useTranslations } from "next-intl";
 import { trackCTAClick } from "@/lib/analytics";
+import { bookingRel } from "@/lib/links";
 
 type Props = {
   label: string;
@@ -11,6 +13,7 @@ type Props = {
 };
 
 export default function StickyMobileCTA({ label, price, link, productName }: Props) {
+  const t = useTranslations("booking");
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -33,7 +36,7 @@ export default function StickyMobileCTA({ label, price, link, productName }: Pro
     <div className="sticky-cta">
       <a
         href={link}
-        rel="nofollow sponsored"
+        rel={bookingRel(link)}
         target="_blank"
         onClick={handleClick}
         className="flex items-center justify-between rounded-lg bg-burgundy px-5 py-3 text-white shadow-md transition-all active:scale-[0.98]"
@@ -41,11 +44,13 @@ export default function StickyMobileCTA({ label, price, link, productName }: Pro
         <div>
           <p className="text-sm font-bold">{label}</p>
           {price && (
-            <p className="text-xs text-white/80">From €{price}</p>
+            <p className="text-xs text-white/80">
+              {price === "26" ? t("dualRate") : `${t("from")} €${price}`}
+            </p>
           )}
         </div>
         <span className="rounded-md bg-white/20 px-3 py-1 text-sm font-bold">
-          Book Now
+          {t("bookNow")}
         </span>
       </a>
     </div>

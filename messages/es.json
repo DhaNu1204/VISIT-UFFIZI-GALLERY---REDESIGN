@@ -41,8 +41,9 @@
     "terms": "Términos de Uso",
     "cookies": "Política de Cookies",
     "copyright": "© {year} Visit Uffizi. Todos los derechos reservados.",
-    "affiliate": "Este sitio contiene enlaces de afiliados. Podemos ganar una comisión sin coste adicional para ti.",
-    "legalOperator": "Visit Uffizi es un sitio web independiente de información turística y reservas gestionado por Florence With Locals S.r.l. — Via Taddea 35/R, 50123 Florencia (FI), Italia · IVA IT07564730484 · Registro Mercantil de Florencia n.º 07564730484 · REA FI-712305 · Agencia de viajes SCIA ref. 07564730484-23072026-0853 (SUAP Comune di Firenze). NO estamos afiliados a las Galerías Uffizi ni a su venta oficial de entradas (b-ticket.com/uffizi). Contacto: contact@florencewithlocals.com"
+    "affiliate": "Algunos enlaces llevan a reservas con socios que pueden pagarnos una comisión, sin coste adicional para ti. Este sitio muestra anuncios de Google.",
+    "legalOperator": "Visit Uffizi es un sitio de información independiente. NO es el sitio oficial de las Galerías Uffizi ni de su taquilla (b-ticket.com/uffizi).",
+    "cookieSettings": "Configuración de privacidad y cookies"
   },
   "booking": {
     "from": "Desde",
@@ -56,11 +57,19 @@
     "languages": "Idiomas",
     "includes": "Incluye",
     "meetingPoint": "Punto de Encuentro",
-    "dualRate": "Entrada + app guía desde 26 € · Entrada + audioguía desde 49 €"
+    "dualRate": "Entrada + app guía desde 26 € · Entrada + audioguía desde 49 €",
+    "guidedExperience": "Experiencia guiada",
+    "bookNow": "Reservar ahora"
   },
   "home": {
     "hero": "Galería Uffizi Florencia",
     "heroSubtitle": "Tu guía del museo más grande de Florencia",
     "tagline": "Entradas • Tours • Info Visitantes • Arte y Artistas"
+  },
+  "gyg": {
+    "heading": "Tours y actividades populares en Florencia",
+    "placeholder": "La lista de tours de GetYourGuide solo se muestra si la aceptas en la configuración de cookies, porque instala cookies de GetYourGuide. Puedes ver los tours directamente en GetYourGuide.",
+    "linkLabel": "Ver tours de Florencia en GetYourGuide",
+    "disclosure": "Enlace de socio: recibimos una comisión si reservas, sin coste adicional para ti."
   }
 }

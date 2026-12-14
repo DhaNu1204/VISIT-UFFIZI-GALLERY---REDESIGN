@@ -1,7 +1,9 @@
 "use client";
 
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 import { trackAffiliateClick } from "@/lib/analytics";
+import { bookingRel } from "@/lib/links";
 
 type Props = {
   title: string;
@@ -21,9 +23,10 @@ export default function TourCard({
   duration,
   image,
   link,
-  bestSeller,
+  bestSeller: _bestSeller,
   position = "tour-card",
 }: Props) {
+  const t = useTranslations("booking");
   const handleClick = () => {
     trackAffiliateClick({
       linkType: "tour",
@@ -49,11 +52,8 @@ export default function TourCard({
             Tour Image
           </div>
         )}
-        {bestSeller && (
-          <span className="absolute left-3 top-3 rounded-full bg-gold px-3 py-1 text-xs font-bold text-navy">
-            Best Seller
-          </span>
-        )}
+        {/* "bestSeller" prop kept for compatibility; the unsubstantiated
+            "Best Seller" badge is no longer shown. */}
       </div>
 
       {/* Content */}
@@ -63,21 +63,21 @@ export default function TourCard({
           {description}
         </p>
         <div className="mb-4 flex items-center gap-4 text-xs text-charcoal/50">
-          <span>Duration: {duration}</span>
+          <span>{t("duration")}: {duration}</span>
         </div>
         <div className="flex items-center justify-between">
           <div>
-            <span className="text-xs text-charcoal/50">From </span>
+            <span className="text-xs text-charcoal/50">{t("from")} </span>
             <span className="text-xl font-bold text-navy">&euro;{price}</span>
           </div>
           <a
             href={link}
             target="_blank"
-            rel="nofollow sponsored noopener"
+            rel={bookingRel(link)}
             onClick={handleClick}
             className="rounded-lg bg-burgundy px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-burgundy/90"
           >
-            Book Now
+            {t("bookNow")}
           </a>
         </div>
       </div>

@@ -41,8 +41,9 @@
     "terms": "Terms of Use",
     "cookies": "Cookie Policy",
     "copyright": "© {year} Visit Uffizi. All rights reserved.",
-    "affiliate": "This site contains affiliate links. We may earn a commission at no extra cost to you.",
-    "legalOperator": "Visit Uffizi is an independent travel information and booking website operated by Florence With Locals S.r.l. — Via Taddea 35/R, 50123 Florence (FI), Italy · VAT IT07564730484 · Companies Register of Florence no. 07564730484 · REA FI-712305 · Travel agency licence SCIA ref. 07564730484-23072026-0853 (SUAP Comune di Firenze). We are NOT affiliated with the Uffizi Galleries or its official ticketing service (b-ticket.com/uffizi). Contact: contact@florencewithlocals.com"
+    "affiliate": "Some links lead to bookings with partners who may pay us a commission, at no extra cost to you. This site shows ads from Google.",
+    "legalOperator": "Visit Uffizi is an independent information website. It is NOT the official website of the Uffizi Galleries or of their ticket office (b-ticket.com/uffizi).",
+    "cookieSettings": "Privacy & cookie settings"
   },
   "booking": {
     "from": "From",
@@ -56,11 +57,19 @@
     "languages": "Languages",
     "includes": "Includes",
     "meetingPoint": "Meeting Point",
-    "dualRate": "Ticket + guide-book app from €26 · Ticket + audio guide from €49"
+    "dualRate": "Ticket + guide-book app from €26 · Ticket + audio guide from €49",
+    "guidedExperience": "Guided Experience",
+    "bookNow": "Book Now"
   },
   "home": {
     "hero": "Uffizi Gallery Florence",
     "heroSubtitle": "Your guide to Florence's greatest museum",
     "tagline": "Tickets • Tours • Visitor Info • Art & Artists"
+  },
+  "gyg": {
+    "heading": "Popular tours & activities in Florence",
+    "placeholder": "The GetYourGuide tour list is shown only if you accept it in the cookie settings, because it sets GetYourGuide cookies. You can still browse the tours on GetYourGuide.",
+    "linkLabel": "See Florence tours on GetYourGuide",
+    "disclosure": "Partner link: we earn a commission if you book, at no extra cost to you."
   }
 }

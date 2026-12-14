@@ -22,693 +22,493 @@ type PrivacyContent = {
 };
 
 const en: PrivacyContent = {
-  meta: {
-    title: "Privacy Policy | Visit Uffizi",
-    description:
-      "Privacy policy for VisitUffizi.com - the independent website operated by Florence With Locals S.r.l. providing Uffizi Gallery information, tickets and tour bookings.",
+  "meta": {
+    "title": "Privacy Policy | Visit Uffizi",
+    "description": "How Dhanushka Gunawardana, who runs visituffizi.com, handles personal data: analytics, advertising, partner widgets, legal bases, retention and your rights."
   },
-  breadcrumb: "Privacy Policy",
-  h1: "Privacy Policy",
-  lastUpdated: "Last updated: March 12, 2026",
-  disclaimer: {
-    title: "Important Notice",
-    text: "This website is operated by Florence With Locals S.r.l. — Via Taddea 35/R, 50123 Florence (FI), Italy · VAT IT07564730484 · Companies Register of Florence no. 07564730484 · REA FI-712305 · Contact: contact@florencewithlocals.com. VisitUffizi.com is an independent website providing information and booking services for the Uffizi Gallery in Florence. We are NOT the official Uffizi Gallery website. This is a commercial website: ticket products are sold by Florence With Locals S.r.l., and we may earn commissions on tour bookings made through partner links.",
+  "breadcrumb": "Privacy Policy",
+  "h1": "Privacy Policy",
+  "lastUpdated": "Last updated: 14 December 2026",
+  "disclaimer": {
+    "title": "Important notice",
+    "text": "This website is run by Dhanushka Gunawardana, Florence, Italy (contact: contact@florencewithlocals.com). VisitUffizi.com is an independent website and NOT the official website of the Uffizi Galleries. Uffizi ticket products shown on this site are sold by the independent travel agency Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italy, VAT IT07564730484); some tours are booked through partners who pay a commission."
   },
-  sections: [
+  "sections": [
     {
-      title: "1. Who We Are",
-      paragraphs: [
-        "Florence With Locals S.r.l. is the data controller for personal data processed through this website. VisitUffizi.com is an independent travel information and booking website. We provide comprehensive information about the Uffizi Gallery, sell Uffizi ticket products directly (Florence With Locals S.r.l., via our Bokun-powered checkout) and link to third-party partners for guided tours.",
-        "We are not affiliated with, endorsed by, or officially connected to the Gallerie degli Uffizi, the Italian Ministry of Culture, or the city of Florence.",
-      ],
+      "title": "1. Data controller",
+      "paragraphs": [
+        "The data controller for this website is Dhanushka Gunawardana, Florence, Italy. You can contact me about privacy at contact@florencewithlocals.com.",
+        "We are not affiliated with the Gallerie degli Uffizi, the Italian Ministry of Culture or the City of Florence."
+      ]
     },
     {
-      title: "2. Information We Collect",
-      paragraphs: [
-        "When you visit our website, we may collect the following information:",
+      "title": "2. What we process, why, on what legal basis and for how long",
+      "paragraphs": [
+        "The site has no user accounts and no forms. We process personal data only in the following cases:"
       ],
-      list: [
-        "Browser and device information (browser type, operating system, screen resolution)",
-        "Usage data (pages visited, time spent, navigation patterns)",
-        "Cookies and tracking identifiers (for analytics and advertising)",
-        "IP address and approximate geographic location",
-        "Referral source (how you found our website)",
-      ],
+      "list": [
+        "Visiting the site (server logs). Our hosting provider records technical data such as your IP address, date and time, the page requested and your browser type in order to deliver the pages and protect the site against attacks. Legal basis: our legitimate interest in running a secure website (art. 6(1)(f) GDPR). The logs are kept only as long as our hosting provider's log rotation allows, then deleted.",
+        "Your consent choice. Google's consent platform stores your choice in a cookie so that it is respected on later visits. Legal basis: our legal obligation to record consent (art. 6(1)(c) and art. 7(1) GDPR). Kept for 13 months.",
+        "Statistics (Google Analytics 4), only with your consent. Random identifiers, pages viewed, device and browser type, approximate location and how you reached the site. Legal basis: consent (art. 6(1)(a) GDPR and art. 122 of the Italian Privacy Code). Kept for the retention period set in our Google Analytics property, at most 14 months.",
+        "Advertising (Google AdSense). With your consent, Google uses cookies to show, measure and personalise ads. Without consent, Google may show limited, non-personalised ads. Google decides how it uses this data as an independent controller. Legal basis for cookies: consent (art. 122 Italian Privacy Code).",
+        "GetYourGuide widgets, only with your consent. GetYourGuide stores identifiers in your browser to show its tour list and attribute bookings to our partner account. Legal basis: consent.",
+        "Ticket bookings. The ticket products on this site are sold by Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italy, VAT IT07564730484) through its own checkout on widgets.bokun.io. Florence With Locals S.r.l. is the data controller for the details you enter there, and its privacy notice shown at checkout applies. This website only links to the checkout and does not receive your booking or payment data.",
+        "Emails you send us. We use your message and contact details to reply. Legal basis: steps you ask for before a contract, or our legitimate interest in answering enquiries. Kept as long as needed to deal with your request."
+      ]
     },
     {
-      title: "3. How We Use Your Information",
-      paragraphs: [
-        "We use collected information for the following purposes:",
+      "title": "3. Who receives the data",
+      "paragraphs": [
+        "We share personal data only with the following, as far as needed:"
       ],
-      list: [
-        "Improve website functionality and user experience",
-        "Analyze traffic patterns and popular content",
-        "Deliver targeted advertising through Google AdSense",
-        "Track affiliate conversions and commissions",
-        "Comply with legal obligations",
-        "Prevent fraud and abuse",
-      ],
+      "list": [
+        "Hostinger (Hostinger International Ltd.), our web hosting and content delivery provider, as data processor.",
+        "Florence With Locals S.r.l., the travel agency that sells the ticket products, for bookings you make in its checkout, as an independent controller.",
+        "Google Ireland Limited and Google LLC: Google Analytics as our data processor; Google AdSense and Google's consent platform, for which Google acts as an independent controller.",
+        "GetYourGuide Deutschland GmbH (Berlin, Germany), for its widgets and for tours you book on its website, as an independent controller.",
+        "Public authorities, where required by law."
+      ]
     },
     {
-      title: "4. Cookies and Tracking Technologies",
-      paragraphs: [
-        "We use cookies and similar tracking technologies to enhance your experience:",
-      ],
-      list: [
-        "Essential cookies: Required for website functionality",
-        "Analytics cookies: Google Analytics 4 for traffic analysis",
-        "Advertising cookies: Google AdSense for personalized ads",
-        "Affiliate cookies: Track bookings and attribute commissions",
-        "",
-        "You can control cookie preferences through your browser settings or our cookie consent banner. Note that disabling cookies may affect website functionality.",
-      ],
+      "title": "4. Transfers outside the EEA",
+      "paragraphs": [
+        "Google may process data in the United States. Google LLC is certified under the EU-US Data Privacy Framework, for which the European Commission adopted an adequacy decision in July 2023, and Google's data processing terms also include the European Commission's Standard Contractual Clauses. Our other providers named above are based in the EEA."
+      ]
     },
     {
-      title: "5. Third-Party Services",
-      paragraphs: [
-        "Our website integrates with the following third-party services:",
-      ],
-      list: [
-        "Google Analytics: Traffic analysis and user behavior tracking",
-        "Google AdSense: Display advertising",
-        "Bokun: online checkout for ticket products sold by Florence With Locals S.r.l. (processes your booking and payment details)",
-        "GetYourGuide: Tour booking (affiliate partner)",
-        "Tiqets: Ticket booking (affiliate partner)",
-        "Viator: Tour booking (affiliate partner)",
-        "",
-        "These services have their own privacy policies and data practices. When you click affiliate links or book through our partners, you'll be subject to their privacy policies.",
-      ],
+      "title": "5. Your rights",
+      "paragraphs": [
+        "You have the right to access your data, to have it corrected or erased, to restrict or object to its processing, and to data portability. Where processing is based on consent, you can withdraw it at any time without affecting earlier processing; for cookies, use the \"Privacy & cookie settings\" link at the bottom of every page. To exercise your rights, write to contact@florencewithlocals.com.",
+        "You also have the right to lodge a complaint with the Italian data protection authority, the Garante per la protezione dei dati personali (Piazza Venezia 11, 00187 Rome, www.garanteprivacy.it), or with the authority of the EU country where you live or work."
+      ]
     },
     {
-      title: "6. Affiliate Disclosure",
-      paragraphs: [
-        "Uffizi ticket products on this website are sold directly by Florence With Locals S.r.l. For guided tours booked through partners (GetYourGuide, Tiqets, Viator and others) via our affiliate links, we earn a commission at no additional cost to you.",
-        "These commissions help support the operation and maintenance of this website. Our affiliate relationships do not influence our editorial content or recommendations — we only recommend services we believe provide genuine value to visitors.",
-      ],
+      "title": "6. Do you have to provide your data?",
+      "paragraphs": [
+        "You can read the site without giving any personal data and without accepting optional cookies. To book a ticket you give your details to Florence With Locals S.r.l. at its checkout; without them the booking cannot be completed."
+      ]
     },
     {
-      title: "7. Data Retention",
-      paragraphs: [
-        "We retain website analytics data for up to 26 months (Google Analytics default). Cookie data expires according to the specific cookie's lifespan (typically 1-2 years).",
-        "You can request deletion of your data at any time by contacting us.",
-      ],
+      "title": "7. Automated decisions",
+      "paragraphs": [
+        "We do not make decisions about you based solely on automated processing that have legal or similarly significant effects. If you allow personalised ads, Google selects ads based on your interests; Google's privacy policy explains how."
+      ]
     },
     {
-      title: "8. Your Rights (GDPR)",
-      paragraphs: [
-        "If you're located in the European Union, you have the following rights:",
-      ],
-      list: [
-        "Right to access: Request a copy of data we hold about you",
-        "Right to rectification: Correct inaccurate data",
-        "Right to erasure: Request deletion of your data",
-        "Right to restrict processing: Limit how we use your data",
-        "Right to data portability: Receive your data in a portable format",
-        "Right to object: Object to processing based on legitimate interests",
-        "Right to withdraw consent: Withdraw cookie consent at any time",
-      ],
+      "title": "8. Children",
+      "paragraphs": [
+        "The site is not directed at children under 14 and we do not knowingly collect their data."
+      ]
     },
     {
-      title: "9. Children's Privacy",
-      paragraphs: [
-        "Our website is not directed at children under 16. We do not knowingly collect personal information from children. If you believe we've collected information from a child, please contact us immediately.",
-      ],
+      "title": "9. Security",
+      "paragraphs": [
+        "The site is served only over HTTPS and is a static website with no database or login. We use security headers and keep our software up to date. No method of transmission over the internet is completely secure."
+      ]
     },
     {
-      title: "10. International Data Transfers",
-      paragraphs: [
-        "Your information may be transferred to and processed in countries outside the European Economic Area, including the United States (Google Analytics, Google AdSense). We ensure appropriate safeguards are in place for such transfers.",
-      ],
-    },
-    {
-      title: "11. Security",
-      paragraphs: [
-        "We implement reasonable security measures to protect your information. However, no internet transmission is completely secure. We cannot guarantee absolute security of data transmitted to our website.",
-      ],
-    },
-    {
-      title: "12. Changes to This Policy",
-      paragraphs: [
-        "We may update this privacy policy from time to time. Changes will be posted on this page with an updated revision date. We encourage you to review this policy periodically.",
-      ],
-    },
+      "title": "10. Changes to this policy",
+      "paragraphs": [
+        "We update this policy when our processing changes and show the date of the latest update at the top of this page."
+      ]
+    }
   ],
-  contact: {
-    title: "Contact Us",
-    text: "If you have questions about this privacy policy or wish to exercise your data rights, please contact Florence With Locals S.r.l. at contact@florencewithlocals.com or by post at Via Taddea 35/R, 50123 Florence (FI), Italy.",
-  },
+  "contact": {
+    "title": "Contact us",
+    "text": "For questions about this policy or to exercise your rights, write to Dhanushka Gunawardana at contact@florencewithlocals.com."
+  }
 };
 
 const it: PrivacyContent = {
-  meta: {
-    title: "Informativa sulla Privacy | Visit Uffizi",
-    description:
-      "Informativa sulla privacy per VisitUffizi.com - il sito indipendente gestito da Florence With Locals S.r.l. con informazioni sulla Galleria degli Uffizi, biglietti e prenotazione di tour.",
+  "meta": {
+    "title": "Informativa sulla Privacy | Visit Uffizi",
+    "description": "Come Dhanushka Gunawardana, che gestisce visituffizi.com, tratta i dati personali: statistiche, pubblicità, widget dei partner, basi giuridiche, conservazione e diritti."
   },
-  breadcrumb: "Informativa sulla Privacy",
-  h1: "Informativa sulla Privacy",
-  lastUpdated: "Ultimo aggiornamento: 12 marzo 2026",
-  disclaimer: {
-    title: "Avviso Importante",
-    text: "Questo sito è gestito da Florence With Locals S.r.l. — Via Taddea 35/R, 50123 Firenze (FI), Italia · P.IVA IT07564730484 · Registro Imprese di Firenze n. 07564730484 · REA FI-712305 · Contatto: contact@florencewithlocals.com. VisitUffizi.com è un sito indipendente che fornisce informazioni e servizi di prenotazione per la Galleria degli Uffizi di Firenze. NON siamo il sito ufficiale della Galleria degli Uffizi. Questo è un sito commerciale: i prodotti biglietto sono venduti da Florence With Locals S.r.l. e possiamo ricevere commissioni sulle prenotazioni di tour effettuate tramite link dei partner.",
+  "breadcrumb": "Informativa sulla Privacy",
+  "h1": "Informativa sulla Privacy",
+  "lastUpdated": "Ultimo aggiornamento: 14 dicembre 2026",
+  "disclaimer": {
+    "title": "Avviso importante",
+    "text": "Questo sito è gestito da Dhanushka Gunawardana, Firenze (contatto: contact@florencewithlocals.com). VisitUffizi.com è un sito indipendente e NON è il sito ufficiale delle Gallerie degli Uffizi. I prodotti biglietto per gli Uffizi presenti sul sito sono venduti dall'agenzia di viaggi indipendente Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Firenze (FI), P.IVA IT07564730484); alcuni tour si prenotano tramite partner che ci riconoscono una commissione."
   },
-  sections: [
+  "sections": [
     {
-      title: "1. Chi Siamo",
-      paragraphs: [
-        "Il titolare del trattamento dei dati personali raccolti tramite questo sito è Florence With Locals S.r.l. VisitUffizi.com è un sito indipendente di informazione turistica e prenotazione. Forniamo informazioni complete sulla Galleria degli Uffizi, vendiamo direttamente prodotti biglietto per gli Uffizi (Florence With Locals S.r.l., tramite il nostro sistema di acquisto basato su Bokun) e rimandiamo a partner terzi per le visite guidate.",
-        "Non siamo affiliati, approvati o ufficialmente collegati alle Gallerie degli Uffizi, al Ministero della Cultura italiano o alla città di Firenze.",
-      ],
+      "title": "1. Titolare del trattamento",
+      "paragraphs": [
+        "Il titolare del trattamento per questo sito è Dhanushka Gunawardana, Firenze. Per questioni di privacy puoi scrivere a contact@florencewithlocals.com.",
+        "Non siamo affiliati alle Gallerie degli Uffizi, al Ministero della Cultura né al Comune di Firenze."
+      ]
     },
     {
-      title: "2. Informazioni che Raccogliamo",
-      paragraphs: [
-        "Quando visiti il nostro sito web, potremmo raccogliere le seguenti informazioni:",
+      "title": "2. Quali dati trattiamo, perché, su quale base giuridica e per quanto tempo",
+      "paragraphs": [
+        "Il sito non ha account utente né moduli. Trattiamo dati personali solo nei casi seguenti:"
       ],
-      list: [
-        "Informazioni sul browser e dispositivo (tipo di browser, sistema operativo, risoluzione schermo)",
-        "Dati di utilizzo (pagine visitate, tempo trascorso, modelli di navigazione)",
-        "Cookie e identificatori di tracciamento (per analisi e pubblicità)",
-        "Indirizzo IP e posizione geografica approssimativa",
-        "Fonte di riferimento (come hai trovato il nostro sito web)",
-      ],
+      "list": [
+        "Navigazione (log del server). Il nostro fornitore di hosting registra dati tecnici come indirizzo IP, data e ora, pagina richiesta e tipo di browser per erogare le pagine e proteggere il sito dagli attacchi. Base giuridica: nostro legittimo interesse a gestire un sito sicuro (art. 6.1.f GDPR). I log sono conservati solo per il periodo di rotazione previsto dal fornitore di hosting e poi cancellati.",
+        "La tua scelta sul consenso. La piattaforma di consenso di Google memorizza la tua scelta in un cookie per rispettarla nelle visite successive. Base giuridica: obbligo di documentare il consenso (artt. 6.1.c e 7.1 GDPR). Conservazione: 13 mesi.",
+        "Statistiche (Google Analytics 4), solo con il tuo consenso. Identificativi casuali, pagine visualizzate, tipo di dispositivo e browser, posizione approssimativa e modo in cui sei arrivato al sito. Base giuridica: consenso (art. 6.1.a GDPR e art. 122 Codice privacy). Conservazione: periodo impostato nella nostra proprietà Google Analytics, al massimo 14 mesi.",
+        "Pubblicità (Google AdSense). Con il tuo consenso Google usa cookie per mostrare, misurare e personalizzare gli annunci. Senza consenso Google può mostrare annunci limitati non personalizzati. Google decide come usare questi dati come titolare autonomo. Base giuridica per i cookie: consenso (art. 122 Codice privacy).",
+        "Widget di GetYourGuide, solo con il tuo consenso. GetYourGuide salva identificativi nel browser per mostrare l'elenco dei tour e attribuire le prenotazioni al nostro account partner. Base giuridica: consenso.",
+        "Prenotazione dei biglietti. I prodotti biglietto presenti sul sito sono venduti da Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Firenze (FI), P.IVA IT07564730484) tramite il proprio sistema di acquisto su widgets.bokun.io. Florence With Locals S.r.l. è titolare del trattamento dei dati che inserisci lì e si applica la sua informativa privacy mostrata al checkout. Questo sito rimanda soltanto al checkout e non riceve i tuoi dati di prenotazione o pagamento.",
+        "E-mail che ci invii. Usiamo il messaggio e i tuoi dati di contatto per risponderti. Base giuridica: misure precontrattuali richieste da te o nostro legittimo interesse a rispondere alle richieste. Conservazione: per il tempo necessario a gestire la richiesta."
+      ]
     },
     {
-      title: "3. Come Utilizziamo le Tue Informazioni",
-      paragraphs: [
-        "Utilizziamo le informazioni raccolte per i seguenti scopi:",
+      "title": "3. A chi comunichiamo i dati",
+      "paragraphs": [
+        "Condividiamo dati personali solo con i soggetti seguenti, nella misura necessaria:"
       ],
-      list: [
-        "Migliorare la funzionalità del sito web e l'esperienza utente",
-        "Analizzare i modelli di traffico e i contenuti popolari",
-        "Fornire pubblicità mirata tramite Google AdSense",
-        "Tracciare conversioni e commissioni di affiliazione",
-        "Rispettare gli obblighi legali",
-        "Prevenire frodi e abusi",
-      ],
+      "list": [
+        "Hostinger (Hostinger International Ltd.), fornitore di hosting e distribuzione dei contenuti, come responsabile del trattamento.",
+        "Florence With Locals S.r.l., l'agenzia di viaggi che vende i prodotti biglietto, per le prenotazioni effettuate nel suo checkout, come titolare autonomo.",
+        "Google Ireland Limited e Google LLC: Google Analytics come nostro responsabile del trattamento; Google AdSense e la piattaforma di consenso di Google, per i quali Google agisce come titolare autonomo.",
+        "GetYourGuide Deutschland GmbH (Berlino, Germania), per i suoi widget e per i tour che prenoti sul suo sito, come titolare autonomo.",
+        "Autorità pubbliche, quando richiesto dalla legge."
+      ]
     },
     {
-      title: "4. Cookie e Tecnologie di Tracciamento",
-      paragraphs: [
-        "Utilizziamo cookie e tecnologie di tracciamento simili per migliorare la tua esperienza:",
-      ],
-      list: [
-        "Cookie essenziali: Necessari per la funzionalità del sito web",
-        "Cookie analitici: Google Analytics 4 per l'analisi del traffico",
-        "Cookie pubblicitari: Google AdSense per annunci personalizzati",
-        "Cookie di affiliazione: Tracciare le prenotazioni e attribuire commissioni",
-        "",
-        "Puoi controllare le preferenze dei cookie tramite le impostazioni del browser o il nostro banner di consenso ai cookie. Nota che la disabilitazione dei cookie potrebbe influire sulla funzionalità del sito web.",
-      ],
+      "title": "4. Trasferimenti fuori dal SEE",
+      "paragraphs": [
+        "Google può trattare dati negli Stati Uniti. Google LLC è certificata nell'ambito dell'EU-US Data Privacy Framework, oggetto di una decisione di adeguatezza della Commissione europea del luglio 2023, e i termini di trattamento dei dati di Google includono anche le Clausole contrattuali tipo della Commissione europea. Gli altri fornitori indicati sopra hanno sede nel SEE."
+      ]
     },
     {
-      title: "5. Servizi di Terze Parti",
-      paragraphs: [
-        "Il nostro sito web si integra con i seguenti servizi di terze parti:",
-      ],
-      list: [
-        "Google Analytics: Analisi del traffico e tracciamento del comportamento degli utenti",
-        "Google AdSense: Pubblicità display",
-        "Bokun: sistema di acquisto online per i prodotti biglietto venduti da Florence With Locals S.r.l. (tratta i dati di prenotazione e pagamento)",
-        "GetYourGuide: Prenotazione tour (partner affiliato)",
-        "Tiqets: Prenotazione biglietti (partner affiliato)",
-        "Viator: Prenotazione tour (partner affiliato)",
-        "",
-        "Questi servizi hanno le proprie politiche sulla privacy e pratiche sui dati. Quando fai clic sui link di affiliazione o prenoti tramite i nostri partner, sarai soggetto alle loro politiche sulla privacy.",
-      ],
+      "title": "5. I tuoi diritti",
+      "paragraphs": [
+        "Hai diritto di accedere ai tuoi dati, di ottenerne la rettifica o la cancellazione, di limitarne il trattamento o di opporti, e alla portabilità dei dati. Quando il trattamento si basa sul consenso, puoi revocarlo in qualsiasi momento senza pregiudicare il trattamento precedente; per i cookie usa il link \"Impostazioni privacy e cookie\" in fondo a ogni pagina. Per esercitare i tuoi diritti scrivi a contact@florencewithlocals.com.",
+        "Hai inoltre diritto di proporre reclamo al Garante per la protezione dei dati personali (Piazza Venezia 11, 00187 Roma, www.garanteprivacy.it) o all'autorità del Paese UE in cui vivi o lavori."
+      ]
     },
     {
-      title: "6. Divulgazione Affiliazione",
-      paragraphs: [
-        "I prodotti biglietto per gli Uffizi presenti su questo sito sono venduti direttamente da Florence With Locals S.r.l. Per le visite guidate prenotate tramite partner (GetYourGuide, Tiqets, Viator e altri) attraverso i nostri link di affiliazione, riceviamo una commissione senza costi aggiuntivi per te.",
-        "Queste commissioni aiutano a sostenere il funzionamento e la manutenzione di questo sito web. Le nostre relazioni di affiliazione non influenzano i nostri contenuti editoriali o raccomandazioni: consigliamo solo servizi che riteniamo forniscano un valore genuino ai visitatori.",
-      ],
+      "title": "6. Sei obbligato a fornire i dati?",
+      "paragraphs": [
+        "Puoi consultare il sito senza fornire dati personali e senza accettare cookie facoltativi. Per prenotare un biglietto fornisci i tuoi dati a Florence With Locals S.r.l. nel suo checkout; senza di essi la prenotazione non può essere completata."
+      ]
     },
     {
-      title: "7. Conservazione dei Dati",
-      paragraphs: [
-        "Conserviamo i dati analitici del sito web per un massimo di 26 mesi (impostazione predefinita di Google Analytics). I dati dei cookie scadono in base alla durata del cookie specifico (in genere 1-2 anni).",
-        "Puoi richiedere la cancellazione dei tuoi dati in qualsiasi momento contattandoci.",
-      ],
+      "title": "7. Decisioni automatizzate",
+      "paragraphs": [
+        "Non prendiamo decisioni basate unicamente su trattamenti automatizzati che producano effetti giuridici o analogamente significativi su di te. Se consenti gli annunci personalizzati, Google sceglie gli annunci in base ai tuoi interessi; l'informativa privacy di Google spiega come."
+      ]
     },
     {
-      title: "8. I Tuoi Diritti (GDPR)",
-      paragraphs: [
-        "Se ti trovi nell'Unione Europea, hai i seguenti diritti:",
-      ],
-      list: [
-        "Diritto di accesso: Richiedere una copia dei dati che deteniamo su di te",
-        "Diritto di rettifica: Correggere dati inesatti",
-        "Diritto alla cancellazione: Richiedere la cancellazione dei tuoi dati",
-        "Diritto di limitare il trattamento: Limitare come utilizziamo i tuoi dati",
-        "Diritto alla portabilità dei dati: Ricevere i tuoi dati in un formato portatile",
-        "Diritto di opposizione: Opporsi al trattamento basato su interessi legittimi",
-        "Diritto di revocare il consenso: Revocare il consenso ai cookie in qualsiasi momento",
-      ],
+      "title": "8. Minori",
+      "paragraphs": [
+        "Il sito non è rivolto a minori di 14 anni e non raccogliamo consapevolmente i loro dati."
+      ]
     },
     {
-      title: "9. Privacy dei Minori",
-      paragraphs: [
-        "Il nostro sito web non è rivolto a minori di 16 anni. Non raccogliamo consapevolmente informazioni personali da minori. Se ritieni che abbiamo raccolto informazioni da un minore, contattaci immediatamente.",
-      ],
+      "title": "9. Sicurezza",
+      "paragraphs": [
+        "Il sito è servito solo tramite HTTPS ed è un sito statico senza database né login. Usiamo intestazioni di sicurezza e manteniamo aggiornato il software. Nessuna trasmissione via internet è completamente sicura."
+      ]
     },
     {
-      title: "10. Trasferimenti Internazionali di Dati",
-      paragraphs: [
-        "Le tue informazioni potrebbero essere trasferite ed elaborate in paesi al di fuori dello Spazio Economico Europeo, inclusi gli Stati Uniti (Google Analytics, Google AdSense). Assicuriamo che siano in atto garanzie appropriate per tali trasferimenti.",
-      ],
-    },
-    {
-      title: "11. Sicurezza",
-      paragraphs: [
-        "Implementiamo misure di sicurezza ragionevoli per proteggere le tue informazioni. Tuttavia, nessuna trasmissione su Internet è completamente sicura. Non possiamo garantire la sicurezza assoluta dei dati trasmessi al nostro sito web.",
-      ],
-    },
-    {
-      title: "12. Modifiche a Questa Politica",
-      paragraphs: [
-        "Potremmo aggiornare questa informativa sulla privacy di tanto in tanto. Le modifiche saranno pubblicate su questa pagina con una data di revisione aggiornata. Ti invitiamo a rivedere periodicamente questa politica.",
-      ],
-    },
+      "title": "10. Modifiche a questa informativa",
+      "paragraphs": [
+        "Aggiorniamo questa informativa quando cambiano i trattamenti e indichiamo in alto la data dell'ultimo aggiornamento."
+      ]
+    }
   ],
-  contact: {
-    title: "Contattaci",
-    text: "Se hai domande su questa informativa sulla privacy o desideri esercitare i tuoi diritti sui dati, contatta Florence With Locals S.r.l. all'indirizzo contact@florencewithlocals.com o per posta a Via Taddea 35/R, 50123 Firenze (FI), Italia.",
-  },
+  "contact": {
+    "title": "Contatti",
+    "text": "Per domande su questa informativa o per esercitare i tuoi diritti scrivi a Dhanushka Gunawardana all'indirizzo contact@florencewithlocals.com."
+  }
 };
 
 const de: PrivacyContent = {
-  meta: {
-    title: "Datenschutzerklärung | Visit Uffizi",
-    description:
-      "Datenschutzerklärung für VisitUffizi.com - die unabhängige, von Florence With Locals S.r.l. betriebene Website mit Informationen über die Uffizien, Tickets und Tourbuchungen.",
+  "meta": {
+    "title": "Datenschutzerklärung | Visit Uffizi",
+    "description": "Wie Dhanushka Gunawardana, der visituffizi.com betreibt, personenbezogene Daten verarbeitet: Statistik, Werbung, Partner-Widgets, Rechtsgrundlagen, Speicherdauer und Ihre Rechte."
   },
-  breadcrumb: "Datenschutzerklärung",
-  h1: "Datenschutzerklärung",
-  lastUpdated: "Zuletzt aktualisiert: 12. März 2026",
-  disclaimer: {
-    title: "Wichtiger Hinweis",
-    text: "Diese Website wird betrieben von Florence With Locals S.r.l. — Via Taddea 35/R, 50123 Florenz (FI), Italien · USt-IdNr. IT07564730484 · Handelsregister Florenz Nr. 07564730484 · REA FI-712305 · Kontakt: contact@florencewithlocals.com. VisitUffizi.com ist eine unabhängige Website, die Informationen und Buchungsdienste für die Uffizien in Florenz bereitstellt. Wir sind NICHT die offizielle Website der Uffizien. Dies ist eine kommerzielle Website: Ticketprodukte werden von Florence With Locals S.r.l. verkauft, und für Tourbuchungen über Partnerlinks können wir Provisionen erhalten.",
+  "breadcrumb": "Datenschutzerklärung",
+  "h1": "Datenschutzerklärung",
+  "lastUpdated": "Zuletzt aktualisiert: 14. Dezember 2026",
+  "disclaimer": {
+    "title": "Wichtiger Hinweis",
+    "text": "Diese Website wird von Dhanushka Gunawardana, Florenz, Italien, betrieben (Kontakt: contact@florencewithlocals.com). VisitUffizi.com ist eine unabhängige Website und NICHT die offizielle Website der Uffizien. Die hier angezeigten Uffizien-Ticketprodukte verkauft das unabhängige Reisebüro Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florenz (FI), Italien, USt-IdNr. IT07564730484); einige Touren werden über Partner gebucht, die uns eine Provision zahlen."
   },
-  sections: [
+  "sections": [
     {
-      title: "1. Wer Wir Sind",
-      paragraphs: [
-        "Verantwortlicher im Sinne der DSGVO für die über diese Website verarbeiteten personenbezogenen Daten ist Florence With Locals S.r.l. VisitUffizi.com ist eine unabhängige Reiseinformations- und Buchungswebsite. Wir bieten umfassende Informationen über die Uffizien, verkaufen Uffizien-Ticketprodukte direkt (Florence With Locals S.r.l., über unseren Bokun-basierten Checkout) und verlinken für Führungen auf Drittpartner.",
-        "Wir sind nicht verbunden mit, unterstützt von oder offiziell verbunden mit den Gallerie degli Uffizi, dem italienischen Kulturministerium oder der Stadt Florenz.",
-      ],
+      "title": "1. Verantwortlicher",
+      "paragraphs": [
+        "Verantwortlicher für diese Website ist Dhanushka Gunawardana, Florenz, Italien. Bei Datenschutzfragen erreichen Sie mich unter contact@florencewithlocals.com.",
+        "Wir sind nicht mit den Gallerie degli Uffizi, dem italienischen Kulturministerium oder der Stadt Florenz verbunden."
+      ]
     },
     {
-      title: "2. Informationen, Die Wir Sammeln",
-      paragraphs: [
-        "Wenn Sie unsere Website besuchen, können wir folgende Informationen sammeln:",
+      "title": "2. Welche Daten wir verarbeiten, wozu, auf welcher Rechtsgrundlage und wie lange",
+      "paragraphs": [
+        "Die Website hat keine Benutzerkonten und keine Formulare. Wir verarbeiten personenbezogene Daten nur in folgenden Fällen:"
       ],
-      list: [
-        "Browser- und Geräteinformationen (Browsertyp, Betriebssystem, Bildschirmauflösung)",
-        "Nutzungsdaten (besuchte Seiten, Verweildauer, Navigationsmuster)",
-        "Cookies und Tracking-Kennungen (für Analysen und Werbung)",
-        "IP-Adresse und ungefährer geografischer Standort",
-        "Verweisquelle (wie Sie unsere Website gefunden haben)",
-      ],
+      "list": [
+        "Besuch der Website (Server-Logs). Unser Hosting-Anbieter erfasst technische Daten wie IP-Adresse, Datum und Uhrzeit, aufgerufene Seite und Browsertyp, um die Seiten auszuliefern und die Website vor Angriffen zu schützen. Rechtsgrundlage: unser berechtigtes Interesse am sicheren Betrieb der Website (Art. 6 Abs. 1 lit. f DSGVO). Die Logs werden nur so lange gespeichert, wie es die Log-Rotation des Hosting-Anbieters vorsieht, und dann gelöscht.",
+        "Ihre Einwilligungsentscheidung. Googles Einwilligungsplattform speichert Ihre Entscheidung in einem Cookie, damit sie bei späteren Besuchen beachtet wird. Rechtsgrundlage: unsere Pflicht zum Nachweis der Einwilligung (Art. 6 Abs. 1 lit. c und Art. 7 Abs. 1 DSGVO). Speicherdauer: 13 Monate.",
+        "Statistik (Google Analytics 4), nur mit Ihrer Einwilligung. Zufällige Kennungen, aufgerufene Seiten, Geräte- und Browsertyp, ungefährer Standort und wie Sie auf die Website gelangt sind. Rechtsgrundlage: Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und Art. 122 des italienischen Datenschutzgesetzes). Speicherdauer: die in unserer Google-Analytics-Property eingestellte Frist, höchstens 14 Monate.",
+        "Werbung (Google AdSense). Mit Ihrer Einwilligung verwendet Google Cookies, um Anzeigen auszuliefern, zu messen und zu personalisieren. Ohne Einwilligung kann Google eingeschränkte, nicht personalisierte Anzeigen zeigen. Google entscheidet als eigenständiger Verantwortlicher, wie diese Daten genutzt werden. Rechtsgrundlage für Cookies: Einwilligung (Art. 122 des italienischen Datenschutzgesetzes).",
+        "GetYourGuide-Widgets, nur mit Ihrer Einwilligung. GetYourGuide speichert Kennungen in Ihrem Browser, um seine Tourliste anzuzeigen und Buchungen unserem Partnerkonto zuzuordnen. Rechtsgrundlage: Einwilligung.",
+        "Ticketbuchungen. Die Ticketprodukte auf dieser Website verkauft Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florenz (FI), Italien, USt-IdNr. IT07564730484) über seinen eigenen Checkout auf widgets.bokun.io. Florence With Locals S.r.l. ist Verantwortlicher für die dort eingegebenen Daten; es gilt deren beim Checkout angezeigte Datenschutzerklärung. Diese Website verlinkt nur auf den Checkout und erhält keine Buchungs- oder Zahlungsdaten.",
+        "E-Mails an uns. Wir nutzen Ihre Nachricht und Kontaktdaten, um zu antworten. Rechtsgrundlage: von Ihnen angefragte vorvertragliche Maßnahmen oder unser berechtigtes Interesse an der Beantwortung von Anfragen. Speicherdauer: so lange, wie es die Bearbeitung erfordert."
+      ]
     },
     {
-      title: "3. Wie Wir Ihre Informationen Verwenden",
-      paragraphs: [
-        "Wir verwenden gesammelte Informationen für folgende Zwecke:",
+      "title": "3. Empfänger",
+      "paragraphs": [
+        "Wir geben personenbezogene Daten nur im erforderlichen Umfang weiter an:"
       ],
-      list: [
-        "Verbesserung der Website-Funktionalität und Benutzererfahrung",
-        "Analyse von Traffic-Mustern und beliebten Inhalten",
-        "Bereitstellung zielgerichteter Werbung über Google AdSense",
-        "Verfolgung von Affiliate-Conversions und Provisionen",
-        "Erfüllung rechtlicher Verpflichtungen",
-        "Verhinderung von Betrug und Missbrauch",
-      ],
+      "list": [
+        "Hostinger (Hostinger International Ltd.), unseren Hosting- und Content-Delivery-Anbieter, als Auftragsverarbeiter.",
+        "Florence With Locals S.r.l., das Reisebüro, das die Ticketprodukte verkauft, für Buchungen in dessen Checkout, als eigenständiger Verantwortlicher.",
+        "Google Ireland Limited und Google LLC: Google Analytics als unser Auftragsverarbeiter; Google AdSense und Googles Einwilligungsplattform, für die Google als eigenständiger Verantwortlicher handelt.",
+        "GetYourGuide Deutschland GmbH (Berlin, Deutschland), für ihre Widgets und für Touren, die Sie auf ihrer Website buchen, als eigenständiger Verantwortlicher.",
+        "Behörden, soweit gesetzlich vorgeschrieben."
+      ]
     },
     {
-      title: "4. Cookies und Tracking-Technologien",
-      paragraphs: [
-        "Wir verwenden Cookies und ähnliche Tracking-Technologien, um Ihre Erfahrung zu verbessern:",
-      ],
-      list: [
-        "Essentielle Cookies: Erforderlich für Website-Funktionalität",
-        "Analyse-Cookies: Google Analytics 4 für Traffic-Analyse",
-        "Werbe-Cookies: Google AdSense für personalisierte Anzeigen",
-        "Affiliate-Cookies: Verfolgen von Buchungen und Zuordnung von Provisionen",
-        "",
-        "Sie können Cookie-Einstellungen über Ihre Browsereinstellungen oder unser Cookie-Zustimmungsbanner steuern. Beachten Sie, dass das Deaktivieren von Cookies die Website-Funktionalität beeinträchtigen kann.",
-      ],
+      "title": "4. Übermittlungen außerhalb des EWR",
+      "paragraphs": [
+        "Google kann Daten in den USA verarbeiten. Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert, für das die Europäische Kommission im Juli 2023 einen Angemessenheitsbeschluss erlassen hat; die Datenverarbeitungsbedingungen von Google enthalten zudem die Standardvertragsklauseln der Europäischen Kommission. Unsere übrigen oben genannten Anbieter haben ihren Sitz im EWR."
+      ]
     },
     {
-      title: "5. Drittanbieterdienste",
-      paragraphs: [
-        "Unsere Website integriert folgende Drittanbieterdienste:",
-      ],
-      list: [
-        "Google Analytics: Traffic-Analyse und Verfolgung des Benutzerverhaltens",
-        "Google AdSense: Display-Werbung",
-        "Bokun: Online-Checkout für die von Florence With Locals S.r.l. verkauften Ticketprodukte (verarbeitet Ihre Buchungs- und Zahlungsdaten)",
-        "GetYourGuide: Tourbuchung (Affiliate-Partner)",
-        "Tiqets: Ticketbuchung (Affiliate-Partner)",
-        "Viator: Tourbuchung (Affiliate-Partner)",
-        "",
-        "Diese Dienste haben ihre eigenen Datenschutzrichtlinien und Datenpraktiken. Wenn Sie auf Affiliate-Links klicken oder über unsere Partner buchen, unterliegen Sie deren Datenschutzrichtlinien.",
-      ],
+      "title": "5. Ihre Rechte",
+      "paragraphs": [
+        "Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch und Datenübertragbarkeit. Beruht die Verarbeitung auf Einwilligung, können Sie diese jederzeit widerrufen, ohne dass die bisherige Verarbeitung berührt wird; für Cookies nutzen Sie den Link \"Datenschutz- und Cookie-Einstellungen\" unten auf jeder Seite. Zur Ausübung Ihrer Rechte schreiben Sie an contact@florencewithlocals.com.",
+        "Sie haben außerdem das Recht, Beschwerde bei der italienischen Datenschutzbehörde (Garante per la protezione dei dati personali, Piazza Venezia 11, 00187 Rom, www.garanteprivacy.it) oder bei der Aufsichtsbehörde des EU-Landes einzulegen, in dem Sie leben oder arbeiten."
+      ]
     },
     {
-      title: "6. Affiliate-Offenlegung",
-      paragraphs: [
-        "Uffizien-Ticketprodukte auf dieser Website werden direkt von Florence With Locals S.r.l. verkauft. Für Führungen, die über Partner (GetYourGuide, Tiqets, Viator und andere) über unsere Affiliate-Links gebucht werden, erhalten wir eine Provision ohne zusätzliche Kosten für Sie.",
-        "Diese Provisionen helfen dabei, den Betrieb und die Wartung dieser Website zu unterstützen. Unsere Affiliate-Beziehungen beeinflussen nicht unsere redaktionellen Inhalte oder Empfehlungen - wir empfehlen nur Dienste, von denen wir glauben, dass sie echten Mehrwert für Besucher bieten.",
-      ],
+      "title": "6. Müssen Sie Daten angeben?",
+      "paragraphs": [
+        "Sie können die Website nutzen, ohne personenbezogene Daten anzugeben und ohne optionale Cookies zu akzeptieren. Für eine Ticketbuchung geben Sie Ihre Daten im Checkout von Florence With Locals S.r.l. an; ohne sie kann die Buchung nicht abgeschlossen werden."
+      ]
     },
     {
-      title: "7. Datenspeicherung",
-      paragraphs: [
-        "Wir speichern Website-Analysedaten für bis zu 26 Monate (Google Analytics Standard). Cookie-Daten laufen entsprechend der Lebensdauer des spezifischen Cookies ab (typischerweise 1-2 Jahre).",
-        "Sie können jederzeit die Löschung Ihrer Daten anfordern, indem Sie uns kontaktieren.",
-      ],
+      "title": "7. Automatisierte Entscheidungen",
+      "paragraphs": [
+        "Wir treffen keine ausschließlich automatisierten Entscheidungen mit rechtlicher oder ähnlich erheblicher Wirkung für Sie. Wenn Sie personalisierte Anzeigen zulassen, wählt Google Anzeigen nach Ihren Interessen aus; wie, erklärt die Datenschutzerklärung von Google."
+      ]
     },
     {
-      title: "8. Ihre Rechte (DSGVO)",
-      paragraphs: [
-        "Wenn Sie sich in der Europäischen Union befinden, haben Sie folgende Rechte:",
-      ],
-      list: [
-        "Recht auf Zugang: Eine Kopie der über Sie gespeicherten Daten anfordern",
-        "Recht auf Berichtigung: Unrichtige Daten korrigieren",
-        "Recht auf Löschung: Löschung Ihrer Daten anfordern",
-        "Recht auf Einschränkung der Verarbeitung: Einschränken, wie wir Ihre Daten verwenden",
-        "Recht auf Datenübertragbarkeit: Ihre Daten in einem portablen Format erhalten",
-        "Widerspruchsrecht: Widerspruch gegen Verarbeitung auf Basis berechtigter Interessen",
-        "Recht auf Widerruf der Einwilligung: Cookie-Zustimmung jederzeit widerrufen",
-      ],
+      "title": "8. Kinder",
+      "paragraphs": [
+        "Die Website richtet sich nicht an Kinder unter 14 Jahren, und wir erheben wissentlich keine Daten von ihnen."
+      ]
     },
     {
-      title: "9. Datenschutz für Kinder",
-      paragraphs: [
-        "Unsere Website richtet sich nicht an Kinder unter 16 Jahren. Wir sammeln wissentlich keine persönlichen Informationen von Kindern. Wenn Sie glauben, dass wir Informationen von einem Kind gesammelt haben, kontaktieren Sie uns bitte sofort.",
-      ],
+      "title": "9. Sicherheit",
+      "paragraphs": [
+        "Die Website wird nur über HTTPS ausgeliefert und ist eine statische Website ohne Datenbank und Login. Wir verwenden Sicherheits-Header und halten unsere Software aktuell. Keine Übertragung über das Internet ist vollständig sicher."
+      ]
     },
     {
-      title: "10. Internationale Datenübertragungen",
-      paragraphs: [
-        "Ihre Informationen können in Länder außerhalb des Europäischen Wirtschaftsraums übertragen und verarbeitet werden, einschließlich der Vereinigten Staaten (Google Analytics, Google AdSense). Wir stellen sicher, dass für solche Übertragungen angemessene Schutzmaßnahmen vorhanden sind.",
-      ],
-    },
-    {
-      title: "11. Sicherheit",
-      paragraphs: [
-        "Wir implementieren angemessene Sicherheitsmaßnahmen zum Schutz Ihrer Informationen. Allerdings ist keine Internetübertragung vollständig sicher. Wir können die absolute Sicherheit der an unsere Website übertragenen Daten nicht garantieren.",
-      ],
-    },
-    {
-      title: "12. Änderungen an Dieser Richtlinie",
-      paragraphs: [
-        "Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Änderungen werden auf dieser Seite mit einem aktualisierten Revisionsdatum veröffentlicht. Wir empfehlen Ihnen, diese Richtlinie regelmäßig zu überprüfen.",
-      ],
-    },
+      "title": "10. Änderungen dieser Erklärung",
+      "paragraphs": [
+        "Wir aktualisieren diese Erklärung, wenn sich unsere Verarbeitung ändert, und zeigen oben das Datum der letzten Aktualisierung an."
+      ]
+    }
   ],
-  contact: {
-    title: "Kontaktieren Sie Uns",
-    text: "Wenn Sie Fragen zu dieser Datenschutzerklärung haben oder Ihre Datenschutzrechte ausüben möchten, kontaktieren Sie bitte Florence With Locals S.r.l. unter contact@florencewithlocals.com oder per Post an Via Taddea 35/R, 50123 Florenz (FI), Italien.",
-  },
+  "contact": {
+    "title": "Kontakt",
+    "text": "Bei Fragen zu dieser Erklärung oder zur Ausübung Ihrer Rechte schreiben Sie an Dhanushka Gunawardana unter contact@florencewithlocals.com."
+  }
 };
 
 const fr: PrivacyContent = {
-  meta: {
-    title: "Politique de Confidentialité | Visit Uffizi",
-    description:
-      "Politique de confidentialité de VisitUffizi.com - site indépendant exploité par Florence With Locals S.r.l. proposant informations sur la Galerie des Offices, billets et réservation de visites.",
+  "meta": {
+    "title": "Politique de confidentialité | Visit Uffizi",
+    "description": "Comment Dhanushka Gunawardana, qui exploite visituffizi.com, traite les données personnelles : mesure d'audience, publicité, widgets partenaires, bases légales, conservation et vos droits."
   },
-  breadcrumb: "Politique de Confidentialité",
-  h1: "Politique de Confidentialité",
-  lastUpdated: "Dernière mise à jour : 12 mars 2026",
-  disclaimer: {
-    title: "Avis Important",
-    text: "Ce site est exploité par Florence With Locals S.r.l. — Via Taddea 35/R, 50123 Florence (FI), Italie · TVA IT07564730484 · Registre des entreprises de Florence n° 07564730484 · REA FI-712305 · Contact : contact@florencewithlocals.com. VisitUffizi.com est un site indépendant fournissant des informations et des services de réservation pour la Galerie des Offices à Florence. Nous ne sommes PAS le site officiel de la Galerie des Offices. Il s'agit d'un site commercial : les produits billetterie sont vendus par Florence With Locals S.r.l., et nous pouvons percevoir des commissions sur les réservations de visites effectuées via des liens partenaires.",
+  "breadcrumb": "Politique de confidentialité",
+  "h1": "Politique de confidentialité",
+  "lastUpdated": "Dernière mise à jour : 14 décembre 2026",
+  "disclaimer": {
+    "title": "Avis important",
+    "text": "Ce site est exploité par Dhanushka Gunawardana, Florence, Italie (contact : contact@florencewithlocals.com). VisitUffizi.com est un site indépendant et n'est PAS le site officiel de la Galerie des Offices. Les billets pour les Offices présentés sur ce site sont vendus par l'agence de voyages indépendante Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italie, n° TVA IT07564730484) ; certaines visites sont réservées via des partenaires qui nous versent une commission."
   },
-  sections: [
+  "sections": [
     {
-      title: "1. Qui Nous Sommes",
-      paragraphs: [
-        "Le responsable du traitement des données personnelles collectées via ce site est Florence With Locals S.r.l. VisitUffizi.com est un site indépendant d'information touristique et de réservation. Nous fournissons des informations complètes sur la Galerie des Offices, vendons directement des produits billetterie pour les Offices (Florence With Locals S.r.l., via notre système de paiement propulsé par Bokun) et renvoyons vers des partenaires tiers pour les visites guidées.",
-        "Nous ne sommes pas affiliés, approuvés ou officiellement connectés aux Gallerie degli Uffizi, au Ministère de la Culture italien ou à la ville de Florence.",
-      ],
+      "title": "1. Responsable du traitement",
+      "paragraphs": [
+        "Le responsable du traitement de ce site est Dhanushka Gunawardana, Florence, Italie. Pour toute question relative à la vie privée, écrivez à contact@florencewithlocals.com.",
+        "Nous ne sommes pas affiliés aux Gallerie degli Uffizi, au ministère italien de la Culture ni à la Ville de Florence."
+      ]
     },
     {
-      title: "2. Informations que Nous Collectons",
-      paragraphs: [
-        "Lorsque vous visitez notre site web, nous pouvons collecter les informations suivantes :",
+      "title": "2. Quelles données, pourquoi, sur quelle base légale et pour combien de temps",
+      "paragraphs": [
+        "Le site n'a ni comptes utilisateurs ni formulaires. Nous ne traitons des données personnelles que dans les cas suivants :"
       ],
-      list: [
-        "Informations sur le navigateur et l'appareil (type de navigateur, système d'exploitation, résolution d'écran)",
-        "Données d'utilisation (pages visitées, temps passé, modèles de navigation)",
-        "Cookies et identifiants de suivi (pour l'analyse et la publicité)",
-        "Adresse IP et localisation géographique approximative",
-        "Source de référence (comment vous avez trouvé notre site web)",
-      ],
+      "list": [
+        "Navigation (journaux du serveur). Notre hébergeur enregistre des données techniques comme l'adresse IP, la date et l'heure, la page demandée et le type de navigateur afin de servir les pages et de protéger le site contre les attaques. Base légale : notre intérêt légitime à exploiter un site sécurisé (art. 6.1.f RGPD). Les journaux ne sont conservés que pendant la période de rotation prévue par notre hébergeur, puis supprimés.",
+        "Votre choix de consentement. La plateforme de consentement de Google enregistre votre choix dans un cookie afin de le respecter lors de vos visites suivantes. Base légale : notre obligation de prouver le consentement (art. 6.1.c et 7.1 RGPD). Durée : 13 mois.",
+        "Mesure d'audience (Google Analytics 4), uniquement avec votre consentement. Identifiants aléatoires, pages consultées, type d'appareil et de navigateur, localisation approximative et provenance de la visite. Base légale : consentement (art. 6.1.a RGPD et art. 122 du Code italien de la vie privée). Durée : la période définie dans notre propriété Google Analytics, 14 mois au maximum.",
+        "Publicité (Google AdSense). Avec votre consentement, Google utilise des cookies pour diffuser, mesurer et personnaliser les annonces. Sans consentement, Google peut afficher des annonces limitées non personnalisées. Google décide de l'usage de ces données en tant que responsable indépendant. Base légale pour les cookies : consentement (art. 122 du Code italien de la vie privée).",
+        "Widgets GetYourGuide, uniquement avec votre consentement. GetYourGuide enregistre des identifiants dans votre navigateur pour afficher sa liste de visites et attribuer les réservations à notre compte partenaire. Base légale : consentement.",
+        "Réservation de billets. Les billets proposés sur ce site sont vendus par Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italie, n° TVA IT07564730484) via son propre système de commande sur widgets.bokun.io. Florence With Locals S.r.l. est responsable des données que vous y saisissez, et sa politique de confidentialité affichée lors de la commande s'applique. Ce site renvoie seulement vers la commande et ne reçoit pas vos données de réservation ou de paiement.",
+        "E-mails que vous nous envoyez. Nous utilisons votre message et vos coordonnées pour vous répondre. Base légale : mesures précontractuelles que vous demandez ou notre intérêt légitime à répondre aux demandes. Durée : le temps nécessaire au traitement de votre demande."
+      ]
     },
     {
-      title: "3. Comment Nous Utilisons Vos Informations",
-      paragraphs: [
-        "Nous utilisons les informations collectées aux fins suivantes :",
+      "title": "3. Destinataires",
+      "paragraphs": [
+        "Nous ne partageons des données personnelles qu'avec les destinataires suivants, dans la mesure nécessaire :"
       ],
-      list: [
-        "Améliorer les fonctionnalités du site web et l'expérience utilisateur",
-        "Analyser les modèles de trafic et le contenu populaire",
-        "Diffuser de la publicité ciblée via Google AdSense",
-        "Suivre les conversions et les commissions d'affiliation",
-        "Respecter les obligations légales",
-        "Prévenir la fraude et les abus",
-      ],
+      "list": [
+        "Hostinger (Hostinger International Ltd.), notre hébergeur et fournisseur de diffusion de contenu, en tant que sous-traitant.",
+        "Florence With Locals S.r.l., l'agence de voyages qui vend les billets, pour les réservations effectuées sur sa page de commande, en tant que responsable indépendant.",
+        "Google Ireland Limited et Google LLC : Google Analytics en tant que notre sous-traitant ; Google AdSense et la plateforme de consentement de Google, pour lesquels Google agit en tant que responsable indépendant.",
+        "GetYourGuide Deutschland GmbH (Berlin, Allemagne), pour ses widgets et pour les visites que vous réservez sur son site, en tant que responsable indépendant.",
+        "Les autorités publiques, lorsque la loi l'exige."
+      ]
     },
     {
-      title: "4. Cookies et Technologies de Suivi",
-      paragraphs: [
-        "Nous utilisons des cookies et des technologies de suivi similaires pour améliorer votre expérience :",
-      ],
-      list: [
-        "Cookies essentiels : Requis pour les fonctionnalités du site web",
-        "Cookies analytiques : Google Analytics 4 pour l'analyse du trafic",
-        "Cookies publicitaires : Google AdSense pour les annonces personnalisées",
-        "Cookies d'affiliation : Suivre les réservations et attribuer les commissions",
-        "",
-        "Vous pouvez contrôler les préférences de cookies via les paramètres de votre navigateur ou notre bannière de consentement aux cookies. Notez que la désactivation des cookies peut affecter les fonctionnalités du site web.",
-      ],
+      "title": "4. Transferts hors de l'EEE",
+      "paragraphs": [
+        "Google peut traiter des données aux États-Unis. Google LLC est certifiée au titre du EU-US Data Privacy Framework, qui a fait l'objet d'une décision d'adéquation de la Commission européenne en juillet 2023, et les conditions de traitement des données de Google incluent également les clauses contractuelles types de la Commission européenne. Nos autres prestataires mentionnés ci-dessus sont établis dans l'EEE."
+      ]
     },
     {
-      title: "5. Services Tiers",
-      paragraphs: [
-        "Notre site web s'intègre aux services tiers suivants :",
-      ],
-      list: [
-        "Google Analytics : Analyse du trafic et suivi du comportement des utilisateurs",
-        "Google AdSense : Publicité display",
-        "Bokun : système de paiement en ligne pour les produits billetterie vendus par Florence With Locals S.r.l. (traite vos données de réservation et de paiement)",
-        "GetYourGuide : Réservation de visites (partenaire affilié)",
-        "Tiqets : Réservation de billets (partenaire affilié)",
-        "Viator : Réservation de visites (partenaire affilié)",
-        "",
-        "Ces services ont leurs propres politiques de confidentialité et pratiques de données. Lorsque vous cliquez sur des liens d'affiliation ou réservez via nos partenaires, vous serez soumis à leurs politiques de confidentialité.",
-      ],
+      "title": "5. Vos droits",
+      "paragraphs": [
+        "Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité. Lorsque le traitement repose sur le consentement, vous pouvez le retirer à tout moment sans remettre en cause le traitement antérieur ; pour les cookies, utilisez le lien « Paramètres de confidentialité et cookies » en bas de chaque page. Pour exercer vos droits, écrivez à contact@florencewithlocals.com.",
+        "Vous pouvez également introduire une réclamation auprès de l'autorité italienne de protection des données, le Garante per la protezione dei dati personali (Piazza Venezia 11, 00187 Rome, www.garanteprivacy.it), ou auprès de l'autorité du pays de l'UE où vous vivez ou travaillez."
+      ]
     },
     {
-      title: "6. Divulgation d'Affiliation",
-      paragraphs: [
-        "Les produits billetterie pour les Offices présents sur ce site sont vendus directement par Florence With Locals S.r.l. Pour les visites guidées réservées auprès de partenaires (GetYourGuide, Tiqets, Viator et autres) via nos liens d'affiliation, nous percevons une commission sans frais supplémentaires pour vous.",
-        "Ces commissions aident à soutenir le fonctionnement et la maintenance de ce site web. Nos relations d'affiliation n'influencent pas notre contenu éditorial ou nos recommandations - nous ne recommandons que des services qui, selon nous, offrent une réelle valeur aux visiteurs.",
-      ],
+      "title": "6. Êtes-vous obligé de fournir vos données ?",
+      "paragraphs": [
+        "Vous pouvez consulter le site sans fournir de données personnelles et sans accepter de cookies facultatifs. Pour réserver un billet, vous fournissez vos données à Florence With Locals S.r.l. sur sa page de commande ; sans elles, la réservation ne peut pas être finalisée."
+      ]
     },
     {
-      title: "7. Conservation des Données",
-      paragraphs: [
-        "Nous conservons les données d'analyse du site web pendant jusqu'à 26 mois (par défaut Google Analytics). Les données de cookies expirent selon la durée de vie du cookie spécifique (généralement 1 à 2 ans).",
-        "Vous pouvez demander la suppression de vos données à tout moment en nous contactant.",
-      ],
+      "title": "7. Décisions automatisées",
+      "paragraphs": [
+        "Nous ne prenons aucune décision fondée exclusivement sur un traitement automatisé produisant des effets juridiques ou similaires à votre égard. Si vous acceptez les annonces personnalisées, Google choisit les annonces selon vos centres d'intérêt ; la politique de confidentialité de Google explique comment."
+      ]
     },
     {
-      title: "8. Vos Droits (RGPD)",
-      paragraphs: [
-        "Si vous êtes situé dans l'Union européenne, vous avez les droits suivants :",
-      ],
-      list: [
-        "Droit d'accès : Demander une copie des données que nous détenons sur vous",
-        "Droit de rectification : Corriger les données inexactes",
-        "Droit à l'effacement : Demander la suppression de vos données",
-        "Droit de limiter le traitement : Limiter la façon dont nous utilisons vos données",
-        "Droit à la portabilité des données : Recevoir vos données dans un format portable",
-        "Droit d'opposition : S'opposer au traitement basé sur des intérêts légitimes",
-        "Droit de retirer le consentement : Retirer le consentement aux cookies à tout moment",
-      ],
+      "title": "8. Mineurs",
+      "paragraphs": [
+        "Le site ne s'adresse pas aux enfants de moins de 14 ans et nous ne collectons pas sciemment leurs données."
+      ]
     },
     {
-      title: "9. Confidentialité des Enfants",
-      paragraphs: [
-        "Notre site web n'est pas destiné aux enfants de moins de 16 ans. Nous ne collectons pas sciemment d'informations personnelles auprès des enfants. Si vous pensez que nous avons collecté des informations auprès d'un enfant, veuillez nous contacter immédiatement.",
-      ],
+      "title": "9. Sécurité",
+      "paragraphs": [
+        "Le site est servi uniquement en HTTPS et c'est un site statique sans base de données ni connexion. Nous utilisons des en-têtes de sécurité et maintenons nos logiciels à jour. Aucune transmission sur internet n'est totalement sûre."
+      ]
     },
     {
-      title: "10. Transferts Internationaux de Données",
-      paragraphs: [
-        "Vos informations peuvent être transférées et traitées dans des pays en dehors de l'Espace économique européen, y compris aux États-Unis (Google Analytics, Google AdSense). Nous nous assurons que des garanties appropriées sont en place pour ces transferts.",
-      ],
-    },
-    {
-      title: "11. Sécurité",
-      paragraphs: [
-        "Nous mettons en œuvre des mesures de sécurité raisonnables pour protéger vos informations. Cependant, aucune transmission sur Internet n'est complètement sécurisée. Nous ne pouvons pas garantir la sécurité absolue des données transmises à notre site web.",
-      ],
-    },
-    {
-      title: "12. Modifications de Cette Politique",
-      paragraphs: [
-        "Nous pouvons mettre à jour cette politique de confidentialité de temps en temps. Les modifications seront publiées sur cette page avec une date de révision mise à jour. Nous vous encourageons à consulter régulièrement cette politique.",
-      ],
-    },
+      "title": "10. Modifications de cette politique",
+      "paragraphs": [
+        "Nous mettons cette politique à jour lorsque nos traitements changent et indiquons en haut la date de la dernière mise à jour."
+      ]
+    }
   ],
-  contact: {
-    title: "Contactez-nous",
-    text: "Si vous avez des questions sur cette politique de confidentialité ou souhaitez exercer vos droits sur les données, veuillez contacter Florence With Locals S.r.l. à contact@florencewithlocals.com ou par courrier à Via Taddea 35/R, 50123 Florence (FI), Italie.",
-  },
+  "contact": {
+    "title": "Nous contacter",
+    "text": "Pour toute question sur cette politique ou pour exercer vos droits, écrivez à Dhanushka Gunawardana à contact@florencewithlocals.com."
+  }
 };
 
 const es: PrivacyContent = {
-  meta: {
-    title: "Política de Privacidad | Visit Uffizi",
-    description:
-      "Política de privacidad para VisitUffizi.com - el sitio web independiente gestionado por Florence With Locals S.r.l. con información sobre la Galería Uffizi, entradas y reserva de tours.",
+  "meta": {
+    "title": "Política de Privacidad | Visit Uffizi",
+    "description": "Cómo trata Dhanushka Gunawardana, que gestiona visituffizi.com, los datos personales: analítica, publicidad, widgets de socios, bases jurídicas, conservación y tus derechos."
   },
-  breadcrumb: "Política de Privacidad",
-  h1: "Política de Privacidad",
-  lastUpdated: "Última actualización: 12 de marzo de 2026",
-  disclaimer: {
-    title: "Aviso Importante",
-    text: "Este sitio web está gestionado por Florence With Locals S.r.l. — Via Taddea 35/R, 50123 Florencia (FI), Italia · IVA IT07564730484 · Registro Mercantil de Florencia n.º 07564730484 · REA FI-712305 · Contacto: contact@florencewithlocals.com. VisitUffizi.com es un sitio web independiente que proporciona información y servicios de reserva para la Galería Uffizi en Florencia. NO somos el sitio web oficial de la Galería Uffizi. Este es un sitio web comercial: los productos de entradas los vende Florence With Locals S.r.l., y podemos recibir comisiones por las reservas de tours realizadas a través de enlaces de socios.",
+  "breadcrumb": "Política de Privacidad",
+  "h1": "Política de Privacidad",
+  "lastUpdated": "Última actualización: 14 de diciembre de 2026",
+  "disclaimer": {
+    "title": "Aviso importante",
+    "text": "Este sitio web lo gestiona Dhanushka Gunawardana, Florencia, Italia (contacto: contact@florencewithlocals.com). VisitUffizi.com es un sitio independiente y NO es el sitio oficial de las Galerías Uffizi. Los productos de entrada a los Uffizi de este sitio los vende la agencia de viajes independiente Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florencia (FI), Italia, NIF-IVA IT07564730484); algunos tours se reservan a través de socios que nos pagan una comisión."
   },
-  sections: [
+  "sections": [
     {
-      title: "1. Quiénes Somos",
-      paragraphs: [
-        "El responsable del tratamiento de los datos personales recogidos a través de este sitio web es Florence With Locals S.r.l. VisitUffizi.com es un sitio web independiente de información turística y reservas. Proporcionamos información completa sobre la Galería Uffizi, vendemos directamente productos de entradas para los Uffizi (Florence With Locals S.r.l., a través de nuestro sistema de compra basado en Bokun) y enlazamos a socios externos para las visitas guiadas.",
-        "No estamos afiliados, respaldados o conectados oficialmente con las Gallerie degli Uffizi, el Ministerio de Cultura italiano o la ciudad de Florencia.",
-      ],
+      "title": "1. Responsable del tratamiento",
+      "paragraphs": [
+        "El responsable del tratamiento de este sitio es Dhanushka Gunawardana, Florencia, Italia. Para cuestiones de privacidad, escribe a contact@florencewithlocals.com.",
+        "No estamos afiliados a las Gallerie degli Uffizi, al Ministerio de Cultura italiano ni al Ayuntamiento de Florencia."
+      ]
     },
     {
-      title: "2. Información que Recopilamos",
-      paragraphs: [
-        "Cuando visita nuestro sitio web, podemos recopilar la siguiente información:",
+      "title": "2. Qué datos tratamos, para qué, con qué base jurídica y durante cuánto tiempo",
+      "paragraphs": [
+        "El sitio no tiene cuentas de usuario ni formularios. Solo tratamos datos personales en los casos siguientes:"
       ],
-      list: [
-        "Información del navegador y dispositivo (tipo de navegador, sistema operativo, resolución de pantalla)",
-        "Datos de uso (páginas visitadas, tiempo dedicado, patrones de navegación)",
-        "Cookies e identificadores de seguimiento (para análisis y publicidad)",
-        "Dirección IP y ubicación geográfica aproximada",
-        "Fuente de referencia (cómo encontró nuestro sitio web)",
-      ],
+      "list": [
+        "Navegación (registros del servidor). Nuestro proveedor de alojamiento registra datos técnicos como la dirección IP, la fecha y la hora, la página solicitada y el tipo de navegador para servir las páginas y proteger el sitio frente a ataques. Base jurídica: nuestro interés legítimo en gestionar un sitio seguro (art. 6.1.f RGPD). Los registros se conservan solo durante el periodo de rotación de nuestro proveedor de alojamiento y después se eliminan.",
+        "Tu decisión sobre el consentimiento. La plataforma de consentimiento de Google guarda tu decisión en una cookie para respetarla en visitas posteriores. Base jurídica: nuestra obligación de acreditar el consentimiento (arts. 6.1.c y 7.1 RGPD). Conservación: 13 meses.",
+        "Analítica (Google Analytics 4), solo con tu consentimiento. Identificadores aleatorios, páginas vistas, tipo de dispositivo y navegador, ubicación aproximada y cómo llegaste al sitio. Base jurídica: consentimiento (art. 6.1.a RGPD y art. 122 del Código de privacidad italiano). Conservación: el periodo configurado en nuestra propiedad de Google Analytics, como máximo 14 meses.",
+        "Publicidad (Google AdSense). Con tu consentimiento, Google usa cookies para mostrar, medir y personalizar anuncios. Sin consentimiento, Google puede mostrar anuncios limitados no personalizados. Google decide cómo usa estos datos como responsable independiente. Base jurídica para las cookies: consentimiento (art. 122 del Código de privacidad italiano).",
+        "Widgets de GetYourGuide, solo con tu consentimiento. GetYourGuide guarda identificadores en tu navegador para mostrar su lista de tours y atribuir las reservas a nuestra cuenta de socio. Base jurídica: consentimiento.",
+        "Reservas de entradas. Los productos de entrada de este sitio los vende Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florencia (FI), Italia, NIF-IVA IT07564730484) a través de su propio proceso de compra en widgets.bokun.io. Florence With Locals S.r.l. es responsable de los datos que introduces allí y se aplica su política de privacidad mostrada en la compra. Este sitio solo enlaza al proceso de compra y no recibe tus datos de reserva ni de pago.",
+        "Correos que nos envías. Usamos tu mensaje y tus datos de contacto para responderte. Base jurídica: medidas precontractuales que nos solicitas o nuestro interés legítimo en responder consultas. Conservación: el tiempo necesario para gestionar tu solicitud."
+      ]
     },
     {
-      title: "3. Cómo Usamos Su Información",
-      paragraphs: [
-        "Usamos la información recopilada para los siguientes propósitos:",
+      "title": "3. Destinatarios",
+      "paragraphs": [
+        "Solo compartimos datos personales con los siguientes destinatarios, en la medida necesaria:"
       ],
-      list: [
-        "Mejorar la funcionalidad del sitio web y la experiencia del usuario",
-        "Analizar patrones de tráfico y contenido popular",
-        "Entregar publicidad dirigida a través de Google AdSense",
-        "Rastrear conversiones y comisiones de afiliados",
-        "Cumplir con obligaciones legales",
-        "Prevenir fraude y abuso",
-      ],
+      "list": [
+        "Hostinger (Hostinger International Ltd.), nuestro proveedor de alojamiento web y distribución de contenidos, como encargado del tratamiento.",
+        "Florence With Locals S.r.l., la agencia de viajes que vende los productos de entrada, para las reservas que hagas en su proceso de compra, como responsable independiente.",
+        "Google Ireland Limited y Google LLC: Google Analytics como nuestro encargado del tratamiento; Google AdSense y la plataforma de consentimiento de Google, para los que Google actúa como responsable independiente.",
+        "GetYourGuide Deutschland GmbH (Berlín, Alemania), para sus widgets y para los tours que reserves en su sitio web, como responsable independiente.",
+        "Autoridades públicas, cuando lo exija la ley."
+      ]
     },
     {
-      title: "4. Cookies y Tecnologías de Seguimiento",
-      paragraphs: [
-        "Usamos cookies y tecnologías de seguimiento similares para mejorar su experiencia:",
-      ],
-      list: [
-        "Cookies esenciales: Requeridas para la funcionalidad del sitio web",
-        "Cookies analíticas: Google Analytics 4 para análisis de tráfico",
-        "Cookies publicitarias: Google AdSense para anuncios personalizados",
-        "Cookies de afiliados: Rastrear reservas y atribuir comisiones",
-        "",
-        "Puede controlar las preferencias de cookies a través de la configuración de su navegador o nuestro banner de consentimiento de cookies. Tenga en cuenta que deshabilitar las cookies puede afectar la funcionalidad del sitio web.",
-      ],
+      "title": "4. Transferencias fuera del EEE",
+      "paragraphs": [
+        "Google puede tratar datos en Estados Unidos. Google LLC está certificada en el marco EU-US Data Privacy Framework, objeto de una decisión de adecuación de la Comisión Europea de julio de 2023, y las condiciones de tratamiento de datos de Google incluyen además las Cláusulas Contractuales Tipo de la Comisión Europea. Los demás proveedores mencionados tienen su sede en el EEE."
+      ]
     },
     {
-      title: "5. Servicios de Terceros",
-      paragraphs: [
-        "Nuestro sitio web se integra con los siguientes servicios de terceros:",
-      ],
-      list: [
-        "Google Analytics: Análisis de tráfico y seguimiento del comportamiento del usuario",
-        "Google AdSense: Publicidad display",
-        "Bokun: sistema de compra en línea para los productos de entradas vendidos por Florence With Locals S.r.l. (trata sus datos de reserva y pago)",
-        "GetYourGuide: Reserva de tours (socio afiliado)",
-        "Tiqets: Reserva de entradas (socio afiliado)",
-        "Viator: Reserva de tours (socio afiliado)",
-        "",
-        "Estos servicios tienen sus propias políticas de privacidad y prácticas de datos. Cuando hace clic en enlaces de afiliados o reserva a través de nuestros socios, estará sujeto a sus políticas de privacidad.",
-      ],
+      "title": "5. Tus derechos",
+      "paragraphs": [
+        "Tienes derecho a acceder a tus datos, a rectificarlos o suprimirlos, a limitar su tratamiento u oponerte a él y a la portabilidad. Cuando el tratamiento se basa en el consentimiento, puedes retirarlo en cualquier momento sin que afecte al tratamiento anterior; para las cookies, usa el enlace \"Configuración de privacidad y cookies\" al pie de cada página. Para ejercer tus derechos, escribe a contact@florencewithlocals.com.",
+        "También tienes derecho a presentar una reclamación ante la autoridad italiana de protección de datos, el Garante per la protezione dei dati personali (Piazza Venezia 11, 00187 Roma, www.garanteprivacy.it), o ante la autoridad del país de la UE donde vivas o trabajes."
+      ]
     },
     {
-      title: "6. Divulgación de Afiliados",
-      paragraphs: [
-        "Los productos de entradas para los Uffizi de este sitio web los vende directamente Florence With Locals S.r.l. Por las visitas guiadas reservadas a través de socios (GetYourGuide, Tiqets, Viator y otros) mediante nuestros enlaces de afiliados, recibimos una comisión sin coste adicional para usted.",
-        "Estas comisiones ayudan a apoyar el funcionamiento y mantenimiento de este sitio web. Nuestras relaciones de afiliados no influyen en nuestro contenido editorial o recomendaciones: solo recomendamos servicios que creemos que proporcionan un valor genuino a los visitantes.",
-      ],
+      "title": "6. ¿Estás obligado a facilitar tus datos?",
+      "paragraphs": [
+        "Puedes consultar el sitio sin facilitar datos personales y sin aceptar cookies opcionales. Para reservar una entrada facilitas tus datos a Florence With Locals S.r.l. en su proceso de compra; sin ellos no se puede completar la reserva."
+      ]
     },
     {
-      title: "7. Retención de Datos",
-      paragraphs: [
-        "Retenemos datos analíticos del sitio web por hasta 26 meses (predeterminado de Google Analytics). Los datos de cookies expiran según la vida útil de la cookie específica (típicamente 1-2 años).",
-        "Puede solicitar la eliminación de sus datos en cualquier momento contactándonos.",
-      ],
+      "title": "7. Decisiones automatizadas",
+      "paragraphs": [
+        "No tomamos decisiones basadas únicamente en tratamientos automatizados que produzcan efectos jurídicos o similares sobre ti. Si permites los anuncios personalizados, Google elige los anuncios según tus intereses; la política de privacidad de Google explica cómo."
+      ]
     },
     {
-      title: "8. Sus Derechos (RGPD)",
-      paragraphs: [
-        "Si se encuentra en la Unión Europea, tiene los siguientes derechos:",
-      ],
-      list: [
-        "Derecho de acceso: Solicitar una copia de los datos que tenemos sobre usted",
-        "Derecho de rectificación: Corregir datos inexactos",
-        "Derecho de supresión: Solicitar la eliminación de sus datos",
-        "Derecho de restringir el procesamiento: Limitar cómo usamos sus datos",
-        "Derecho de portabilidad de datos: Recibir sus datos en un formato portable",
-        "Derecho de oposición: Oponerse al procesamiento basado en intereses legítimos",
-        "Derecho de retirar el consentimiento: Retirar el consentimiento de cookies en cualquier momento",
-      ],
+      "title": "8. Menores",
+      "paragraphs": [
+        "El sitio no está dirigido a menores de 14 años y no recogemos sus datos de forma consciente."
+      ]
     },
     {
-      title: "9. Privacidad de los Niños",
-      paragraphs: [
-        "Nuestro sitio web no está dirigido a niños menores de 16 años. No recopilamos conscientemente información personal de niños. Si cree que hemos recopilado información de un niño, contáctenos inmediatamente.",
-      ],
+      "title": "9. Seguridad",
+      "paragraphs": [
+        "El sitio se sirve solo mediante HTTPS y es un sitio estático sin base de datos ni inicio de sesión. Usamos cabeceras de seguridad y mantenemos el software actualizado. Ninguna transmisión por internet es completamente segura."
+      ]
     },
     {
-      title: "10. Transferencias Internacionales de Datos",
-      paragraphs: [
-        "Su información puede ser transferida y procesada en países fuera del Espacio Económico Europeo, incluidos los Estados Unidos (Google Analytics, Google AdSense). Nos aseguramos de que existan salvaguardias apropiadas para tales transferencias.",
-      ],
-    },
-    {
-      title: "11. Seguridad",
-      paragraphs: [
-        "Implementamos medidas de seguridad razonables para proteger su información. Sin embargo, ninguna transmisión por Internet es completamente segura. No podemos garantizar la seguridad absoluta de los datos transmitidos a nuestro sitio web.",
-      ],
-    },
-    {
-      title: "12. Cambios en Esta Política",
-      paragraphs: [
-        "Podemos actualizar esta política de privacidad de vez en cuando. Los cambios se publicarán en esta página con una fecha de revisión actualizada. Le recomendamos que revise esta política periódicamente.",
-      ],
-    },
+      "title": "10. Cambios en esta política",
+      "paragraphs": [
+        "Actualizamos esta política cuando cambian nuestros tratamientos e indicamos arriba la fecha de la última actualización."
+      ]
+    }
   ],
-  contact: {
-    title: "Contáctenos",
-    text: "Si tiene preguntas sobre esta política de privacidad o desea ejercer sus derechos de datos, contacte con Florence With Locals S.r.l. en contact@florencewithlocals.com o por correo postal en Via Taddea 35/R, 50123 Florencia (FI), Italia.",
-  },
+  "contact": {
+    "title": "Contacto",
+    "text": "Para preguntas sobre esta política o para ejercer tus derechos, escribe a Dhanushka Gunawardana a contact@florencewithlocals.com."
+  }
 };
 
 const privacyTranslations: Record<string, PrivacyContent> = {

@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 import LanguageSwitcher from "@/components/ui/LanguageSwitcher";
 import ScrollToTopLink from "@/components/ui/ScrollToTopLink";
+import ConsentSettingsLink from "@/components/gdpr/ConsentSettingsLink";
 
 type Props = {
   locale: string;
@@ -81,6 +82,14 @@ export default function Footer({ locale }: Props) {
                     </ScrollToTopLink>
                   </li>
                 ))}
+                {col.title === t("legal") && (
+                  <li>
+                    <ConsentSettingsLink
+                      label={t("cookieSettings")}
+                      className="text-left text-sm text-white/60 underline-offset-2 transition-colors hover:text-white hover:underline"
+                    />
+                  </li>
+                )}
               </ul>
             </div>
           ))}
@@ -103,7 +112,7 @@ export default function Footer({ locale }: Props) {
         </div>
       </div>
 
-      {/* Legal operator strip (art. 2250 c.c.; D.lgs. 70/2003) */}
+      {/* Independence notice: not the official Uffizi website or ticket office */}
       <div className="w-full border-t border-white/10 bg-black/20">
         <div className="mx-auto max-w-[1200px] px-4 py-4">
           <p className="break-words text-center text-[11px] leading-relaxed text-white/40 md:text-left">

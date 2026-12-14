@@ -43,7 +43,7 @@ export default function InArticleAd({
       <ins
         ref={adRef}
         className="adsbygoogle"
-        style={{ display: "block", textAlign: "center" }}
+        style={{ display: "block", textAlign: "center", minHeight: "280px" }}
         data-ad-client="ca-pub-5190790382711375"
         data-ad-slot={adSlot}
         data-ad-layout="in-article"

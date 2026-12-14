@@ -22,803 +22,843 @@ type CookiesContent = {
 };
 
 const en: CookiesContent = {
-  meta: {
-    title: "Cookie Policy | Visit Uffizi",
-    description:
-      "Cookie policy for VisitUffizi.com. Learn about the cookies we use, how they improve your browsing experience, and how to manage your cookie preferences.",
+  "meta": {
+    "title": "Cookie Policy | Visit Uffizi",
+    "description": "Which cookies and similar technologies visituffizi.com uses, who sets them, how long they last and how to change or withdraw your consent."
   },
-  breadcrumb: "Cookie Policy",
-  h1: "Cookie Policy",
-  lastUpdated: "Last updated: March 12, 2026",
-  sections: [
+  "breadcrumb": "Cookie Policy",
+  "h1": "Cookie Policy",
+  "lastUpdated": "Last updated: 14 December 2026",
+  "sections": [
     {
-      title: "What Are Cookies?",
-      paragraphs: [
-        "Cookies are small text files that are stored on your device (computer, tablet, smartphone) when you visit a website. They help websites remember your preferences, track your activity, and provide a better user experience.",
-        "Cookies can be \"first-party\" (set by the website you're visiting) or \"third-party\" (set by external services like advertising networks).",
-      ],
+      "title": "1. Who is responsible",
+      "paragraphs": [
+        "This cookie policy covers visituffizi.com, which is run by Dhanushka Gunawardana, Florence, Italy, the data controller. Contact: contact@florencewithlocals.com.",
+        "Please read it together with our Privacy Policy, which explains how we handle personal data in general."
+      ]
     },
     {
-      title: "How We Use Cookies",
-      paragraphs: [
-        "VisitUffizi.com uses cookies for the following purposes:",
-      ],
-      list: [
-        "Essential functionality: Remember your language preference and consent choices",
-        "Analytics: Understand how visitors use our website (via Google Analytics)",
-        "Advertising: Display personalized ads (via Google AdSense)",
-        "Affiliate tracking: Attribute bookings to our affiliate links and earn commissions",
-      ],
+      "title": "2. What cookies and similar technologies are",
+      "paragraphs": [
+        "Cookies are small text files that a website stores in your browser. Similar technologies include local storage and session storage in your browser and small requests (\"pixels\") sent to a provider's server. In this policy, \"cookies\" covers all of them.",
+        "Technical cookies are needed to run the site or to remember your consent choice and do not require consent. All other cookies (analytics, advertising and partner widgets) are used only if you agree."
+      ]
     },
     {
-      title: "Types of Cookies We Use",
-      paragraphs: ["Our website uses the following categories of cookies:"],
-      table: {
-        headers: ["Cookie Type", "Purpose", "Duration", "Can Be Disabled?"],
-        rows: [
-          [
-            "Essential Cookies",
-            "Required for website functionality (language selection, consent preferences)",
-            "1 year",
-            "No - required for site to work",
-          ],
-          [
-            "Analytics Cookies",
-            "Google Analytics 4 - track page views, user behavior, traffic sources",
-            "Up to 2 years",
-            "Yes - via cookie banner",
-          ],
-          [
-            "Advertising Cookies",
-            "Google AdSense - personalized ad delivery and frequency capping",
-            "Up to 2 years",
-            "Yes - via cookie banner",
-          ],
-          [
-            "Affiliate Cookies",
-            "Track clicks on affiliate links to attribute commissions (GetYourGuide, Tiqets, Viator)",
-            "30-90 days",
-            "Yes - via browser settings",
-          ],
+      "title": "3. How you choose, change or withdraw consent",
+      "paragraphs": [
+        "When you first visit from the EEA, the UK or Switzerland, a consent message from Google appears. Google's consent platform is certified by Google and works with the IAB Transparency and Consent Framework (TCF).",
+        "You can accept, refuse, or choose by purpose and by partner in the message's options. Refusing is as easy as accepting. Until you choose, and if you refuse or close the message, we do not load Google Analytics, advertising cookies or the GetYourGuide widgets.",
+        "You can change or withdraw your choice at any time with the \"Privacy & cookie settings\" link at the bottom of every page. When you withdraw consent to analytics, the Google Analytics cookies on this site are deleted. Withdrawing consent does not affect processing that took place before.",
+        "If you visit from outside the EEA, the UK and Switzerland, Google does not show the consent message. In that case we do not load Google Analytics or the GetYourGuide widgets."
+      ]
+    },
+    {
+      "title": "4. Technical cookies (no consent needed)",
+      "paragraphs": [
+        "These are set by Google's consent platform and ad script so that your choice is remembered and the consent message works."
+      ],
+      "table": {
+        "headers": [
+          "Name",
+          "Provider",
+          "Purpose",
+          "Duration"
         ],
-      },
+        "rows": [
+          [
+            "FCCDCF (cookie)",
+            "Google (consent platform)",
+            "Stores your consent choices (TCF consent string)",
+            "13 months"
+          ],
+          [
+            "FCNEC (cookie)",
+            "Google (consent platform)",
+            "Used by Google's consent platform; Google classifies its purpose as analytics of the consent message",
+            "1 year"
+          ],
+          [
+            "google_auto_fc_cmp_setting, google_adsense_settings (local storage)",
+            "Google",
+            "Settings used by Google's consent and ad scripts",
+            "Until you clear your browser data"
+          ]
+        ]
+      }
     },
     {
-      title: "Specific Cookies We Use",
-      paragraphs: [
-        "Here are the main cookies and identifiers used on VisitUffizi.com:",
+      "title": "5. Advertising cookies: Google AdSense (only with consent)",
+      "paragraphs": [
+        "The site shows ads from Google AdSense. Google Ireland Limited and Google LLC use these cookies as independent controllers to show, measure and, if you allow it, personalise ads, and to prevent fraud. If you do not consent, Google may still show non-personalised \"limited ads\", which according to Google do not use cookies for advertising.",
+        "How Google uses data on partner sites: https://policies.google.com/technologies/partner-sites"
       ],
-      table: {
-        headers: ["Cookie Name", "Provider", "Purpose", "Duration"],
-        rows: [
-          [
-            "_ga",
-            "Google Analytics",
-            "Distinguishes unique visitors",
-            "2 years",
-          ],
-          [
-            "_gid",
-            "Google Analytics",
-            "Distinguishes unique visitors (short-term)",
-            "24 hours",
-          ],
-          [
-            "_gat",
-            "Google Analytics",
-            "Throttles request rate",
-            "1 minute",
-          ],
+      "table": {
+        "headers": [
+          "Name",
+          "Provider",
+          "Purpose",
+          "Duration"
+        ],
+        "rows": [
           [
             "__gads",
             "Google AdSense",
-            "Registers ad impressions and clicks",
-            "13 months",
+            "Ad delivery and measurement, frequency capping",
+            "13 months"
           ],
           [
             "__gpi",
             "Google AdSense",
-            "Collects information on user behavior for advertising",
-            "13 months",
+            "Ad delivery and measurement",
+            "13 months"
           ],
           [
-            "CONSENT",
+            "__eoi",
+            "Google AdSense",
+            "Security: preventing ad fraud and abuse",
+            "6 months"
+          ],
+          [
+            "Cookies on Google domains (e.g. \"id\" and \"test_cookie\" on doubleclick.net)",
             "Google",
-            "Stores cookie consent status",
-            "20 years",
-          ],
-          [
-            "cookieConsent",
-            "VisitUffizi.com",
-            "Stores your cookie preferences (essential, analytics, advertising)",
-            "1 year",
-          ],
-          [
-            "NEXT_LOCALE",
-            "Next.js",
-            "Remembers your language preference",
-            "Session/1 year",
-          ],
+            "Advertising, measurement and fraud prevention",
+            "\"id\": 13 months in the EEA/UK; \"test_cookie\": 15 minutes"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "6. Analytics cookies: Google Analytics 4 (only with consent)",
+      "paragraphs": [
+        "We use Google Analytics 4 to see which pages are read and how visitors find the site, in aggregated statistics. Google acts as our data processor for this service. Google Analytics is loaded only after you consent to analytics. According to Google, Google Analytics 4 does not log or store IP addresses."
+      ],
+      "table": {
+        "headers": [
+          "Name",
+          "Provider",
+          "Purpose",
+          "Duration"
         ],
-      },
+        "rows": [
+          [
+            "_ga",
+            "Google Analytics",
+            "Distinguishes visitors (random identifier)",
+            "2 years"
+          ],
+          [
+            "_ga_8KNL5BGBB4",
+            "Google Analytics",
+            "Keeps the session state for this site's Analytics property",
+            "2 years"
+          ]
+        ]
+      }
     },
     {
-      title: "Third-Party Cookies",
-      paragraphs: [
-        "When you interact with content from third-party services, those services may set their own cookies:",
-      ],
-      list: [
-        "Google Analytics: Analytics and tracking cookies",
-        "Google AdSense: Advertising and personalization cookies",
-        "GetYourGuide: Affiliate tracking cookies (when you click booking links)",
-        "Tiqets: Affiliate tracking cookies (when you click booking links)",
-        "Viator: Affiliate tracking cookies (when you click booking links)",
-        "",
-        "These services have their own cookie policies. We recommend reviewing:",
-        "• Google Privacy Policy: https://policies.google.com/privacy",
-        "• Google Ads Settings: https://adssettings.google.com/",
-      ],
+      "title": "7. GetYourGuide widgets (only with consent)",
+      "paragraphs": [
+        "Some pages can show a list of tours from GetYourGuide (GetYourGuide Deutschland GmbH, Berlin, Germany), our booking partner for tours. The list and GetYourGuide's script are loaded only if you consent. Until then you see a normal link instead.",
+        "When loaded, GetYourGuide stores identifiers in your browser, such as gyg_visitor_id (session storage, deleted when you close the tab) and partner_id (local storage, kept until you clear your browser data), and may set its own cookies. These attribute bookings to our partner account so that we earn a commission. GetYourGuide's own privacy and cookie policy applies.",
+        "If you click a GetYourGuide link, GetYourGuide records our partner ID on its own website to attribute the booking."
+      ]
     },
     {
-      title: "Managing Your Cookie Preferences",
-      paragraphs: [
-        "You have several options to control and manage cookies:",
-      ],
-      list: [
-        "Cookie Banner: Use our cookie consent banner to accept or reject non-essential cookies",
-        "Browser Settings: Configure your browser to block or delete cookies",
-        "Google Ads Settings: Opt out of personalized advertising at https://adssettings.google.com/",
-        "Network Advertising Initiative: Opt out of multiple ad networks at https://optout.networkadvertising.org/",
-        "",
-        "Note: Disabling cookies may affect website functionality. Essential cookies are required for the site to work properly.",
-      ],
+      "title": "8. Ticket checkout (Bokun)",
+      "paragraphs": [
+        "When you book one of the ticket products, you continue to the checkout of Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italy, VAT IT07564730484) on widgets.bokun.io, run on the Bokun booking system. Cookies used on those pages are covered by that company's policies, not by this one."
+      ]
     },
     {
-      title: "Browser-Specific Cookie Management",
-      paragraphs: [
-        "You can manage cookies through your browser settings:",
-      ],
-      list: [
-        "Chrome: Settings > Privacy and security > Cookies and other site data",
-        "Firefox: Settings > Privacy & Security > Cookies and Site Data",
-        "Safari: Preferences > Privacy > Manage Website Data",
-        "Edge: Settings > Cookies and site permissions",
-      ],
+      "title": "9. Browser settings",
+      "paragraphs": [
+        "You can also delete or block cookies in your browser settings. Blocking technical cookies means that your consent choice cannot be remembered and the consent message will appear again."
+      ]
     },
     {
-      title: "Google Analytics Opt-Out",
-      paragraphs: [
-        "If you want to opt out of Google Analytics tracking across all websites, you can install the Google Analytics Opt-out Browser Add-on:",
-        "https://tools.google.com/dlpage/gaoptout",
-      ],
-    },
-    {
-      title: "Changes to This Policy",
-      paragraphs: [
-        "We may update this cookie policy from time to time to reflect changes in our practices or legal requirements. Please review this page periodically.",
-      ],
-    },
+      "title": "10. Changes to this policy",
+      "paragraphs": [
+        "We update this policy when the cookies on the site change. If we add a new partner that needs consent, the consent message will ask you again."
+      ]
+    }
   ],
-  contact: {
-    title: "Questions About Cookies?",
-    text: "If you have questions about our use of cookies, please contact us through the contact information provided on our website.",
-  },
+  "contact": {
+    "title": "Questions about cookies?",
+    "text": "Write to Dhanushka Gunawardana at contact@florencewithlocals.com."
+  }
 };
 
 const it: CookiesContent = {
-  meta: {
-    title: "Politica sui Cookie | Visit Uffizi",
-    description:
-      "Politica sui cookie per VisitUffizi.com - scopri come utilizziamo i cookie per migliorare la tua esperienza.",
+  "meta": {
+    "title": "Cookie Policy | Visit Uffizi",
+    "description": "Quali cookie e tecnologie simili usa visituffizi.com, chi li imposta, quanto durano e come modificare o revocare il consenso."
   },
-  breadcrumb: "Politica sui Cookie",
-  h1: "Politica sui Cookie",
-  lastUpdated: "Ultimo aggiornamento: 12 marzo 2026",
-  sections: [
+  "breadcrumb": "Cookie Policy",
+  "h1": "Cookie Policy",
+  "lastUpdated": "Ultimo aggiornamento: 14 dicembre 2026",
+  "sections": [
     {
-      title: "Cosa Sono i Cookie?",
-      paragraphs: [
-        "I cookie sono piccoli file di testo che vengono memorizzati sul tuo dispositivo (computer, tablet, smartphone) quando visiti un sito web. Aiutano i siti web a ricordare le tue preferenze, tracciare la tua attività e fornire una migliore esperienza utente.",
-        "I cookie possono essere \"di prima parte\" (impostati dal sito web che stai visitando) o \"di terze parti\" (impostati da servizi esterni come reti pubblicitarie).",
-      ],
+      "title": "1. Titolare del trattamento",
+      "paragraphs": [
+        "Questa cookie policy riguarda visituffizi.com, gestito da Dhanushka Gunawardana, Firenze, titolare del trattamento. Contatto: contact@florencewithlocals.com.",
+        "Va letta insieme all'Informativa sulla privacy, che spiega come trattiamo i dati personali in generale."
+      ]
     },
     {
-      title: "Come Utilizziamo i Cookie",
-      paragraphs: [
-        "VisitUffizi.com utilizza i cookie per i seguenti scopi:",
-      ],
-      list: [
-        "Funzionalità essenziali: Ricordare la tua preferenza linguistica e le scelte di consenso",
-        "Analisi: Comprendere come i visitatori utilizzano il nostro sito web (tramite Google Analytics)",
-        "Pubblicità: Visualizzare annunci personalizzati (tramite Google AdSense)",
-        "Tracciamento affiliazione: Attribuire prenotazioni ai nostri link di affiliazione e guadagnare commissioni",
-      ],
+      "title": "2. Cosa sono i cookie e le tecnologie simili",
+      "paragraphs": [
+        "I cookie sono piccoli file di testo che un sito salva nel browser. Tecnologie simili sono il local storage e il session storage del browser e le piccole richieste (\"pixel\") inviate al server di un fornitore. In questa policy, \"cookie\" indica tutte queste tecnologie.",
+        "I cookie tecnici servono al funzionamento del sito o a ricordare la tua scelta sul consenso e non richiedono consenso. Tutti gli altri (statistici, pubblicitari e widget dei partner) sono usati solo se acconsenti."
+      ]
     },
     {
-      title: "Tipi di Cookie che Utilizziamo",
-      paragraphs: ["Il nostro sito web utilizza le seguenti categorie di cookie:"],
-      table: {
-        headers: ["Tipo di Cookie", "Scopo", "Durata", "Può Essere Disabilitato?"],
-        rows: [
-          [
-            "Cookie Essenziali",
-            "Necessari per la funzionalità del sito web (selezione lingua, preferenze di consenso)",
-            "1 anno",
-            "No - necessari per il funzionamento del sito",
-          ],
-          [
-            "Cookie Analitici",
-            "Google Analytics 4 - tracciare visualizzazioni pagine, comportamento utente, fonti di traffico",
-            "Fino a 2 anni",
-            "Sì - tramite banner cookie",
-          ],
-          [
-            "Cookie Pubblicitari",
-            "Google AdSense - consegna annunci personalizzati e limitazione frequenza",
-            "Fino a 2 anni",
-            "Sì - tramite banner cookie",
-          ],
-          [
-            "Cookie di Affiliazione",
-            "Tracciare clic sui link di affiliazione per attribuire commissioni (GetYourGuide, Tiqets, Viator)",
-            "30-90 giorni",
-            "Sì - tramite impostazioni browser",
-          ],
+      "title": "3. Come scegliere, modificare o revocare il consenso",
+      "paragraphs": [
+        "Alla prima visita dallo Spazio economico europeo, dal Regno Unito o dalla Svizzera compare un messaggio di consenso di Google. La piattaforma di consenso di Google è certificata da Google e utilizza l'IAB Transparency and Consent Framework (TCF).",
+        "Puoi accettare, rifiutare oppure scegliere per finalità e per fornitore nelle opzioni del messaggio. Rifiutare è facile quanto accettare. Finché non scegli, e se rifiuti o chiudi il messaggio, non carichiamo Google Analytics, cookie pubblicitari né i widget di GetYourGuide.",
+        "Puoi modificare o revocare la scelta in qualsiasi momento con il link \"Impostazioni privacy e cookie\" in fondo a ogni pagina. Se revochi il consenso alle statistiche, i cookie di Google Analytics su questo sito vengono cancellati. La revoca non pregiudica il trattamento svolto in precedenza.",
+        "Se visiti il sito da fuori SEE, Regno Unito e Svizzera, Google non mostra il messaggio di consenso. In quel caso non carichiamo Google Analytics né i widget di GetYourGuide."
+      ]
+    },
+    {
+      "title": "4. Cookie tecnici (senza consenso)",
+      "paragraphs": [
+        "Sono impostati dalla piattaforma di consenso e dallo script pubblicitario di Google per ricordare la tua scelta e far funzionare il messaggio di consenso."
+      ],
+      "table": {
+        "headers": [
+          "Nome",
+          "Fornitore",
+          "Finalità",
+          "Durata"
         ],
-      },
+        "rows": [
+          [
+            "FCCDCF (cookie)",
+            "Google (piattaforma di consenso)",
+            "Memorizza le tue scelte di consenso (stringa di consenso TCF)",
+            "13 mesi"
+          ],
+          [
+            "FCNEC (cookie)",
+            "Google (piattaforma di consenso)",
+            "Usato dalla piattaforma di consenso di Google; Google lo classifica come statistica sul messaggio di consenso",
+            "1 anno"
+          ],
+          [
+            "google_auto_fc_cmp_setting, google_adsense_settings (local storage)",
+            "Google",
+            "Impostazioni degli script di consenso e pubblicità di Google",
+            "Fino alla cancellazione dei dati del browser"
+          ]
+        ]
+      }
     },
     {
-      title: "Cookie Specifici che Utilizziamo",
-      paragraphs: [
-        "Ecco i principali cookie e identificatori utilizzati su VisitUffizi.com:",
+      "title": "5. Cookie pubblicitari: Google AdSense (solo con consenso)",
+      "paragraphs": [
+        "Il sito mostra annunci di Google AdSense. Google Ireland Limited e Google LLC usano questi cookie come titolari autonomi per mostrare e misurare gli annunci, personalizzarli se lo consenti e prevenire le frodi. Se non acconsenti, Google può comunque mostrare \"annunci limitati\" non personalizzati che, secondo Google, non usano cookie a fini pubblicitari.",
+        "Come Google usa i dati sui siti partner: https://policies.google.com/technologies/partner-sites"
       ],
-      table: {
-        headers: ["Nome Cookie", "Fornitore", "Scopo", "Durata"],
-        rows: [
-          [
-            "_ga",
-            "Google Analytics",
-            "Distingue visitatori unici",
-            "2 anni",
-          ],
-          [
-            "_gid",
-            "Google Analytics",
-            "Distingue visitatori unici (breve termine)",
-            "24 ore",
-          ],
-          [
-            "_gat",
-            "Google Analytics",
-            "Limita velocità richieste",
-            "1 minuto",
-          ],
+      "table": {
+        "headers": [
+          "Nome",
+          "Fornitore",
+          "Finalità",
+          "Durata"
+        ],
+        "rows": [
           [
             "__gads",
             "Google AdSense",
-            "Registra impressioni e clic sugli annunci",
-            "13 mesi",
+            "Erogazione e misurazione degli annunci, limite di frequenza",
+            "13 mesi"
           ],
           [
             "__gpi",
             "Google AdSense",
-            "Raccoglie informazioni sul comportamento utente per pubblicità",
-            "13 mesi",
+            "Erogazione e misurazione degli annunci",
+            "13 mesi"
           ],
           [
-            "CONSENT",
+            "__eoi",
+            "Google AdSense",
+            "Sicurezza: prevenzione di frodi e abusi pubblicitari",
+            "6 mesi"
+          ],
+          [
+            "Cookie su domini Google (ad es. \"id\" e \"test_cookie\" su doubleclick.net)",
             "Google",
-            "Memorizza stato consenso cookie",
-            "20 anni",
-          ],
-          [
-            "cookieConsent",
-            "VisitUffizi.com",
-            "Memorizza le tue preferenze cookie (essenziali, analitici, pubblicitari)",
-            "1 anno",
-          ],
-          [
-            "NEXT_LOCALE",
-            "Next.js",
-            "Ricorda la tua preferenza linguistica",
-            "Sessione/1 anno",
-          ],
+            "Pubblicità, misurazione e prevenzione delle frodi",
+            "\"id\": 13 mesi in SEE/Regno Unito; \"test_cookie\": 15 minuti"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "6. Cookie statistici: Google Analytics 4 (solo con consenso)",
+      "paragraphs": [
+        "Usiamo Google Analytics 4 per capire, in forma statistica aggregata, quali pagine vengono lette e come i visitatori arrivano al sito. Per questo servizio Google agisce come nostro responsabile del trattamento. Google Analytics viene caricato solo dopo il tuo consenso alle statistiche. Secondo Google, Google Analytics 4 non registra né conserva gli indirizzi IP."
+      ],
+      "table": {
+        "headers": [
+          "Nome",
+          "Fornitore",
+          "Finalità",
+          "Durata"
         ],
-      },
+        "rows": [
+          [
+            "_ga",
+            "Google Analytics",
+            "Distingue i visitatori (identificativo casuale)",
+            "2 anni"
+          ],
+          [
+            "_ga_8KNL5BGBB4",
+            "Google Analytics",
+            "Mantiene lo stato della sessione per la proprietà Analytics di questo sito",
+            "2 anni"
+          ]
+        ]
+      }
     },
     {
-      title: "Cookie di Terze Parti",
-      paragraphs: [
-        "Quando interagisci con contenuti di servizi di terze parti, tali servizi potrebbero impostare i propri cookie:",
-      ],
-      list: [
-        "Google Analytics: Cookie di analisi e tracciamento",
-        "Google AdSense: Cookie pubblicitari e di personalizzazione",
-        "GetYourGuide: Cookie di tracciamento affiliazione (quando fai clic sui link di prenotazione)",
-        "Tiqets: Cookie di tracciamento affiliazione (quando fai clic sui link di prenotazione)",
-        "Viator: Cookie di tracciamento affiliazione (quando fai clic sui link di prenotazione)",
-        "",
-        "Questi servizi hanno le proprie politiche sui cookie. Ti consigliamo di rivedere:",
-        "• Informativa sulla Privacy di Google: https://policies.google.com/privacy",
-        "• Impostazioni Annunci Google: https://adssettings.google.com/",
-      ],
+      "title": "7. Widget di GetYourGuide (solo con consenso)",
+      "paragraphs": [
+        "Alcune pagine possono mostrare un elenco di tour di GetYourGuide (GetYourGuide Deutschland GmbH, Berlino, Germania), nostro partner di prenotazione per i tour. L'elenco e lo script di GetYourGuide vengono caricati solo se acconsenti; fino ad allora vedi un normale link.",
+        "Una volta caricato, GetYourGuide salva nel browser identificativi come gyg_visitor_id (session storage, cancellato alla chiusura della scheda) e partner_id (local storage, conservato fino alla cancellazione dei dati del browser) e può impostare propri cookie. Servono ad attribuire le prenotazioni al nostro account partner, così riceviamo una commissione. Si applica l'informativa privacy e cookie di GetYourGuide.",
+        "Se fai clic su un link di GetYourGuide, GetYourGuide registra il nostro ID partner sul proprio sito per attribuire la prenotazione."
+      ]
     },
     {
-      title: "Gestione delle Preferenze Cookie",
-      paragraphs: [
-        "Hai diverse opzioni per controllare e gestire i cookie:",
-      ],
-      list: [
-        "Banner Cookie: Utilizza il nostro banner di consenso cookie per accettare o rifiutare i cookie non essenziali",
-        "Impostazioni Browser: Configura il tuo browser per bloccare o eliminare i cookie",
-        "Impostazioni Annunci Google: Disattiva la pubblicità personalizzata su https://adssettings.google.com/",
-        "Network Advertising Initiative: Disattiva più reti pubblicitarie su https://optout.networkadvertising.org/",
-        "",
-        "Nota: La disabilitazione dei cookie potrebbe influire sulla funzionalità del sito web. I cookie essenziali sono necessari per il corretto funzionamento del sito.",
-      ],
+      "title": "8. Pagamento dei biglietti (Bokun)",
+      "paragraphs": [
+        "Quando prenoti uno dei prodotti biglietto, prosegui sul checkout di Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Firenze (FI), P.IVA IT07564730484) su widgets.bokun.io, basato sul sistema di prenotazione Bokun. I cookie usati su quelle pagine sono disciplinati dalle policy di quella società, non da questa."
+      ]
     },
     {
-      title: "Gestione Cookie Specifica per Browser",
-      paragraphs: [
-        "Puoi gestire i cookie tramite le impostazioni del tuo browser:",
-      ],
-      list: [
-        "Chrome: Impostazioni > Privacy e sicurezza > Cookie e altri dati dei siti",
-        "Firefox: Impostazioni > Privacy e Sicurezza > Cookie e Dati dei Siti",
-        "Safari: Preferenze > Privacy > Gestisci Dati Siti Web",
-        "Edge: Impostazioni > Cookie e autorizzazioni sito",
-      ],
+      "title": "9. Impostazioni del browser",
+      "paragraphs": [
+        "Puoi anche cancellare o bloccare i cookie dalle impostazioni del browser. Se blocchi i cookie tecnici, la tua scelta sul consenso non può essere ricordata e il messaggio di consenso comparirà di nuovo."
+      ]
     },
     {
-      title: "Disattivazione Google Analytics",
-      paragraphs: [
-        "Se desideri disattivare il tracciamento di Google Analytics su tutti i siti web, puoi installare il Componente Aggiuntivo Browser per la Disattivazione di Google Analytics:",
-        "https://tools.google.com/dlpage/gaoptout",
-      ],
-    },
-    {
-      title: "Modifiche a Questa Politica",
-      paragraphs: [
-        "Potremmo aggiornare questa politica sui cookie di tanto in tanto per riflettere cambiamenti nelle nostre pratiche o requisiti legali. Ti preghiamo di rivedere questa pagina periodicamente.",
-      ],
-    },
+      "title": "10. Modifiche a questa policy",
+      "paragraphs": [
+        "Aggiorniamo questa policy quando cambiano i cookie usati dal sito. Se aggiungiamo un nuovo partner che richiede consenso, il messaggio di consenso te lo chiederà di nuovo."
+      ]
+    }
   ],
-  contact: {
-    title: "Domande sui Cookie?",
-    text: "Se hai domande sul nostro utilizzo dei cookie, contattaci tramite le informazioni di contatto fornite sul nostro sito web.",
-  },
+  "contact": {
+    "title": "Domande sui cookie?",
+    "text": "Scrivi a Dhanushka Gunawardana all'indirizzo contact@florencewithlocals.com."
+  }
 };
 
 const de: CookiesContent = {
-  meta: {
-    title: "Cookie-Richtlinie | Visit Uffizi",
-    description:
-      "Cookie-Richtlinie für VisitUffizi.com - erfahren Sie, wie wir Cookies verwenden, um Ihre Erfahrung zu verbessern.",
+  "meta": {
+    "title": "Cookie-Richtlinie | Visit Uffizi",
+    "description": "Welche Cookies und ähnlichen Technologien visituffizi.com verwendet, wer sie setzt, wie lange sie gespeichert werden und wie Sie Ihre Einwilligung ändern oder widerrufen."
   },
-  breadcrumb: "Cookie-Richtlinie",
-  h1: "Cookie-Richtlinie",
-  lastUpdated: "Zuletzt aktualisiert: 12. März 2026",
-  sections: [
+  "breadcrumb": "Cookie-Richtlinie",
+  "h1": "Cookie-Richtlinie",
+  "lastUpdated": "Zuletzt aktualisiert: 14. Dezember 2026",
+  "sections": [
     {
-      title: "Was Sind Cookies?",
-      paragraphs: [
-        "Cookies sind kleine Textdateien, die auf Ihrem Gerät (Computer, Tablet, Smartphone) gespeichert werden, wenn Sie eine Website besuchen. Sie helfen Websites, sich an Ihre Präferenzen zu erinnern, Ihre Aktivität zu verfolgen und eine bessere Benutzererfahrung zu bieten.",
-        "Cookies können \"Erstanbieter\" (von der besuchten Website gesetzt) oder \"Drittanbieter\" (von externen Diensten wie Werbenetzwerken gesetzt) sein.",
-      ],
+      "title": "1. Verantwortlicher",
+      "paragraphs": [
+        "Diese Cookie-Richtlinie gilt für visituffizi.com, betrieben von Dhanushka Gunawardana, Florenz, Italien, dem Verantwortlichen. Kontakt: contact@florencewithlocals.com.",
+        "Bitte lesen Sie sie zusammen mit unserer Datenschutzerklärung, die unseren Umgang mit personenbezogenen Daten allgemein erklärt."
+      ]
     },
     {
-      title: "Wie Wir Cookies Verwenden",
-      paragraphs: [
-        "VisitUffizi.com verwendet Cookies für folgende Zwecke:",
-      ],
-      list: [
-        "Wesentliche Funktionalität: Speichern Ihrer Sprachpräferenz und Zustimmungsoptionen",
-        "Analyse: Verstehen, wie Besucher unsere Website nutzen (über Google Analytics)",
-        "Werbung: Personalisierte Anzeigen anzeigen (über Google AdSense)",
-        "Affiliate-Tracking: Buchungen unseren Affiliate-Links zuordnen und Provisionen verdienen",
-      ],
+      "title": "2. Was Cookies und ähnliche Technologien sind",
+      "paragraphs": [
+        "Cookies sind kleine Textdateien, die eine Website in Ihrem Browser speichert. Ähnliche Technologien sind Local Storage und Session Storage im Browser sowie kleine Anfragen (\"Pixel\") an den Server eines Anbieters. In dieser Richtlinie umfasst \"Cookies\" all diese Technologien.",
+        "Technisch notwendige Cookies werden für den Betrieb der Website oder zum Speichern Ihrer Einwilligungsentscheidung benötigt und erfordern keine Einwilligung. Alle anderen (Statistik, Werbung und Partner-Widgets) werden nur mit Ihrer Einwilligung verwendet."
+      ]
     },
     {
-      title: "Arten von Cookies, Die Wir Verwenden",
-      paragraphs: ["Unsere Website verwendet folgende Cookie-Kategorien:"],
-      table: {
-        headers: ["Cookie-Typ", "Zweck", "Dauer", "Kann Deaktiviert Werden?"],
-        rows: [
-          [
-            "Essentielle Cookies",
-            "Erforderlich für Website-Funktionalität (Sprachauswahl, Zustimmungspräferenzen)",
-            "1 Jahr",
-            "Nein - für Website-Funktion erforderlich",
-          ],
-          [
-            "Analyse-Cookies",
-            "Google Analytics 4 - Seitenaufrufe, Benutzerverhalten, Traffic-Quellen verfolgen",
-            "Bis zu 2 Jahre",
-            "Ja - über Cookie-Banner",
-          ],
-          [
-            "Werbe-Cookies",
-            "Google AdSense - personalisierte Anzeigenauslieferung und Frequenzbegrenzung",
-            "Bis zu 2 Jahre",
-            "Ja - über Cookie-Banner",
-          ],
-          [
-            "Affiliate-Cookies",
-            "Klicks auf Affiliate-Links verfolgen, um Provisionen zuzuordnen (GetYourGuide, Tiqets, Viator)",
-            "30-90 Tage",
-            "Ja - über Browsereinstellungen",
-          ],
+      "title": "3. So treffen, ändern oder widerrufen Sie Ihre Entscheidung",
+      "paragraphs": [
+        "Beim ersten Besuch aus dem EWR, dem Vereinigten Königreich oder der Schweiz erscheint eine Einwilligungsmeldung von Google. Googles Einwilligungsplattform ist von Google zertifiziert und nutzt das IAB Transparency and Consent Framework (TCF).",
+        "Sie können zustimmen, ablehnen oder in den Optionen der Meldung nach Zweck und Anbieter auswählen. Ablehnen ist so einfach wie Zustimmen. Solange Sie nicht entschieden haben, und wenn Sie ablehnen oder die Meldung schließen, laden wir weder Google Analytics noch Werbe-Cookies noch die GetYourGuide-Widgets.",
+        "Sie können Ihre Entscheidung jederzeit über den Link \"Datenschutz- und Cookie-Einstellungen\" unten auf jeder Seite ändern oder widerrufen. Wenn Sie die Einwilligung zur Statistik widerrufen, werden die Google-Analytics-Cookies dieser Website gelöscht. Der Widerruf berührt nicht die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung.",
+        "Bei Besuchen von außerhalb des EWR, des Vereinigten Königreichs und der Schweiz zeigt Google keine Einwilligungsmeldung an. In diesem Fall laden wir weder Google Analytics noch die GetYourGuide-Widgets."
+      ]
+    },
+    {
+      "title": "4. Technisch notwendige Cookies (ohne Einwilligung)",
+      "paragraphs": [
+        "Sie werden von Googles Einwilligungsplattform und Werbeskript gesetzt, damit Ihre Entscheidung gespeichert wird und die Einwilligungsmeldung funktioniert."
+      ],
+      "table": {
+        "headers": [
+          "Name",
+          "Anbieter",
+          "Zweck",
+          "Speicherdauer"
         ],
-      },
+        "rows": [
+          [
+            "FCCDCF (Cookie)",
+            "Google (Einwilligungsplattform)",
+            "Speichert Ihre Einwilligungsentscheidungen (TCF-Einwilligungsstring)",
+            "13 Monate"
+          ],
+          [
+            "FCNEC (Cookie)",
+            "Google (Einwilligungsplattform)",
+            "Von Googles Einwilligungsplattform verwendet; Google ordnet den Zweck der Analyse der Einwilligungsmeldung zu",
+            "1 Jahr"
+          ],
+          [
+            "google_auto_fc_cmp_setting, google_adsense_settings (Local Storage)",
+            "Google",
+            "Einstellungen der Einwilligungs- und Werbeskripte von Google",
+            "Bis Sie Ihre Browserdaten löschen"
+          ]
+        ]
+      }
     },
     {
-      title: "Spezifische Cookies, Die Wir Verwenden",
-      paragraphs: [
-        "Hier sind die wichtigsten Cookies und Kennungen auf VisitUffizi.com:",
+      "title": "5. Werbe-Cookies: Google AdSense (nur mit Einwilligung)",
+      "paragraphs": [
+        "Die Website zeigt Anzeigen von Google AdSense. Google Ireland Limited und Google LLC verwenden diese Cookies als eigenständige Verantwortliche, um Anzeigen auszuliefern und zu messen, sie – wenn Sie es erlauben – zu personalisieren und Betrug zu verhindern. Ohne Ihre Einwilligung kann Google weiterhin nicht personalisierte \"eingeschränkte Anzeigen\" ausliefern, die laut Google keine Cookies zu Werbezwecken verwenden.",
+        "Wie Google Daten auf Partnerwebsites nutzt: https://policies.google.com/technologies/partner-sites"
       ],
-      table: {
-        headers: ["Cookie-Name", "Anbieter", "Zweck", "Dauer"],
-        rows: [
-          ["_ga", "Google Analytics", "Unterscheidet eindeutige Besucher", "2 Jahre"],
-          ["_gid", "Google Analytics", "Unterscheidet eindeutige Besucher (kurzfristig)", "24 Stunden"],
-          ["_gat", "Google Analytics", "Drosselt Anforderungsrate", "1 Minute"],
-          ["__gads", "Google AdSense", "Registriert Anzeigenimpressionen und Klicks", "13 Monate"],
-          ["__gpi", "Google AdSense", "Sammelt Informationen über Benutzerverhalten für Werbung", "13 Monate"],
-          ["CONSENT", "Google", "Speichert Cookie-Zustimmungsstatus", "20 Jahre"],
-          ["cookieConsent", "VisitUffizi.com", "Speichert Ihre Cookie-Präferenzen (essentiell, analytisch, werblich)", "1 Jahr"],
-          ["NEXT_LOCALE", "Next.js", "Erinnert sich an Ihre Sprachpräferenz", "Sitzung/1 Jahr"],
+      "table": {
+        "headers": [
+          "Name",
+          "Anbieter",
+          "Zweck",
+          "Speicherdauer"
         ],
-      },
+        "rows": [
+          [
+            "__gads",
+            "Google AdSense",
+            "Auslieferung und Messung von Anzeigen, Frequenzbegrenzung",
+            "13 Monate"
+          ],
+          [
+            "__gpi",
+            "Google AdSense",
+            "Auslieferung und Messung von Anzeigen",
+            "13 Monate"
+          ],
+          [
+            "__eoi",
+            "Google AdSense",
+            "Sicherheit: Verhinderung von Anzeigenbetrug und Missbrauch",
+            "6 Monate"
+          ],
+          [
+            "Cookies auf Google-Domains (z. B. \"id\" und \"test_cookie\" auf doubleclick.net)",
+            "Google",
+            "Werbung, Messung und Betrugsprävention",
+            "\"id\": 13 Monate im EWR/UK; \"test_cookie\": 15 Minuten"
+          ]
+        ]
+      }
     },
     {
-      title: "Drittanbieter-Cookies",
-      paragraphs: [
-        "Wenn Sie mit Inhalten von Drittanbieterdiensten interagieren, können diese Dienste ihre eigenen Cookies setzen:",
+      "title": "6. Statistik-Cookies: Google Analytics 4 (nur mit Einwilligung)",
+      "paragraphs": [
+        "Wir nutzen Google Analytics 4, um in zusammengefassten Statistiken zu sehen, welche Seiten gelesen werden und wie Besucher die Website finden. Google ist für diesen Dienst unser Auftragsverarbeiter. Google Analytics wird erst nach Ihrer Einwilligung zur Statistik geladen. Laut Google protokolliert und speichert Google Analytics 4 keine IP-Adressen."
       ],
-      list: [
-        "Google Analytics: Analyse- und Tracking-Cookies",
-        "Google AdSense: Werbe- und Personalisierungs-Cookies",
-        "GetYourGuide: Affiliate-Tracking-Cookies (wenn Sie auf Buchungslinks klicken)",
-        "Tiqets: Affiliate-Tracking-Cookies (wenn Sie auf Buchungslinks klicken)",
-        "Viator: Affiliate-Tracking-Cookies (wenn Sie auf Buchungslinks klicken)",
-        "",
-        "Diese Dienste haben ihre eigenen Cookie-Richtlinien. Wir empfehlen, diese zu überprüfen:",
-        "• Google-Datenschutzrichtlinie: https://policies.google.com/privacy",
-        "• Google-Anzeigeneinstellungen: https://adssettings.google.com/",
-      ],
+      "table": {
+        "headers": [
+          "Name",
+          "Anbieter",
+          "Zweck",
+          "Speicherdauer"
+        ],
+        "rows": [
+          [
+            "_ga",
+            "Google Analytics",
+            "Unterscheidet Besucher (zufällige Kennung)",
+            "2 Jahre"
+          ],
+          [
+            "_ga_8KNL5BGBB4",
+            "Google Analytics",
+            "Speichert den Sitzungsstatus für die Analytics-Property dieser Website",
+            "2 Jahre"
+          ]
+        ]
+      }
     },
     {
-      title: "Verwaltung Ihrer Cookie-Einstellungen",
-      paragraphs: [
-        "Sie haben mehrere Optionen zur Kontrolle und Verwaltung von Cookies:",
-      ],
-      list: [
-        "Cookie-Banner: Verwenden Sie unser Cookie-Zustimmungsbanner, um nicht-essentielle Cookies zu akzeptieren oder abzulehnen",
-        "Browsereinstellungen: Konfigurieren Sie Ihren Browser, um Cookies zu blockieren oder zu löschen",
-        "Google-Anzeigeneinstellungen: Deaktivieren Sie personalisierte Werbung unter https://adssettings.google.com/",
-        "Network Advertising Initiative: Deaktivieren Sie mehrere Werbenetzwerke unter https://optout.networkadvertising.org/",
-        "",
-        "Hinweis: Das Deaktivieren von Cookies kann die Website-Funktionalität beeinträchtigen. Essentielle Cookies sind für das ordnungsgemäße Funktionieren der Website erforderlich.",
-      ],
+      "title": "7. GetYourGuide-Widgets (nur mit Einwilligung)",
+      "paragraphs": [
+        "Einige Seiten können eine Tourliste von GetYourGuide (GetYourGuide Deutschland GmbH, Berlin, Deutschland), unserem Buchungspartner für Touren, anzeigen. Die Liste und das Skript von GetYourGuide werden nur mit Ihrer Einwilligung geladen; bis dahin sehen Sie einen normalen Link.",
+        "Nach dem Laden speichert GetYourGuide Kennungen in Ihrem Browser, etwa gyg_visitor_id (Session Storage, beim Schließen des Tabs gelöscht) und partner_id (Local Storage, bis Sie Ihre Browserdaten löschen), und kann eigene Cookies setzen. Sie ordnen Buchungen unserem Partnerkonto zu, damit wir eine Provision erhalten. Es gilt die Datenschutz- und Cookie-Richtlinie von GetYourGuide.",
+        "Wenn Sie auf einen GetYourGuide-Link klicken, erfasst GetYourGuide auf seiner eigenen Website unsere Partner-ID, um die Buchung zuzuordnen."
+      ]
     },
     {
-      title: "Browserspezifische Cookie-Verwaltung",
-      paragraphs: [
-        "Sie können Cookies über Ihre Browsereinstellungen verwalten:",
-      ],
-      list: [
-        "Chrome: Einstellungen > Datenschutz und Sicherheit > Cookies und andere Websitedaten",
-        "Firefox: Einstellungen > Datenschutz & Sicherheit > Cookies und Website-Daten",
-        "Safari: Einstellungen > Datenschutz > Website-Daten verwalten",
-        "Edge: Einstellungen > Cookies und Website-Berechtigungen",
-      ],
+      "title": "8. Ticketkauf (Bokun)",
+      "paragraphs": [
+        "Wenn Sie eines der Ticketprodukte buchen, gelangen Sie zum Checkout von Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florenz (FI), Italien, USt-IdNr. IT07564730484) auf widgets.bokun.io, der auf dem Buchungssystem Bokun läuft. Für die dort verwendeten Cookies gelten die Richtlinien dieses Unternehmens, nicht diese."
+      ]
     },
     {
-      title: "Google Analytics Opt-Out",
-      paragraphs: [
-        "Wenn Sie das Google Analytics-Tracking auf allen Websites deaktivieren möchten, können Sie das Google Analytics Opt-out Browser Add-on installieren:",
-        "https://tools.google.com/dlpage/gaoptout",
-      ],
+      "title": "9. Browsereinstellungen",
+      "paragraphs": [
+        "Sie können Cookies auch in Ihren Browsereinstellungen löschen oder blockieren. Wenn Sie technisch notwendige Cookies blockieren, kann Ihre Entscheidung nicht gespeichert werden und die Einwilligungsmeldung erscheint erneut."
+      ]
     },
     {
-      title: "Änderungen an Dieser Richtlinie",
-      paragraphs: [
-        "Wir können diese Cookie-Richtlinie von Zeit zu Zeit aktualisieren, um Änderungen in unseren Praktiken oder gesetzlichen Anforderungen widerzuspiegeln. Bitte überprüfen Sie diese Seite regelmäßig.",
-      ],
-    },
+      "title": "10. Änderungen dieser Richtlinie",
+      "paragraphs": [
+        "Wir aktualisieren diese Richtlinie, wenn sich die Cookies auf der Website ändern. Kommt ein neuer Partner hinzu, der eine Einwilligung erfordert, fragt die Einwilligungsmeldung Sie erneut."
+      ]
+    }
   ],
-  contact: {
-    title: "Fragen zu Cookies?",
-    text: "Wenn Sie Fragen zu unserer Verwendung von Cookies haben, kontaktieren Sie uns bitte über die auf unserer Website angegebenen Kontaktinformationen.",
-  },
+  "contact": {
+    "title": "Fragen zu Cookies?",
+    "text": "Schreiben Sie an Dhanushka Gunawardana unter contact@florencewithlocals.com."
+  }
 };
 
 const fr: CookiesContent = {
-  meta: {
-    title: "Politique des Cookies | Visit Uffizi",
-    description:
-      "Politique des cookies pour VisitUffizi.com - découvrez comment nous utilisons les cookies pour améliorer votre expérience.",
+  "meta": {
+    "title": "Politique relative aux cookies | Visit Uffizi",
+    "description": "Quels cookies et technologies similaires visituffizi.com utilise, qui les dépose, leur durée et comment modifier ou retirer votre consentement."
   },
-  breadcrumb: "Politique des Cookies",
-  h1: "Politique des Cookies",
-  lastUpdated: "Dernière mise à jour : 12 mars 2026",
-  sections: [
+  "breadcrumb": "Politique relative aux cookies",
+  "h1": "Politique relative aux cookies",
+  "lastUpdated": "Dernière mise à jour : 14 décembre 2026",
+  "sections": [
     {
-      title: "Que Sont les Cookies ?",
-      paragraphs: [
-        "Les cookies sont de petits fichiers texte qui sont stockés sur votre appareil (ordinateur, tablette, smartphone) lorsque vous visitez un site web. Ils aident les sites web à se souvenir de vos préférences, à suivre votre activité et à fournir une meilleure expérience utilisateur.",
-        "Les cookies peuvent être \"first-party\" (définis par le site web que vous visitez) ou \"third-party\" (définis par des services externes comme les réseaux publicitaires).",
-      ],
+      "title": "1. Responsable du traitement",
+      "paragraphs": [
+        "Cette politique s'applique à visituffizi.com, exploité par Dhanushka Gunawardana, Florence, Italie, responsable du traitement. Contact : contact@florencewithlocals.com.",
+        "Elle se lit avec notre Politique de confidentialité, qui explique comment nous traitons les données personnelles en général."
+      ]
     },
     {
-      title: "Comment Nous Utilisons les Cookies",
-      paragraphs: [
-        "VisitUffizi.com utilise des cookies aux fins suivantes :",
-      ],
-      list: [
-        "Fonctionnalité essentielle : Se souvenir de votre préférence linguistique et de vos choix de consentement",
-        "Analyses : Comprendre comment les visiteurs utilisent notre site web (via Google Analytics)",
-        "Publicité : Afficher des annonces personnalisées (via Google AdSense)",
-        "Suivi d'affiliation : Attribuer les réservations à nos liens d'affiliation et gagner des commissions",
-      ],
+      "title": "2. Ce que sont les cookies et technologies similaires",
+      "paragraphs": [
+        "Les cookies sont de petits fichiers texte qu'un site enregistre dans votre navigateur. Les technologies similaires comprennent le stockage local et le stockage de session du navigateur ainsi que de petites requêtes (« pixels ») envoyées au serveur d'un fournisseur. Dans cette politique, « cookies » désigne l'ensemble de ces technologies.",
+        "Les cookies techniques sont nécessaires au fonctionnement du site ou à la mémorisation de votre choix de consentement et ne requièrent pas de consentement. Tous les autres (mesure d'audience, publicité et widgets de partenaires) ne sont utilisés qu'avec votre accord."
+      ]
     },
     {
-      title: "Types de Cookies que Nous Utilisons",
-      paragraphs: ["Notre site web utilise les catégories de cookies suivantes :"],
-      table: {
-        headers: ["Type de Cookie", "Objectif", "Durée", "Peut Être Désactivé ?"],
-        rows: [
-          [
-            "Cookies Essentiels",
-            "Requis pour les fonctionnalités du site web (sélection de la langue, préférences de consentement)",
-            "1 an",
-            "Non - requis pour le fonctionnement du site",
-          ],
-          [
-            "Cookies Analytiques",
-            "Google Analytics 4 - suivre les pages vues, le comportement des utilisateurs, les sources de trafic",
-            "Jusqu'à 2 ans",
-            "Oui - via la bannière de cookies",
-          ],
-          [
-            "Cookies Publicitaires",
-            "Google AdSense - diffusion d'annonces personnalisées et limitation de fréquence",
-            "Jusqu'à 2 ans",
-            "Oui - via la bannière de cookies",
-          ],
-          [
-            "Cookies d'Affiliation",
-            "Suivre les clics sur les liens d'affiliation pour attribuer les commissions (GetYourGuide, Tiqets, Viator)",
-            "30-90 jours",
-            "Oui - via les paramètres du navigateur",
-          ],
+      "title": "3. Comment choisir, modifier ou retirer votre consentement",
+      "paragraphs": [
+        "Lors de votre première visite depuis l'EEE, le Royaume-Uni ou la Suisse, un message de consentement de Google s'affiche. La plateforme de consentement de Google est certifiée par Google et utilise l'IAB Transparency and Consent Framework (TCF).",
+        "Vous pouvez accepter, refuser ou choisir par finalité et par partenaire dans les options du message. Refuser est aussi simple qu'accepter. Tant que vous n'avez pas choisi, et si vous refusez ou fermez le message, nous ne chargeons ni Google Analytics, ni cookies publicitaires, ni les widgets GetYourGuide.",
+        "Vous pouvez modifier ou retirer votre choix à tout moment avec le lien « Paramètres de confidentialité et cookies » en bas de chaque page. Si vous retirez votre consentement à la mesure d'audience, les cookies Google Analytics de ce site sont supprimés. Le retrait ne remet pas en cause le traitement effectué auparavant.",
+        "Si vous visitez le site depuis l'extérieur de l'EEE, du Royaume-Uni et de la Suisse, Google n'affiche pas de message de consentement. Dans ce cas, nous ne chargeons ni Google Analytics ni les widgets GetYourGuide."
+      ]
+    },
+    {
+      "title": "4. Cookies techniques (sans consentement)",
+      "paragraphs": [
+        "Ils sont déposés par la plateforme de consentement et le script publicitaire de Google afin de mémoriser votre choix et de faire fonctionner le message de consentement."
+      ],
+      "table": {
+        "headers": [
+          "Nom",
+          "Fournisseur",
+          "Finalité",
+          "Durée"
         ],
-      },
+        "rows": [
+          [
+            "FCCDCF (cookie)",
+            "Google (plateforme de consentement)",
+            "Enregistre vos choix de consentement (chaîne de consentement TCF)",
+            "13 mois"
+          ],
+          [
+            "FCNEC (cookie)",
+            "Google (plateforme de consentement)",
+            "Utilisé par la plateforme de consentement de Google ; Google classe sa finalité comme mesure d'audience du message de consentement",
+            "1 an"
+          ],
+          [
+            "google_auto_fc_cmp_setting, google_adsense_settings (stockage local)",
+            "Google",
+            "Paramètres des scripts de consentement et de publicité de Google",
+            "Jusqu'à l'effacement des données du navigateur"
+          ]
+        ]
+      }
     },
     {
-      title: "Cookies Spécifiques que Nous Utilisons",
-      paragraphs: [
-        "Voici les principaux cookies et identifiants utilisés sur VisitUffizi.com :",
+      "title": "5. Cookies publicitaires : Google AdSense (uniquement avec consentement)",
+      "paragraphs": [
+        "Le site affiche des annonces Google AdSense. Google Ireland Limited et Google LLC utilisent ces cookies en tant que responsables indépendants pour diffuser et mesurer les annonces, les personnaliser si vous l'acceptez et prévenir la fraude. Sans votre consentement, Google peut encore afficher des « annonces limitées » non personnalisées qui, selon Google, n'utilisent pas de cookies à des fins publicitaires.",
+        "Comment Google utilise les données sur les sites partenaires : https://policies.google.com/technologies/partner-sites"
       ],
-      table: {
-        headers: ["Nom du Cookie", "Fournisseur", "Objectif", "Durée"],
-        rows: [
-          ["_ga", "Google Analytics", "Distingue les visiteurs uniques", "2 ans"],
-          ["_gid", "Google Analytics", "Distingue les visiteurs uniques (court terme)", "24 heures"],
-          ["_gat", "Google Analytics", "Limite le taux de demande", "1 minute"],
-          ["__gads", "Google AdSense", "Enregistre les impressions et les clics sur les annonces", "13 mois"],
-          ["__gpi", "Google AdSense", "Collecte des informations sur le comportement des utilisateurs pour la publicité", "13 mois"],
-          ["CONSENT", "Google", "Stocke l'état du consentement aux cookies", "20 ans"],
-          ["cookieConsent", "VisitUffizi.com", "Stocke vos préférences de cookies (essentiels, analytiques, publicitaires)", "1 an"],
-          ["NEXT_LOCALE", "Next.js", "Se souvient de votre préférence linguistique", "Session/1 an"],
+      "table": {
+        "headers": [
+          "Nom",
+          "Fournisseur",
+          "Finalité",
+          "Durée"
         ],
-      },
+        "rows": [
+          [
+            "__gads",
+            "Google AdSense",
+            "Diffusion et mesure des annonces, limitation de la fréquence",
+            "13 mois"
+          ],
+          [
+            "__gpi",
+            "Google AdSense",
+            "Diffusion et mesure des annonces",
+            "13 mois"
+          ],
+          [
+            "__eoi",
+            "Google AdSense",
+            "Sécurité : prévention de la fraude et des abus publicitaires",
+            "6 mois"
+          ],
+          [
+            "Cookies sur des domaines Google (p. ex. « id » et « test_cookie » sur doubleclick.net)",
+            "Google",
+            "Publicité, mesure et prévention de la fraude",
+            "« id » : 13 mois dans l'EEE/au Royaume-Uni ; « test_cookie » : 15 minutes"
+          ]
+        ]
+      }
     },
     {
-      title: "Cookies Tiers",
-      paragraphs: [
-        "Lorsque vous interagissez avec du contenu provenant de services tiers, ces services peuvent définir leurs propres cookies :",
+      "title": "6. Cookies de mesure d'audience : Google Analytics 4 (uniquement avec consentement)",
+      "paragraphs": [
+        "Nous utilisons Google Analytics 4 pour savoir, sous forme de statistiques agrégées, quelles pages sont lues et comment les visiteurs trouvent le site. Pour ce service, Google agit en tant que sous-traitant. Google Analytics n'est chargé qu'après votre consentement à la mesure d'audience. Selon Google, Google Analytics 4 n'enregistre ni ne stocke les adresses IP."
       ],
-      list: [
-        "Google Analytics : Cookies d'analyse et de suivi",
-        "Google AdSense : Cookies publicitaires et de personnalisation",
-        "GetYourGuide : Cookies de suivi d'affiliation (lorsque vous cliquez sur les liens de réservation)",
-        "Tiqets : Cookies de suivi d'affiliation (lorsque vous cliquez sur les liens de réservation)",
-        "Viator : Cookies de suivi d'affiliation (lorsque vous cliquez sur les liens de réservation)",
-        "",
-        "Ces services ont leurs propres politiques de cookies. Nous vous recommandons de consulter :",
-        "• Politique de confidentialité de Google : https://policies.google.com/privacy",
-        "• Paramètres des annonces Google : https://adssettings.google.com/",
-      ],
+      "table": {
+        "headers": [
+          "Nom",
+          "Fournisseur",
+          "Finalité",
+          "Durée"
+        ],
+        "rows": [
+          [
+            "_ga",
+            "Google Analytics",
+            "Distingue les visiteurs (identifiant aléatoire)",
+            "2 ans"
+          ],
+          [
+            "_ga_8KNL5BGBB4",
+            "Google Analytics",
+            "Conserve l'état de la session pour la propriété Analytics de ce site",
+            "2 ans"
+          ]
+        ]
+      }
     },
     {
-      title: "Gestion de Vos Préférences de Cookies",
-      paragraphs: [
-        "Vous avez plusieurs options pour contrôler et gérer les cookies :",
-      ],
-      list: [
-        "Bannière de Cookies : Utilisez notre bannière de consentement aux cookies pour accepter ou refuser les cookies non essentiels",
-        "Paramètres du Navigateur : Configurez votre navigateur pour bloquer ou supprimer les cookies",
-        "Paramètres des Annonces Google : Désactivez la publicité personnalisée sur https://adssettings.google.com/",
-        "Network Advertising Initiative : Désactivez plusieurs réseaux publicitaires sur https://optout.networkadvertising.org/",
-        "",
-        "Remarque : La désactivation des cookies peut affecter les fonctionnalités du site web. Les cookies essentiels sont requis pour que le site fonctionne correctement.",
-      ],
+      "title": "7. Widgets GetYourGuide (uniquement avec consentement)",
+      "paragraphs": [
+        "Certaines pages peuvent afficher une liste de visites de GetYourGuide (GetYourGuide Deutschland GmbH, Berlin, Allemagne), notre partenaire de réservation pour les visites. La liste et le script de GetYourGuide ne sont chargés qu'avec votre consentement ; d'ici là, vous voyez un simple lien.",
+        "Une fois chargé, GetYourGuide enregistre des identifiants dans votre navigateur, comme gyg_visitor_id (stockage de session, effacé à la fermeture de l'onglet) et partner_id (stockage local, conservé jusqu'à l'effacement des données du navigateur), et peut déposer ses propres cookies. Ils servent à attribuer les réservations à notre compte partenaire afin que nous percevions une commission. La politique de confidentialité et de cookies de GetYourGuide s'applique.",
+        "Si vous cliquez sur un lien GetYourGuide, GetYourGuide enregistre notre identifiant partenaire sur son propre site pour attribuer la réservation."
+      ]
     },
     {
-      title: "Gestion des Cookies Spécifique au Navigateur",
-      paragraphs: [
-        "Vous pouvez gérer les cookies via les paramètres de votre navigateur :",
-      ],
-      list: [
-        "Chrome : Paramètres > Confidentialité et sécurité > Cookies et autres données de site",
-        "Firefox : Paramètres > Vie privée et sécurité > Cookies et données de sites",
-        "Safari : Préférences > Confidentialité > Gérer les données du site web",
-        "Edge : Paramètres > Cookies et autorisations de site",
-      ],
+      "title": "8. Achat des billets (Bokun)",
+      "paragraphs": [
+        "Lorsque vous réservez l'un des billets, vous poursuivez sur la page de commande de Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italie, n° TVA IT07564730484) sur widgets.bokun.io, qui utilise le système de réservation Bokun. Les cookies utilisés sur ces pages relèvent des politiques de cette société, pas de celle-ci."
+      ]
     },
     {
-      title: "Désactivation de Google Analytics",
-      paragraphs: [
-        "Si vous souhaitez désactiver le suivi de Google Analytics sur tous les sites web, vous pouvez installer le module complémentaire de navigateur de désactivation de Google Analytics :",
-        "https://tools.google.com/dlpage/gaoptout",
-      ],
+      "title": "9. Paramètres du navigateur",
+      "paragraphs": [
+        "Vous pouvez aussi supprimer ou bloquer les cookies dans les paramètres de votre navigateur. Si vous bloquez les cookies techniques, votre choix ne pourra pas être mémorisé et le message de consentement s'affichera de nouveau."
+      ]
     },
     {
-      title: "Modifications de Cette Politique",
-      paragraphs: [
-        "Nous pouvons mettre à jour cette politique de cookies de temps en temps pour refléter les changements dans nos pratiques ou les exigences légales. Veuillez consulter cette page périodiquement.",
-      ],
-    },
+      "title": "10. Modifications de cette politique",
+      "paragraphs": [
+        "Nous mettons cette politique à jour lorsque les cookies du site changent. Si nous ajoutons un nouveau partenaire nécessitant un consentement, le message de consentement vous le redemandera."
+      ]
+    }
   ],
-  contact: {
-    title: "Questions sur les Cookies ?",
-    text: "Si vous avez des questions sur notre utilisation des cookies, veuillez nous contacter via les informations de contact fournies sur notre site web.",
-  },
+  "contact": {
+    "title": "Des questions sur les cookies ?",
+    "text": "Écrivez à Dhanushka Gunawardana à contact@florencewithlocals.com."
+  }
 };
 
 const es: CookiesContent = {
-  meta: {
-    title: "Política de Cookies | Visit Uffizi",
-    description:
-      "Política de cookies para VisitUffizi.com - conozca cómo usamos las cookies para mejorar su experiencia.",
+  "meta": {
+    "title": "Política de Cookies | Visit Uffizi",
+    "description": "Qué cookies y tecnologías similares usa visituffizi.com, quién las instala, cuánto duran y cómo cambiar o retirar tu consentimiento."
   },
-  breadcrumb: "Política de Cookies",
-  h1: "Política de Cookies",
-  lastUpdated: "Última actualización: 12 de marzo de 2026",
-  sections: [
+  "breadcrumb": "Política de Cookies",
+  "h1": "Política de Cookies",
+  "lastUpdated": "Última actualización: 14 de diciembre de 2026",
+  "sections": [
     {
-      title: "¿Qué Son las Cookies?",
-      paragraphs: [
-        "Las cookies son pequeños archivos de texto que se almacenan en su dispositivo (computadora, tableta, teléfono inteligente) cuando visita un sitio web. Ayudan a los sitios web a recordar sus preferencias, rastrear su actividad y proporcionar una mejor experiencia de usuario.",
-        "Las cookies pueden ser \"de primera parte\" (establecidas por el sitio web que está visitando) o \"de terceros\" (establecidas por servicios externos como redes publicitarias).",
-      ],
+      "title": "1. Responsable",
+      "paragraphs": [
+        "Esta política de cookies se aplica a visituffizi.com, gestionado por Dhanushka Gunawardana, Florencia, Italia, responsable del tratamiento. Contacto: contact@florencewithlocals.com.",
+        "Léela junto con nuestra Política de Privacidad, que explica cómo tratamos los datos personales en general."
+      ]
     },
     {
-      title: "Cómo Usamos las Cookies",
-      paragraphs: [
-        "VisitUffizi.com usa cookies para los siguientes propósitos:",
-      ],
-      list: [
-        "Funcionalidad esencial: Recordar su preferencia de idioma y opciones de consentimiento",
-        "Análisis: Entender cómo los visitantes usan nuestro sitio web (a través de Google Analytics)",
-        "Publicidad: Mostrar anuncios personalizados (a través de Google AdSense)",
-        "Seguimiento de afiliados: Atribuir reservas a nuestros enlaces de afiliados y ganar comisiones",
-      ],
+      "title": "2. Qué son las cookies y tecnologías similares",
+      "paragraphs": [
+        "Las cookies son pequeños archivos de texto que un sitio web guarda en tu navegador. Tecnologías similares son el almacenamiento local y de sesión del navegador y pequeñas solicitudes (\"píxeles\") enviadas al servidor de un proveedor. En esta política, \"cookies\" incluye todas ellas.",
+        "Las cookies técnicas son necesarias para que el sitio funcione o para recordar tu decisión sobre el consentimiento y no requieren consentimiento. Todas las demás (analíticas, publicitarias y widgets de socios) solo se usan si aceptas."
+      ]
     },
     {
-      title: "Tipos de Cookies que Usamos",
-      paragraphs: ["Nuestro sitio web usa las siguientes categorías de cookies:"],
-      table: {
-        headers: ["Tipo de Cookie", "Propósito", "Duración", "¿Se Puede Desactivar?"],
-        rows: [
-          [
-            "Cookies Esenciales",
-            "Requeridas para la funcionalidad del sitio web (selección de idioma, preferencias de consentimiento)",
-            "1 año",
-            "No - requeridas para que funcione el sitio",
-          ],
-          [
-            "Cookies Analíticas",
-            "Google Analytics 4 - rastrear vistas de páginas, comportamiento del usuario, fuentes de tráfico",
-            "Hasta 2 años",
-            "Sí - a través del banner de cookies",
-          ],
-          [
-            "Cookies Publicitarias",
-            "Google AdSense - entrega de anuncios personalizados y limitación de frecuencia",
-            "Hasta 2 años",
-            "Sí - a través del banner de cookies",
-          ],
-          [
-            "Cookies de Afiliados",
-            "Rastrear clics en enlaces de afiliados para atribuir comisiones (GetYourGuide, Tiqets, Viator)",
-            "30-90 días",
-            "Sí - a través de configuración del navegador",
-          ],
+      "title": "3. Cómo elegir, cambiar o retirar el consentimiento",
+      "paragraphs": [
+        "En tu primera visita desde el EEE, el Reino Unido o Suiza aparece un mensaje de consentimiento de Google. La plataforma de consentimiento de Google está certificada por Google y utiliza el IAB Transparency and Consent Framework (TCF).",
+        "Puedes aceptar, rechazar o elegir por finalidad y por proveedor en las opciones del mensaje. Rechazar es tan fácil como aceptar. Hasta que elijas, y si rechazas o cierras el mensaje, no cargamos Google Analytics, cookies publicitarias ni los widgets de GetYourGuide.",
+        "Puedes cambiar o retirar tu decisión en cualquier momento con el enlace \"Configuración de privacidad y cookies\" al pie de cada página. Si retiras el consentimiento a la analítica, se eliminan las cookies de Google Analytics de este sitio. La retirada no afecta al tratamiento realizado antes.",
+        "Si visitas el sitio desde fuera del EEE, el Reino Unido y Suiza, Google no muestra el mensaje de consentimiento. En ese caso no cargamos Google Analytics ni los widgets de GetYourGuide."
+      ]
+    },
+    {
+      "title": "4. Cookies técnicas (sin consentimiento)",
+      "paragraphs": [
+        "Las instalan la plataforma de consentimiento y el script publicitario de Google para recordar tu decisión y hacer funcionar el mensaje de consentimiento."
+      ],
+      "table": {
+        "headers": [
+          "Nombre",
+          "Proveedor",
+          "Finalidad",
+          "Duración"
         ],
-      },
+        "rows": [
+          [
+            "FCCDCF (cookie)",
+            "Google (plataforma de consentimiento)",
+            "Guarda tus decisiones de consentimiento (cadena de consentimiento TCF)",
+            "13 meses"
+          ],
+          [
+            "FCNEC (cookie)",
+            "Google (plataforma de consentimiento)",
+            "La usa la plataforma de consentimiento de Google; Google clasifica su finalidad como analítica del mensaje de consentimiento",
+            "1 año"
+          ],
+          [
+            "google_auto_fc_cmp_setting, google_adsense_settings (almacenamiento local)",
+            "Google",
+            "Ajustes de los scripts de consentimiento y publicidad de Google",
+            "Hasta que borres los datos del navegador"
+          ]
+        ]
+      }
     },
     {
-      title: "Cookies Específicas que Usamos",
-      paragraphs: [
-        "Aquí están las principales cookies e identificadores utilizados en VisitUffizi.com:",
+      "title": "5. Cookies publicitarias: Google AdSense (solo con consentimiento)",
+      "paragraphs": [
+        "El sitio muestra anuncios de Google AdSense. Google Ireland Limited y Google LLC usan estas cookies como responsables independientes para mostrar y medir anuncios, personalizarlos si lo permites y prevenir el fraude. Si no consientes, Google puede seguir mostrando \"anuncios limitados\" no personalizados que, según Google, no usan cookies con fines publicitarios.",
+        "Cómo usa Google los datos en sitios asociados: https://policies.google.com/technologies/partner-sites"
       ],
-      table: {
-        headers: ["Nombre de Cookie", "Proveedor", "Propósito", "Duración"],
-        rows: [
-          ["_ga", "Google Analytics", "Distingue visitantes únicos", "2 años"],
-          ["_gid", "Google Analytics", "Distingue visitantes únicos (corto plazo)", "24 horas"],
-          ["_gat", "Google Analytics", "Limita la tasa de solicitudes", "1 minuto"],
-          ["__gads", "Google AdSense", "Registra impresiones y clics de anuncios", "13 meses"],
-          ["__gpi", "Google AdSense", "Recopila información sobre el comportamiento del usuario para publicidad", "13 meses"],
-          ["CONSENT", "Google", "Almacena el estado del consentimiento de cookies", "20 años"],
-          ["cookieConsent", "VisitUffizi.com", "Almacena sus preferencias de cookies (esenciales, analíticas, publicitarias)", "1 año"],
-          ["NEXT_LOCALE", "Next.js", "Recuerda su preferencia de idioma", "Sesión/1 año"],
+      "table": {
+        "headers": [
+          "Nombre",
+          "Proveedor",
+          "Finalidad",
+          "Duración"
         ],
-      },
+        "rows": [
+          [
+            "__gads",
+            "Google AdSense",
+            "Publicación y medición de anuncios, límite de frecuencia",
+            "13 meses"
+          ],
+          [
+            "__gpi",
+            "Google AdSense",
+            "Publicación y medición de anuncios",
+            "13 meses"
+          ],
+          [
+            "__eoi",
+            "Google AdSense",
+            "Seguridad: prevención de fraude y abuso publicitario",
+            "6 meses"
+          ],
+          [
+            "Cookies en dominios de Google (p. ej. \"id\" y \"test_cookie\" en doubleclick.net)",
+            "Google",
+            "Publicidad, medición y prevención del fraude",
+            "\"id\": 13 meses en el EEE/Reino Unido; \"test_cookie\": 15 minutos"
+          ]
+        ]
+      }
     },
     {
-      title: "Cookies de Terceros",
-      paragraphs: [
-        "Cuando interactúa con contenido de servicios de terceros, esos servicios pueden establecer sus propias cookies:",
+      "title": "6. Cookies analíticas: Google Analytics 4 (solo con consentimiento)",
+      "paragraphs": [
+        "Usamos Google Analytics 4 para ver, en estadísticas agregadas, qué páginas se leen y cómo llegan los visitantes al sitio. Google actúa como nuestro encargado del tratamiento para este servicio. Google Analytics solo se carga después de tu consentimiento a la analítica. Según Google, Google Analytics 4 no registra ni almacena direcciones IP."
       ],
-      list: [
-        "Google Analytics: Cookies de análisis y seguimiento",
-        "Google AdSense: Cookies publicitarias y de personalización",
-        "GetYourGuide: Cookies de seguimiento de afiliados (cuando hace clic en enlaces de reserva)",
-        "Tiqets: Cookies de seguimiento de afiliados (cuando hace clic en enlaces de reserva)",
-        "Viator: Cookies de seguimiento de afiliados (cuando hace clic en enlaces de reserva)",
-        "",
-        "Estos servicios tienen sus propias políticas de cookies. Recomendamos revisar:",
-        "• Política de privacidad de Google: https://policies.google.com/privacy",
-        "• Configuración de anuncios de Google: https://adssettings.google.com/",
-      ],
+      "table": {
+        "headers": [
+          "Nombre",
+          "Proveedor",
+          "Finalidad",
+          "Duración"
+        ],
+        "rows": [
+          [
+            "_ga",
+            "Google Analytics",
+            "Distingue a los visitantes (identificador aleatorio)",
+            "2 años"
+          ],
+          [
+            "_ga_8KNL5BGBB4",
+            "Google Analytics",
+            "Mantiene el estado de la sesión para la propiedad de Analytics de este sitio",
+            "2 años"
+          ]
+        ]
+      }
     },
     {
-      title: "Gestión de Sus Preferencias de Cookies",
-      paragraphs: [
-        "Tiene varias opciones para controlar y gestionar las cookies:",
-      ],
-      list: [
-        "Banner de Cookies: Use nuestro banner de consentimiento de cookies para aceptar o rechazar cookies no esenciales",
-        "Configuración del Navegador: Configure su navegador para bloquear o eliminar cookies",
-        "Configuración de Anuncios de Google: Desactive la publicidad personalizada en https://adssettings.google.com/",
-        "Network Advertising Initiative: Desactive múltiples redes publicitarias en https://optout.networkadvertising.org/",
-        "",
-        "Nota: Desactivar las cookies puede afectar la funcionalidad del sitio web. Las cookies esenciales son requeridas para que el sitio funcione correctamente.",
-      ],
+      "title": "7. Widgets de GetYourGuide (solo con consentimiento)",
+      "paragraphs": [
+        "Algunas páginas pueden mostrar una lista de tours de GetYourGuide (GetYourGuide Deutschland GmbH, Berlín, Alemania), nuestro socio de reservas para tours. La lista y el script de GetYourGuide solo se cargan si das tu consentimiento; hasta entonces ves un enlace normal.",
+        "Una vez cargado, GetYourGuide guarda identificadores en tu navegador, como gyg_visitor_id (almacenamiento de sesión, se borra al cerrar la pestaña) y partner_id (almacenamiento local, se conserva hasta que borres los datos del navegador), y puede instalar sus propias cookies. Sirven para atribuir las reservas a nuestra cuenta de socio y que recibamos una comisión. Se aplica la política de privacidad y cookies de GetYourGuide.",
+        "Si haces clic en un enlace de GetYourGuide, GetYourGuide registra nuestro ID de socio en su propio sitio para atribuir la reserva."
+      ]
     },
     {
-      title: "Gestión de Cookies Específica del Navegador",
-      paragraphs: [
-        "Puede gestionar las cookies a través de la configuración de su navegador:",
-      ],
-      list: [
-        "Chrome: Configuración > Privacidad y seguridad > Cookies y otros datos del sitio",
-        "Firefox: Configuración > Privacidad y seguridad > Cookies y datos del sitio",
-        "Safari: Preferencias > Privacidad > Administrar datos del sitio web",
-        "Edge: Configuración > Cookies y permisos del sitio",
-      ],
+      "title": "8. Compra de entradas (Bokun)",
+      "paragraphs": [
+        "Cuando reservas uno de los productos de entrada, continúas en el proceso de compra de Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florencia (FI), Italia, NIF-IVA IT07564730484) en widgets.bokun.io, basado en el sistema de reservas Bokun. Las cookies usadas en esas páginas se rigen por las políticas de esa empresa, no por esta."
+      ]
     },
     {
-      title: "Desactivación de Google Analytics",
-      paragraphs: [
-        "Si desea desactivar el seguimiento de Google Analytics en todos los sitios web, puede instalar el Complemento del Navegador para la Desactivación de Google Analytics:",
-        "https://tools.google.com/dlpage/gaoptout",
-      ],
+      "title": "9. Configuración del navegador",
+      "paragraphs": [
+        "También puedes borrar o bloquear cookies en la configuración de tu navegador. Si bloqueas las cookies técnicas, no se podrá recordar tu decisión y el mensaje de consentimiento volverá a aparecer."
+      ]
     },
     {
-      title: "Cambios en Esta Política",
-      paragraphs: [
-        "Podemos actualizar esta política de cookies de vez en cuando para reflejar cambios en nuestras prácticas o requisitos legales. Revise esta página periódicamente.",
-      ],
-    },
+      "title": "10. Cambios en esta política",
+      "paragraphs": [
+        "Actualizamos esta política cuando cambian las cookies del sitio. Si añadimos un nuevo socio que requiere consentimiento, el mensaje de consentimiento te lo volverá a preguntar."
+      ]
+    }
   ],
-  contact: {
-    title: "¿Preguntas Sobre las Cookies?",
-    text: "Si tiene preguntas sobre nuestro uso de cookies, contáctenos a través de la información de contacto proporcionada en nuestro sitio web.",
-  },
+  "contact": {
+    "title": "¿Preguntas sobre cookies?",
+    "text": "Escribe a Dhanushka Gunawardana a contact@florencewithlocals.com."
+  }
 };
 
 const cookiesTranslations: Record<string, CookiesContent> = {

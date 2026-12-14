@@ -1,15 +1,16 @@
 /**
  * Analytics & Tracking Utilities
- * For Google Analytics 4 event tracking
+ * For Google Analytics 4 event tracking.
+ *
+ * Events are sent only after the visitor has consented to analytics and
+ * Google Analytics has been loaded by the consent handler (src/lib/consent.ts).
+ * Before that, nothing is queued, so no pre-consent events are sent later.
  */
+import { analyticsEnabled } from "@/lib/consent";
 
 declare global {
   interface Window {
-    gtag?: (
-      command: string,
-      targetId: string,
-      config?: Record<string, any>
-    ) => void;
+    gtag?: (...args: any[]) => void;
     dataLayer?: any[];
   }
 }
@@ -21,7 +22,7 @@ export function trackEvent(
   eventName: string,
   eventParams?: Record<string, any>
 ) {
-  if (typeof window !== 'undefined' && window.gtag) {
+  if (typeof window !== 'undefined' && window.gtag && analyticsEnabled()) {
     window.gtag('event', eventName, eventParams);
   }
 }
@@ -62,7 +63,7 @@ export function trackCTAClick(params: {
  * Track page views manually (for client-side navigation)
  */
 export function trackPageView(url: string, title: string) {
-  if (typeof window !== 'undefined' && window.gtag) {
+  if (typeof window !== 'undefined' && window.gtag && analyticsEnabled()) {
     const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
     if (gaId) {
       window.gtag('config', gaId, {

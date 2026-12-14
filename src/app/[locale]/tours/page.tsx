@@ -76,28 +76,7 @@ export default async function ToursPage({ params }: Props) {
       </div>
 
       {/* GetYourGuide Tours Widget */}
-      <section className="mx-auto max-w-[1200px] px-4 pb-8">
-        <div 
-          data-gyg-href="https://widget.getyourguide.com/default/activities.frame"
-          data-gyg-locale-code="en-US"
-          data-gyg-widget="activities"
-          data-gyg-number-of-items="4"
-          data-gyg-cmp="visit_uffizi_tours_page"
-          data-gyg-partner-id="Z35Q282"
-          data-gyg-tour-ids="914317,1142368,1151106,1170306"
-        >
-          <span>
-            Powered by{" "}
-            <a 
-              target="_blank" 
-              rel="sponsored noopener noreferrer" 
-              href="https://www.getyourguide.com/florence-l32/"
-            >
-              GetYourGuide
-            </a>
-          </span>
-        </div>
-      </section>
+      <GetYourGuideWidget campaign="visit_uffizi_tours_page" showHeading={false} />
 
       <div className="mx-auto max-w-[720px] px-4 py-8">
         <h2 className="mb-4 text-3xl font-bold text-navy">

@@ -41,8 +41,9 @@
     "terms": "Conditions d'Utilisation",
     "cookies": "Politique de Cookies",
     "copyright": "© {year} Visit Uffizi. Tous droits réservés.",
-    "affiliate": "Ce site contient des liens affiliés. Nous pouvons percevoir une commission sans frais supplémentaires pour vous.",
-    "legalOperator": "Visit Uffizi est un site indépendant d'information touristique et de réservation exploité par Florence With Locals S.r.l. — Via Taddea 35/R, 50123 Florence (FI), Italie · TVA IT07564730484 · Registre des entreprises de Florence n° 07564730484 · REA FI-712305 · Agence de voyages SCIA réf. 07564730484-23072026-0853 (SUAP Comune di Firenze). Nous ne sommes PAS affiliés aux Galeries des Offices ni à leur billetterie officielle (b-ticket.com/uffizi). Contact : contact@florencewithlocals.com"
+    "affiliate": "Certains liens mènent à des réservations auprès de partenaires qui peuvent nous verser une commission, sans frais supplémentaires pour vous. Ce site affiche des publicités Google.",
+    "legalOperator": "Visit Uffizi est un site d'information indépendant. Ce n'est PAS le site officiel de la Galerie des Offices ni de sa billetterie (b-ticket.com/uffizi).",
+    "cookieSettings": "Paramètres de confidentialité et cookies"
   },
   "booking": {
     "from": "À partir de",
@@ -56,11 +57,19 @@
     "languages": "Langues",
     "includes": "Inclus",
     "meetingPoint": "Point de Rendez-vous",
-    "dualRate": "Billet + appli guide dès 26 € · Billet + audioguide dès 49 €"
+    "dualRate": "Billet + appli guide dès 26 € · Billet + audioguide dès 49 €",
+    "guidedExperience": "Expérience guidée",
+    "bookNow": "Réserver"
   },
   "home": {
     "hero": "Galerie des Offices Florence",
     "heroSubtitle": "Votre guide du plus grand musée de Florence",
     "tagline": "Billets • Visites • Info Visiteurs • Art et Artistes"
+  },
+  "gyg": {
+    "heading": "Visites et activités populaires à Florence",
+    "placeholder": "La liste des visites GetYourGuide ne s'affiche que si vous l'acceptez dans les paramètres des cookies, car elle dépose des cookies GetYourGuide. Vous pouvez tout de même consulter les visites sur GetYourGuide.",
+    "linkLabel": "Voir les visites de Florence sur GetYourGuide",
+    "disclosure": "Lien partenaire : nous touchons une commission si vous réservez, sans frais supplémentaires pour vous."
   }
 }
