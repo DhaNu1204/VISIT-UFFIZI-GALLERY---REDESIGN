@@ -30,13 +30,13 @@ export const blogPostsFr: Record<string, BlogPostI18n> = {
       {
         heading: "Conseils pour economiser selon la saison",
         content:
-          "**Reservez a l'avance :** Un billet a horaire reserve avec audioguide numerique demarre a 26 € en ligne — il vous garantit votre creneau et vous evite la file d'attente a la billetterie. Les hotels et vols vers Florence sont egalement nettement moins chers en basse saison.\n\n**Dimanches gratuits :** Les Offices offrent l'entree gratuite le premier dimanche de chaque mois. Mais honnetement, je ne le recommande pas — la foule est extreme (3-4 heures d'attente) et l'experience a l'interieur est diminuee. Payer 25 € au guichet un mardi tranquille en hiver est infiniment preferable.\n\n**Citoyens de l'UE 18-25 ans :** Seulement 2 € toute l'annee. Ayez toujours votre piece d'identite.\n\n**Moins de 18 ans :** Entree gratuite quelle que soit la nationalite. Munissez-vous d'une preuve d'age.\n\n**Reserver via des revendeurs :** Certains proposent l'annulation gratuite, d'autres non (le billet vendu sur ce site n'est pas remboursable). Comparez le prix et les conditions avant de payer.",
+          "**Reservez a l'avance :** Un billet a horaire reserve avec audioguide numerique demarre a 26 € en ligne (entrée à partir de 16h15 ; 42,59 € pour les créneaux précédents) — il vous garantit votre creneau et vous evite la file d'attente a la billetterie. Les hotels et vols vers Florence sont egalement nettement moins chers en basse saison.\n\n**Dimanches gratuits :** Les Offices offrent l'entree gratuite le premier dimanche de chaque mois. Mais honnetement, je ne le recommande pas — la foule est extreme (3-4 heures d'attente) et l'experience a l'interieur est diminuee. Payer 25 € au guichet un mardi tranquille en hiver est infiniment preferable.\n\n**Citoyens de l'UE 18-25 ans :** Seulement 2 € toute l'annee. Ayez toujours votre piece d'identite.\n\n**Moins de 18 ans :** Entree gratuite quelle que soit la nationalite. Munissez-vous d'une preuve d'age.\n\n**Reserver via des revendeurs :** Certains proposent l'annulation gratuite, d'autres non (le billet vendu sur ce site n'est pas remboursable). Comparez le prix et les conditions avant de payer.",
       },
     ],
     faq: [
       {
         q: "Quel est le meilleur mois pour visiter les Offices ?",
-        a: "Octobre et novembre sont les periodes ideales — affluence gerable et meteo agreable. Reservez un billet a horaire reserve a partir de 26 € en ligne.",
+        a: "Octobre et novembre sont les periodes ideales — affluence gerable et meteo agreable. Reservez un billet a horaire reserve a partir de 26 € en ligne (entrée à partir de 16h15 ; 42,59 € pour les créneaux précédents).",
       },
       {
         q: "Quel est le jour le moins frequente aux Offices ?",
@@ -127,7 +127,7 @@ export const blogPostsFr: Record<string, BlogPostI18n> = {
       {
         heading: "Billets et tarifs",
         content:
-          "**Billets Offices :**\n• Reserve a l'avance : 29 €\n• Achete au guichet le jour meme : 25 €\n• Entree apres-midi (des 16h) : 20 € a l'avance / 16 € le jour meme\n• Billet a horaire reserve avec audioguide numerique : a partir de 26 € en ligne\n• Citoyens de l'UE 18-25 ans : 2 € | Moins de 18 ans : gratuit\n\n**Billets Accademia :**\n• Standard : 16 € toute l'annee\n• Entree reservee a partir de 15-20 € en ligne\n\n**Visite combinee (les deux musees) :** A partir de 89 € avec guide et horaires d'entree deja reserves dans les deux musees. C'est le meilleur rapport qualite-prix si vous souhaitez des visites guidees.",
+          "**Billets Offices :**\n• Reserve a l'avance : 29 €\n• Achete au guichet le jour meme : 25 €\n• Entree apres-midi (des 16h) : 20 € a l'avance / 16 € le jour meme\n• Billet a horaire reserve avec audioguide numerique : a partir de 26 € en ligne (entrée à partir de 16h15 ; 42,59 € pour les créneaux précédents)\n• Citoyens de l'UE 18-25 ans : 2 € | Moins de 18 ans : gratuit\n\n**Billets Accademia :**\n• Standard : 16 € toute l'annee\n• Entree reservee a partir de 15-20 € en ligne\n\n**Visite combinee (les deux musees) :** A partir de 89 € avec guide et horaires d'entree deja reserves dans les deux musees. C'est le meilleur rapport qualite-prix si vous souhaitez des visites guidees.",
       },
       {
         heading: "Affluence et attente",
@@ -264,7 +264,7 @@ export const blogPostsFr: Record<string, BlogPostI18n> = {
       {
         heading: "Le calcul — Quand c'est rentable",
         content:
-          "Faisons les comptes pour des itineraires types :\n\n**Itineraire leger (2-3 musees) :**\nOffices (29 €) + Accademia (16 €) = 45 €. La carte coute 85 €. **Pas rentable.**\n\n**Itineraire standard (4-5 musees) :**\nOffices (29 €) + Accademia (16 €) + Palais Pitti (16 €) + Boboli (10 €) = 71 €. Encore 14 € en dessous. Ajoutez le Bargello (9 €) = 80 €. **Ca s'approche mais pas encore suffisant.**\n\n**Itineraire intensif (5+ musees) :**\nOffices (29 €) + Accademia (16 €) + Palais Pitti (16 €) + Boboli (10 €) + Bargello (9 €) + San Marco (8 €) = 88 €. **Ca se rentabilise.**\n\nAjoutez le complexe du Duomo (30 €) ou le Palazzo Vecchio (14 €) et la carte devient veritablement avantageuse.\n\n**Billets a horaire reserve :** Un billet reserve avec audioguide numerique demarre a 26 € en ligne, ce qui peut changer le calcul.",
+          "Faisons les comptes pour des itineraires types :\n\n**Itineraire leger (2-3 musees) :**\nOffices (29 €) + Accademia (16 €) = 45 €. La carte coute 85 €. **Pas rentable.**\n\n**Itineraire standard (4-5 musees) :**\nOffices (29 €) + Accademia (16 €) + Palais Pitti (16 €) + Boboli (10 €) = 71 €. Encore 14 € en dessous. Ajoutez le Bargello (9 €) = 80 €. **Ca s'approche mais pas encore suffisant.**\n\n**Itineraire intensif (5+ musees) :**\nOffices (29 €) + Accademia (16 €) + Palais Pitti (16 €) + Boboli (10 €) + Bargello (9 €) + San Marco (8 €) = 88 €. **Ca se rentabilise.**\n\nAjoutez le complexe du Duomo (30 €) ou le Palazzo Vecchio (14 €) et la carte devient veritablement avantageuse.\n\n**Billets a horaire reserve :** Un billet reserve avec audioguide numerique demarre a 26 € en ligne (entrée à partir de 16h15 ; 42,59 € pour les créneaux précédents), ce qui peut changer le calcul.",
       },
       {
         heading: "L'avantage face aux files d'attente",

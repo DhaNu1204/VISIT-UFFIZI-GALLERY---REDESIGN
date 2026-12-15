@@ -30,13 +30,13 @@ export const blogPostsDe: Record<string, BlogPostI18n> = {
       {
         heading: "Spartipps nach Saison",
         content:
-          "**Im Voraus buchen:** Ein Ticket mit Zeitfenster und digitalem Audioguide gibt es ab 26 EUR online -- es sichert Ihnen den Slot und Sie umgehen die Warteschlange an der Kasse. Hotels und Flüge nach Florenz sind in der Nebensaison ebenfalls deutlich günstiger.\n\n**Kostenlose erste Sonntage:** Die Uffizien bieten am ersten Sonntag jedes Monats freien Eintritt. Doch ich empfehle es ehrlich gesagt nicht -- die Menschenmengen sind extrem (3-4 Stunden Wartezeit) und das Erlebnis im Inneren ist geschmälert. 25 EUR an der Kasse an einem ruhigen Winter-Dienstag zu bezahlen ist unendlich besser.\n\n**EU-Bürger 18-25 Jahre:** Nur 2 EUR das ganze Jahr über. Führen Sie immer Ihren Ausweis mit.\n\n**Unter 18 Jahre:** Freier Eintritt unabhängig von der Nationalität. Bringen Sie einen Altersnachweis mit.\n\n**Über Wiederverkäufer buchen:** Manche bieten kostenlose Stornierung, andere nicht (auch das auf dieser Website verkaufte Ticket ist nicht erstattungsfähig). Vergleichen Sie Preis und Bedingungen vor der Zahlung.",
+          "**Im Voraus buchen:** Ein Ticket mit Zeitfenster und digitalem Audioguide gibt es ab 26 EUR online (Einlass ab 16:15 Uhr; 42,59 € für frühere Zeiten) -- es sichert Ihnen den Slot und Sie umgehen die Warteschlange an der Kasse. Hotels und Flüge nach Florenz sind in der Nebensaison ebenfalls deutlich günstiger.\n\n**Kostenlose erste Sonntage:** Die Uffizien bieten am ersten Sonntag jedes Monats freien Eintritt. Doch ich empfehle es ehrlich gesagt nicht -- die Menschenmengen sind extrem (3-4 Stunden Wartezeit) und das Erlebnis im Inneren ist geschmälert. 25 EUR an der Kasse an einem ruhigen Winter-Dienstag zu bezahlen ist unendlich besser.\n\n**EU-Bürger 18-25 Jahre:** Nur 2 EUR das ganze Jahr über. Führen Sie immer Ihren Ausweis mit.\n\n**Unter 18 Jahre:** Freier Eintritt unabhängig von der Nationalität. Bringen Sie einen Altersnachweis mit.\n\n**Über Wiederverkäufer buchen:** Manche bieten kostenlose Stornierung, andere nicht (auch das auf dieser Website verkaufte Ticket ist nicht erstattungsfähig). Vergleichen Sie Preis und Bedingungen vor der Zahlung.",
       },
     ],
     faq: [
       {
         q: "Welcher ist der beste Monat für einen Besuch der Uffizien?",
-        a: "Oktober und November sind die idealen Zeitpunkte -- erträgliche Menschenmengen und angenehmes Wetter. Buchen Sie ein Ticket mit Zeitfenster ab 26 EUR online.",
+        a: "Oktober und November sind die idealen Zeitpunkte -- erträgliche Menschenmengen und angenehmes Wetter. Buchen Sie ein Ticket mit Zeitfenster ab 26 EUR online (Einlass ab 16:15 Uhr; 42,59 € für frühere Zeiten).",
       },
       {
         q: "Welcher ist der ruhigste Tag in den Uffizien?",
@@ -127,7 +127,7 @@ export const blogPostsDe: Record<string, BlogPostI18n> = {
       {
         heading: "Tickets und Preise",
         content:
-          "**Uffizien-Tickets:**\n\u2022 Im Voraus gebucht: 29 EUR\n\u2022 Am Besuchstag an der Kasse: 25 EUR\n\u2022 Nachmittagseintritt (ab 16 Uhr): 20 EUR im Voraus / 16 EUR am Besuchstag\n• Ticket mit Zeitfenster und digitalem Audioguide: ab 26 EUR online\n• EU-Bürger 18-25: 2 EUR | Unter 18: frei\n\n**Accademia-Tickets:**\n\u2022 Standard: 16 EUR ganzjährig\n\u2022 Reservierter Einlass ab 15-20 EUR online\n\n**Kombinationstour (beide Museen):** Ab 89 EUR mit Führung und reservierten Einlasszeiten in beiden Museen. Dies ist das beste Preis-Leistungs-Verhältnis, wenn Sie geführte Touren wünschen.",
+          "**Uffizien-Tickets:**\n\u2022 Im Voraus gebucht: 29 EUR\n\u2022 Am Besuchstag an der Kasse: 25 EUR\n\u2022 Nachmittagseintritt (ab 16 Uhr): 20 EUR im Voraus / 16 EUR am Besuchstag\n• Ticket mit Zeitfenster und digitalem Audioguide: ab 26 EUR online (Einlass ab 16:15 Uhr; 42,59 € für frühere Zeiten)\n• EU-Bürger 18-25: 2 EUR | Unter 18: frei\n\n**Accademia-Tickets:**\n\u2022 Standard: 16 EUR ganzjährig\n\u2022 Reservierter Einlass ab 15-20 EUR online\n\n**Kombinationstour (beide Museen):** Ab 89 EUR mit Führung und reservierten Einlasszeiten in beiden Museen. Dies ist das beste Preis-Leistungs-Verhältnis, wenn Sie geführte Touren wünschen.",
       },
       {
         heading: "Menschenmengen und Wartezeiten",
@@ -264,7 +264,7 @@ export const blogPostsDe: Record<string, BlogPostI18n> = {
       {
         heading: "Die Rechnung -- Wann lohnt sie sich?",
         content:
-          "Rechnen wir für typische Reisepläne durch:\n\n**Leichtes Programm (2-3 Museen):**\nUffizien (29 EUR) + Accademia (16 EUR) = 45 EUR. Die Karte kostet 85 EUR. **Lohnt sich nicht.**\n\n**Standardprogramm (4-5 Museen):**\nUffizien (29 EUR) + Accademia (16 EUR) + Palazzo Pitti (16 EUR) + Boboli (10 EUR) = 71 EUR. Noch 14 EUR entfernt. Plus Bargello (9 EUR) = 80 EUR. **Kommt nah heran, reicht aber noch nicht ganz.**\n\n**Museumsintensives Programm (5+ Museen):**\nUffizien (29 EUR) + Accademia (16 EUR) + Palazzo Pitti (16 EUR) + Boboli (10 EUR) + Bargello (9 EUR) + San Marco (8 EUR) = 88 EUR. **Zahlt sich aus.**\n\nFügen Sie den Domkomplex (30 EUR) oder den Palazzo Vecchio (14 EUR) hinzu, und die Karte wird wirklich lohnenswert.\n\n**Tickets mit Zeitfenster:** Ein reserviertes Ticket mit digitalem Audioguide gibt es ab 26 EUR online, was die Rechnung verändern kann.",
+          "Rechnen wir für typische Reisepläne durch:\n\n**Leichtes Programm (2-3 Museen):**\nUffizien (29 EUR) + Accademia (16 EUR) = 45 EUR. Die Karte kostet 85 EUR. **Lohnt sich nicht.**\n\n**Standardprogramm (4-5 Museen):**\nUffizien (29 EUR) + Accademia (16 EUR) + Palazzo Pitti (16 EUR) + Boboli (10 EUR) = 71 EUR. Noch 14 EUR entfernt. Plus Bargello (9 EUR) = 80 EUR. **Kommt nah heran, reicht aber noch nicht ganz.**\n\n**Museumsintensives Programm (5+ Museen):**\nUffizien (29 EUR) + Accademia (16 EUR) + Palazzo Pitti (16 EUR) + Boboli (10 EUR) + Bargello (9 EUR) + San Marco (8 EUR) = 88 EUR. **Zahlt sich aus.**\n\nFügen Sie den Domkomplex (30 EUR) oder den Palazzo Vecchio (14 EUR) hinzu, und die Karte wird wirklich lohnenswert.\n\n**Tickets mit Zeitfenster:** Ein reserviertes Ticket mit digitalem Audioguide gibt es ab 26 EUR online (Einlass ab 16:15 Uhr; 42,59 € für frühere Zeiten), was die Rechnung verändern kann.",
       },
       {
         heading: "Vorteil bei den Warteschlangen",

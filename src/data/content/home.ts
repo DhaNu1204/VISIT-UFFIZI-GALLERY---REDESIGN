@@ -87,7 +87,7 @@ const en: HomeContent = {
   ticketsSection: {
     h2: "Uffizi Gallery Tickets 2026",
     p1: "Skip the ticket-office queue — seriously. The line at the Uffizi ticket office can stretch over two hours during peak season (March through October). With a pre-booked timed-entry ticket, you walk straight to Door 1 at your reserved time — everyone passes a short security check — and you're inside in minutes. Standard tickets cost €25 on the day at the ticket office or €29 booked in advance online. EU citizens aged 18-25 pay just €2, and under-18s from any country enter free (nominative ticket — the name must match your ID).",
-    ctaTitle: "Uffizi Gallery Reserved Ticket & Digital Guide-Book App",
+    ctaTitle: "Uffizi Gallery Reserved Ticket & Digital Audio Guide",
     p2: "I always recommend booking the earliest morning slot — 8:15 AM. You'll have Botticelli Hall practically to yourself for the first 20 minutes. By 10:00 AM, the tour groups arrive and the experience changes completely. If mornings don't work, try after 4:00 PM when the day-trippers have left.",
     link: "See all ticket options & prices →",
   },
@@ -157,7 +157,7 @@ const en: HomeContent = {
   faq: [
     {
       q: "How much are Uffizi Gallery tickets in 2026?",
-      a: "Standard tickets cost €25 on the day at the ticket office or €29 booked in advance online. Afternoon entry (from 4:00 PM) is €16 on the day or €20 in advance. Our reserved timed-entry ticket with digital audio guide starts at €26. EU citizens aged 18-25 pay a reduced price of €2. Children under 18 from any country enter free (nominative ticket).",
+      a: "Standard tickets cost €25 on the day at the ticket office or €29 booked in advance online. Afternoon entry (from 4:00 PM) is €16 on the day or €20 in advance. Our reserved timed-entry ticket with digital audio guide starts at €26 (entry from 16:15; €42.59 for earlier slots). EU citizens aged 18-25 pay a reduced price of €2. Children under 18 from any country enter free (nominative ticket).",
     },
     {
       q: "Do I need to book Uffizi tickets in advance?",
@@ -209,7 +209,7 @@ const it: HomeContent = {
   ticketsSection: {
     h2: "Biglietti Uffizi 2026",
     p1: "Salta la fila alla biglietteria — sul serio. La coda per comprare il biglietto agli Uffizi può superare le due ore in alta stagione (da marzo a ottobre). Con un biglietto a orario prestabilito prenotato online, vai direttamente alla Porta 1 al tuo orario — tutti passano un breve controllo di sicurezza — e sei dentro in pochi minuti. Il biglietto standard costa €25 alla biglietteria in giornata o €29 prenotato online in anticipo. I cittadini UE tra i 18 e i 25 anni pagano solo €2, e i minori di 18 anni di qualsiasi nazionalità entrano gratis (biglietto nominativo: il nome deve corrispondere al documento).",
-    ctaTitle: "Biglietto Riservato Galleria degli Uffizi e App Guida Digitale",
+    ctaTitle: "Biglietto Riservato Galleria degli Uffizi e Audioguida Digitale",
     p2: "Il mio consiglio è sempre lo stesso: prenota la prima fascia oraria — le 8:15. Avrai la sala di Botticelli praticamente tutta per te nei primi 20 minuti. Dalle 10:00 arrivano i gruppi e l'atmosfera cambia completamente. Se la mattina non è possibile, prova dopo le 16:00 quando i turisti giornalieri sono ripartiti.",
     link: "Vedi tutti i biglietti e i prezzi →",
   },
@@ -279,7 +279,7 @@ const it: HomeContent = {
   faq: [
     {
       q: "Quanto costano i biglietti per gli Uffizi nel 2026?",
-      a: "Il biglietto standard costa €25 alla biglietteria in giornata o €29 prenotato online in anticipo. L'ingresso pomeridiano (dalle 16:00) costa €16 in giornata o €20 in anticipo. Il nostro biglietto con ingresso a orario prestabilito e audioguida digitale parte da €26. I cittadini UE tra 18 e 25 anni pagano €2. I minori di 18 anni di qualsiasi nazionalità entrano gratis (biglietto nominativo).",
+      a: "Il biglietto standard costa €25 alla biglietteria in giornata o €29 prenotato online in anticipo. L'ingresso pomeridiano (dalle 16:00) costa €16 in giornata o €20 in anticipo. Il nostro biglietto con ingresso a orario prestabilito e audioguida digitale parte da €26 (ingresso dalle 16:15; €42,59 per gli orari precedenti). I cittadini UE tra 18 e 25 anni pagano €2. I minori di 18 anni di qualsiasi nazionalità entrano gratis (biglietto nominativo).",
     },
     {
       q: "Devo prenotare i biglietti per gli Uffizi in anticipo?",
@@ -331,7 +331,7 @@ const de: HomeContent = {
   ticketsSection: {
     h2: "Uffizi Galerie Tickets 2026",
     p1: "Umgehen Sie die Warteschlange an der Kasse — im Ernst. Die Schlange am Ticketschalter der Uffizien kann in der Hauptsaison (März bis Oktober) über zwei Stunden betragen. Mit einem vorab gebuchten Ticket mit Zeitfenster gehen Sie zu Ihrer reservierten Uhrzeit direkt zu Eingang 1 — alle durchlaufen eine kurze Sicherheitskontrolle — und sind in wenigen Minuten drin. Standardtickets kosten €25 am selben Tag an der Kasse oder €29 im Voraus online gebucht. EU-Bürger zwischen 18 und 25 Jahren zahlen nur €2, und Besucher unter 18 Jahren aus jedem Land haben freien Eintritt (personalisiertes Ticket — der Name muss mit dem Ausweis übereinstimmen).",
-    ctaTitle: "Uffizi Galerie Reserviertes Ticket & Digitale Guide-App",
+    ctaTitle: "Uffizi Galerie Reserviertes Ticket & Digitaler Audioguide",
     p2: "Mein Tipp: Buchen Sie immer das früheste Zeitfenster — 8:15 Uhr. Sie haben den Botticelli-Saal in den ersten 20 Minuten praktisch für sich allein. Ab 10:00 Uhr kommen die Reisegruppen und die Atmosphäre verändert sich grundlegend. Falls der Morgen nicht passt, versuchen Sie es nach 16:00 Uhr, wenn die Tagesausflügler abgereist sind.",
     link: "Alle Tickets und Preise ansehen →",
   },
@@ -401,7 +401,7 @@ const de: HomeContent = {
   faq: [
     {
       q: "Was kosten Uffizi Galerie Tickets 2026?",
-      a: "Standardtickets kosten €25 am selben Tag an der Kasse oder €29 im Voraus online gebucht. Der Nachmittagseintritt (ab 16:00 Uhr) kostet €16 am selben Tag oder €20 im Voraus. Unser Ticket mit Zeitfenster und digitalem Audioguide gibt es ab €26. EU-Bürger zwischen 18 und 25 Jahren zahlen den ermäßigten Preis von €2. Kinder unter 18 Jahren haben unabhängig von der Nationalität freien Eintritt (personalisiertes Ticket).",
+      a: "Standardtickets kosten €25 am selben Tag an der Kasse oder €29 im Voraus online gebucht. Der Nachmittagseintritt (ab 16:00 Uhr) kostet €16 am selben Tag oder €20 im Voraus. Unser Ticket mit Zeitfenster und digitalem Audioguide gibt es ab €26 (Einlass ab 16:15 Uhr; 42,59 € für frühere Zeiten). EU-Bürger zwischen 18 und 25 Jahren zahlen den ermäßigten Preis von €2. Kinder unter 18 Jahren haben unabhängig von der Nationalität freien Eintritt (personalisiertes Ticket).",
     },
     {
       q: "Muss ich Uffizi-Tickets im Voraus buchen?",
@@ -453,7 +453,7 @@ const fr: HomeContent = {
   ticketsSection: {
     h2: "Billets Offices 2026",
     p1: "Évitez la file d'attente à la billetterie, sérieusement. La queue pour acheter un billet aux Offices peut dépasser deux heures en haute saison (de mars à octobre). Avec un billet à horaire réservé acheté en ligne, vous vous rendez directement à la Porte 1 à votre créneau — tout le monde passe un bref contrôle de sécurité — et vous êtes à l'intérieur en quelques minutes. Le billet standard coûte €25 sur place le jour même ou €29 réservé en ligne à l'avance. Les citoyens de l'UE âgés de 18 à 25 ans ne paient que €2, et les moins de 18 ans de toute nationalité entrent gratuitement (billet nominatif : le nom doit correspondre à la pièce d'identité).",
-    ctaTitle: "Billet Réservé Galerie des Offices et Appli Guide Numérique",
+    ctaTitle: "Billet Réservé Galerie des Offices et Audioguide Numérique",
     p2: "Je recommande toujours de reserver le premier creneau du matin : 8h15. Vous aurez la salle Botticelli pratiquement pour vous pendant les 20 premieres minutes. A partir de 10h, les groupes arrivent et l'experience change du tout au tout. Si le matin n'est pas possible, essayez apres 16h, lorsque les excursionnistes sont repartis.",
     link: "Voir tous les billets et tarifs \u2192",
   },
@@ -523,7 +523,7 @@ const fr: HomeContent = {
   faq: [
     {
       q: "Combien coutent les billets pour les Offices en 2026 ?",
-      a: "Le billet standard coûte €25 sur place le jour même ou €29 réservé en ligne à l'avance. L'entrée de l'après-midi (à partir de 16h00) coûte €16 le jour même ou €20 à l'avance. Notre billet à horaire réservé avec audioguide numérique est disponible dès €26. Les citoyens de l'UE âgés de 18 à 25 ans paient un tarif réduit de €2. Les moins de 18 ans de toute nationalité entrent gratuitement (billet nominatif).",
+      a: "Le billet standard coûte €25 sur place le jour même ou €29 réservé en ligne à l'avance. L'entrée de l'après-midi (à partir de 16h00) coûte €16 le jour même ou €20 à l'avance. Notre billet à horaire réservé avec audioguide numérique est disponible dès €26 (entrée à partir de 16h15 ; 42,59 € pour les créneaux précédents). Les citoyens de l'UE âgés de 18 à 25 ans paient un tarif réduit de €2. Les moins de 18 ans de toute nationalité entrent gratuitement (billet nominatif).",
     },
     {
       q: "Faut-il reserver les billets des Offices a l'avance ?",
@@ -575,7 +575,7 @@ const es: HomeContent = {
   ticketsSection: {
     h2: "Entradas Uffizi 2026",
     p1: "Evita la cola de la taquilla, en serio. La fila para comprar entradas en los Uffizi puede superar las dos horas en temporada alta (de marzo a octubre). Con una entrada con hora reservada comprada online, te diriges directamente a la Puerta 1 a tu hora — todos pasan un breve control de seguridad — y entras en minutos. La entrada estándar cuesta €25 en taquilla el mismo día o €29 reservada online con antelación. Los ciudadanos de la UE de 18 a 25 años pagan solo €2, y los menores de 18 años de cualquier nacionalidad entran gratis (entrada nominativa: el nombre debe coincidir con el documento).",
-    ctaTitle: "Entrada Reservada Galería Uffizi y App Guía Digital",
+    ctaTitle: "Entrada Reservada Galería Uffizi y Audioguía Digital",
     p2: "Siempre recomiendo reservar la primera franja horaria: las 8:15. Tendras la sala de Botticelli practicamente para ti solo durante los primeros 20 minutos. A partir de las 10:00 llegan los grupos y la experiencia cambia por completo. Si la manana no te va bien, prueba despues de las 16:00, cuando los excursionistas del dia ya se han marchado.",
     link: "Ver todas las entradas y precios \u2192",
   },
@@ -645,7 +645,7 @@ const es: HomeContent = {
   faq: [
     {
       q: "Cuanto cuestan las entradas a los Uffizi en 2026?",
-      a: "La entrada estándar cuesta €25 en taquilla el mismo día o €29 reservada online con antelación. La entrada de tarde (desde las 16:00) cuesta €16 el mismo día o €20 con antelación. Nuestra entrada con hora reservada y audioguía digital está disponible desde €26. Los ciudadanos de la UE de 18 a 25 años pagan un precio reducido de €2. Los menores de 18 años de cualquier nacionalidad entran gratis (entrada nominativa).",
+      a: "La entrada estándar cuesta €25 en taquilla el mismo día o €29 reservada online con antelación. La entrada de tarde (desde las 16:00) cuesta €16 el mismo día o €20 con antelación. Nuestra entrada con hora reservada y audioguía digital está disponible desde €26 (entrada desde las 16:15; 42,59 € en horarios anteriores). Los ciudadanos de la UE de 18 a 25 años pagan un precio reducido de €2. Los menores de 18 años de cualquier nacionalidad entran gratis (entrada nominativa).",
     },
     {
       q: "Es necesario reservar las entradas de los Uffizi con antelacion?",

@@ -74,7 +74,7 @@ export default function BookingCard({
           </a>
         </div>
 
-        {/* Dual-rate line: ticket cards only (both products start from these prices) */}
+        {/* Price line: ticket cards only (price depends on entry time, see messages) */}
         {type === "tickets" && price && (
           <p className="mt-3 text-xs leading-snug text-charcoal/60">
             {t("dualRate")}

@@ -30,13 +30,13 @@ export const blogPostsIt: Record<string, BlogPostI18n> = {
       {
         heading: "Consigli per Risparmiare in Base alla Stagione",
         content:
-          "**Prenotate in anticipo:** Un biglietto con ingresso a orario prestabilito e audioguida digitale parte da €26 online — vi garantisce lo slot e vi fa saltare la fila alla biglietteria. Anche hotel e voli per Firenze sono significativamente più economici in bassa stagione.\n\n**Prime domeniche gratuite:** Gli Uffizi offrono ingresso gratuito la prima domenica di ogni mese. Ma onestamente non lo consiglio — la folla è estrema (3-4 ore di attesa) e l'esperienza all'interno ne risente. Pagare €25 in biglietteria in un tranquillo martedì invernale è infinitamente meglio.\n\n**Cittadini UE 18-25:** Solo €2 tutto l'anno. Portate sempre un documento d'identità.\n\n**Sotto i 18 anni:** Ingresso gratuito indipendentemente dalla nazionalità. Portate un documento che attesti l'età.\n\n**Prenotare tramite rivenditori:** Alcuni offrono la cancellazione gratuita, altri no (compreso il biglietto venduto su questo sito, non rimborsabile). Confrontate prezzo e condizioni prima di pagare.",
+          "**Prenotate in anticipo:** Un biglietto con ingresso a orario prestabilito e audioguida digitale parte da €26 online (ingresso dalle 16:15; €42,59 per gli orari precedenti) — vi garantisce lo slot e vi fa saltare la fila alla biglietteria. Anche hotel e voli per Firenze sono significativamente più economici in bassa stagione.\n\n**Prime domeniche gratuite:** Gli Uffizi offrono ingresso gratuito la prima domenica di ogni mese. Ma onestamente non lo consiglio — la folla è estrema (3-4 ore di attesa) e l'esperienza all'interno ne risente. Pagare €25 in biglietteria in un tranquillo martedì invernale è infinitamente meglio.\n\n**Cittadini UE 18-25:** Solo €2 tutto l'anno. Portate sempre un documento d'identità.\n\n**Sotto i 18 anni:** Ingresso gratuito indipendentemente dalla nazionalità. Portate un documento che attesti l'età.\n\n**Prenotare tramite rivenditori:** Alcuni offrono la cancellazione gratuita, altri no (compreso il biglietto venduto su questo sito, non rimborsabile). Confrontate prezzo e condizioni prima di pagare.",
       },
     ],
     faq: [
       {
         q: "Qual è il mese migliore per visitare gli Uffizi?",
-        a: "Ottobre e novembre sono il periodo ideale — folla gestibile e meteo confortevole. Prenotate un biglietto con ingresso a orario prestabilito da €26 online.",
+        a: "Ottobre e novembre sono il periodo ideale — folla gestibile e meteo confortevole. Prenotate un biglietto con ingresso a orario prestabilito da €26 online (ingresso dalle 16:15; €42,59 per gli orari precedenti).",
       },
       {
         q: "Qual è il giorno meno affollato agli Uffizi?",
@@ -127,7 +127,7 @@ export const blogPostsIt: Record<string, BlogPostI18n> = {
       {
         heading: "Biglietti e Prezzi",
         content:
-          "**Biglietti Uffizi:**\n• Prenotato in anticipo: €29\n• Acquistato in giornata in biglietteria: €25\n• Ingresso pomeridiano (dalle 16:00): €20 in anticipo / €16 in giornata\n• Biglietto con ingresso a orario prestabilito e audioguida digitale: da €26 online\n• Cittadini UE 18-25: €2 | Under 18: gratuito\n\n**Biglietti Accademia:**\n• Standard: €16 tutto l'anno\n• Ingresso riservato da €15-20 online\n\n**Tour combinato (entrambi i musei):** Da €89 con guida e ingressi già riservati in entrambi i musei. È il miglior rapporto qualità-prezzo se volete una visita guidata.",
+          "**Biglietti Uffizi:**\n• Prenotato in anticipo: €29\n• Acquistato in giornata in biglietteria: €25\n• Ingresso pomeridiano (dalle 16:00): €20 in anticipo / €16 in giornata\n• Biglietto con ingresso a orario prestabilito e audioguida digitale: da €26 online (ingresso dalle 16:15; €42,59 per gli orari precedenti)\n• Cittadini UE 18-25: €2 | Under 18: gratuito\n\n**Biglietti Accademia:**\n• Standard: €16 tutto l'anno\n• Ingresso riservato da €15-20 online\n\n**Tour combinato (entrambi i musei):** Da €89 con guida e ingressi già riservati in entrambi i musei. È il miglior rapporto qualità-prezzo se volete una visita guidata.",
       },
       {
         heading: "Folla e Attese",
@@ -264,7 +264,7 @@ export const blogPostsIt: Record<string, BlogPostI18n> = {
       {
         heading: "I Conti — Quando Conviene",
         content:
-          "Facciamo i calcoli per itinerari tipici:\n\n**Itinerario leggero (2-3 musei):**\nUffizi (€29) + Accademia (€16) = €45. La card costa €85. **Non conviene.**\n\n**Itinerario standard (4-5 musei):**\nUffizi (€29) + Accademia (€16) + Palazzo Pitti (€16) + Boboli (€10) = €71. Mancano ancora €14. Aggiungete il Bargello (€9) = €80. **Ci si avvicina ma non ancora.**\n\n**Itinerario intenso (5+ musei):**\nUffizi (€29) + Accademia (€16) + Palazzo Pitti (€16) + Boboli (€10) + Bargello (€9) + San Marco (€8) = €88. **Si ripaga da sola.**\n\nAggiungete il complesso del Duomo (€30) o Palazzo Vecchio (€14) e la card diventa un ottimo affare.\n\n**Biglietti con ingresso a orario prestabilito:** Un biglietto riservato con audioguida digitale parte da €26 online, e questo può cambiare i conti.",
+          "Facciamo i calcoli per itinerari tipici:\n\n**Itinerario leggero (2-3 musei):**\nUffizi (€29) + Accademia (€16) = €45. La card costa €85. **Non conviene.**\n\n**Itinerario standard (4-5 musei):**\nUffizi (€29) + Accademia (€16) + Palazzo Pitti (€16) + Boboli (€10) = €71. Mancano ancora €14. Aggiungete il Bargello (€9) = €80. **Ci si avvicina ma non ancora.**\n\n**Itinerario intenso (5+ musei):**\nUffizi (€29) + Accademia (€16) + Palazzo Pitti (€16) + Boboli (€10) + Bargello (€9) + San Marco (€8) = €88. **Si ripaga da sola.**\n\nAggiungete il complesso del Duomo (€30) o Palazzo Vecchio (€14) e la card diventa un ottimo affare.\n\n**Biglietti con ingresso a orario prestabilito:** Un biglietto riservato con audioguida digitale parte da €26 online (ingresso dalle 16:15; €42,59 per gli orari precedenti), e questo può cambiare i conti.",
       },
       {
         heading: "Il Vantaggio sulle Code",

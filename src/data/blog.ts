@@ -62,13 +62,13 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Money-Saving Tips by Season",
         content:
-          "**Book in advance:** A reserved timed-entry ticket with digital audio guide is available from €26 online — it guarantees your slot and lets you skip the ticket-office queue. Hotels and flights to Florence are also significantly cheaper.\n\n**Free first Sundays:** The Uffizi offers free admission on the first Sunday of every month, as does the Vasari Corridor. You still need a nominative ticket, and for the Uffizi you can only collect it at the ticket-office counter on the day — it cannot be booked online. But I honestly don't recommend it: the crowds are extreme (3-4 hour waits) and the experience inside is diminished. Paying €25 at the ticket office on a quiet weekday is infinitely better.\n\n**EU citizens 18-25:** Just €2 year-round. Always carry your ID.\n\n**Under 18:** Free entry regardless of nationality. Bring proof of age.\n\n**Book through resellers:** Some offer free cancellation, others are non-refundable (including the ticket sold on this site). Compare the price and the terms before you pay.",
+          "**Book in advance:** A reserved timed-entry ticket with digital audio guide is available from €26 online (entry from 16:15; €42.59 for earlier slots) — it guarantees your slot and lets you skip the ticket-office queue. Hotels and flights to Florence are also significantly cheaper.\n\n**Free first Sundays:** The Uffizi offers free admission on the first Sunday of every month, as does the Vasari Corridor. You still need a nominative ticket, and for the Uffizi you can only collect it at the ticket-office counter on the day — it cannot be booked online. But I honestly don't recommend it: the crowds are extreme (3-4 hour waits) and the experience inside is diminished. Paying €25 at the ticket office on a quiet weekday is infinitely better.\n\n**EU citizens 18-25:** Just €2 year-round. Always carry your ID.\n\n**Under 18:** Free entry regardless of nationality. Bring proof of age.\n\n**Book through resellers:** Some offer free cancellation, others are non-refundable (including the ticket sold on this site). Compare the price and the terms before you pay.",
       },
     ],
     faq: [
       {
         q: "What is the best month to visit the Uffizi?",
-        a: "October and November are the sweet spots — manageable crowds and comfortable weather. Book a reserved timed-entry ticket from €26 online.",
+        a: "October and November are the sweet spots — manageable crowds and comfortable weather. Book a reserved timed-entry ticket from €26 online (entry from 16:15; €42.59 for earlier slots).",
       },
       {
         q: "What is the least crowded day at the Uffizi?",
@@ -169,7 +169,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Tickets & Prices",
         content:
-          "**Uffizi tickets:**\n• Bought in advance online: €29\n• Bought on the day at the ticket office: €25\n• Reserved timed entry with digital audio guide: from €26 online\n• Afternoon entry (from 4 PM): €20 in advance / €16 on the day\n• EU citizens 18-25: €2 | Under 18: free\n\n**Accademia tickets:**\n• Standard: €16 year-round\n• Reserved entry from €15-20 online\n\n**Combo tour (both museums):** From €89 with a guide and reserved entry times at both. This is the best value if you want guided tours.",
+          "**Uffizi tickets:**\n• Bought in advance online: €29\n• Bought on the day at the ticket office: €25\n• Reserved timed entry with digital audio guide: from €26 online (entry from 16:15; €42.59 for earlier slots)\n• Afternoon entry (from 4 PM): €20 in advance / €16 on the day\n• EU citizens 18-25: €2 | Under 18: free\n\n**Accademia tickets:**\n• Standard: €16 year-round\n• Reserved entry from €15-20 online\n\n**Combo tour (both museums):** From €89 with a guide and reserved entry times at both. This is the best value if you want guided tours.",
       },
       {
         heading: "Crowds & Waiting",
@@ -316,7 +316,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "The Math — When It Pays Off",
         content:
-          "Let's crunch the numbers for typical itineraries:\n\n**Light itinerary (2-3 museums):**\nUffizi (€29) + Accademia (€16) = €45. Card costs €85. **Not worth it.**\n\n**Standard itinerary (4-5 museums):**\nUffizi (€29) + Accademia (€16) + Palazzo Pitti (€16) + Boboli (€10) = €71. Still €14 short. Add Bargello (€9) = €80. **Getting close but still not quite.**\n\n**Museum-heavy itinerary (5+ museums):**\nUffizi (€29) + Accademia (€16) + Palazzo Pitti (€16) + Boboli (€10) + Bargello (€9) + San Marco (€8) = €88. **Pays for itself.**\n\nAdd the Duomo complex (€30) or Palazzo Vecchio (€14) and the card becomes genuinely good value.\n\n**Reserved timed-entry tickets:** A reserved timed-entry ticket with digital audio guide starts from €26 online, which can affect the calculation.",
+          "Let's crunch the numbers for typical itineraries:\n\n**Light itinerary (2-3 museums):**\nUffizi (€29) + Accademia (€16) = €45. Card costs €85. **Not worth it.**\n\n**Standard itinerary (4-5 museums):**\nUffizi (€29) + Accademia (€16) + Palazzo Pitti (€16) + Boboli (€10) = €71. Still €14 short. Add Bargello (€9) = €80. **Getting close but still not quite.**\n\n**Museum-heavy itinerary (5+ museums):**\nUffizi (€29) + Accademia (€16) + Palazzo Pitti (€16) + Boboli (€10) + Bargello (€9) + San Marco (€8) = €88. **Pays for itself.**\n\nAdd the Duomo complex (€30) or Palazzo Vecchio (€14) and the card becomes genuinely good value.\n\n**Reserved timed-entry tickets:** A reserved timed-entry ticket with digital audio guide starts from €26 online (entry from 16:15; €42.59 for earlier slots), which can affect the calculation.",
       },
       {
         heading: "The Queue-Skipping Benefit",

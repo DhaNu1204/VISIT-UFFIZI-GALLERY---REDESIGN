@@ -30,13 +30,13 @@ export const blogPostsEs: Record<string, BlogPostI18n> = {
       {
         heading: "Consejos para ahorrar segun la temporada",
         content:
-          "**Reserva con antelacion:** Una entrada con hora reservada y audioguia digital cuesta desde 26 € online — te asegura el turno y te evita la cola de la taquilla. Los hoteles y vuelos a Florencia tambien son significativamente mas baratos en temporada baja.\n\n**Domingos Gratuitos:** Los Uffizi ofrecen entrada gratuita el primer domingo de cada mes. Pero sinceramente no lo recomiendo — las multitudes son extremas (3-4 horas de espera) y la experiencia dentro se ve mermada. Pagar 25 € en taquilla un martes tranquilo de invierno es infinitamente mejor.\n\n**Ciudadanos de la UE de 18-25 anos:** Solo 2 € durante todo el ano. Lleva siempre tu identificacion.\n\n**Menores de 18:** Entrada gratuita independientemente de la nacionalidad. Lleva documento que acredite la edad.\n\n**Reserva a traves de distribuidores:** Algunos ofrecen cancelacion gratuita y otros no (la entrada que se vende en este sitio no es reembolsable). Compara el precio y las condiciones antes de pagar.",
+          "**Reserva con antelacion:** Una entrada con hora reservada y audioguia digital cuesta desde 26 € online (entrada desde las 16:15; 42,59 € en horarios anteriores) — te asegura el turno y te evita la cola de la taquilla. Los hoteles y vuelos a Florencia tambien son significativamente mas baratos en temporada baja.\n\n**Domingos Gratuitos:** Los Uffizi ofrecen entrada gratuita el primer domingo de cada mes. Pero sinceramente no lo recomiendo — las multitudes son extremas (3-4 horas de espera) y la experiencia dentro se ve mermada. Pagar 25 € en taquilla un martes tranquilo de invierno es infinitamente mejor.\n\n**Ciudadanos de la UE de 18-25 anos:** Solo 2 € durante todo el ano. Lleva siempre tu identificacion.\n\n**Menores de 18:** Entrada gratuita independientemente de la nacionalidad. Lleva documento que acredite la edad.\n\n**Reserva a traves de distribuidores:** Algunos ofrecen cancelacion gratuita y otros no (la entrada que se vende en este sitio no es reembolsable). Compara el precio y las condiciones antes de pagar.",
       },
     ],
     faq: [
       {
         q: "¿Cual es el mejor mes para visitar los Uffizi?",
-        a: "Octubre y noviembre son los puntos ideales — multitudes manejables y clima comodo. Reserva una entrada con hora reservada desde 26 € online.",
+        a: "Octubre y noviembre son los puntos ideales — multitudes manejables y clima comodo. Reserva una entrada con hora reservada desde 26 € online (entrada desde las 16:15; 42,59 € en horarios anteriores).",
       },
       {
         q: "¿Cual es el dia menos concurrido en los Uffizi?",
@@ -127,7 +127,7 @@ export const blogPostsEs: Record<string, BlogPostI18n> = {
       {
         heading: "Entradas y precios",
         content:
-          "**Entradas para los Uffizi:**\n• Reservada con antelacion: 29 €\n• Comprada el mismo dia en taquilla: 25 €\n• Entrada de tarde (desde las 16:00): 20 € con antelacion / 16 € el mismo dia\n• Entrada con hora reservada y audioguia digital: desde 26 € online\n• Ciudadanos de la UE 18-25: 2 € | Menores de 18: gratis\n\n**Entradas para la Accademia:**\n• Estandar: 16 € todo el ano\n• Entrada reservada desde 15-20 € online\n\n**Tour combinado (ambos museos):** Desde 89 € con guia y horas de entrada ya reservadas en ambos museos. Es la mejor relacion calidad-precio si quieres visitas guiadas.",
+          "**Entradas para los Uffizi:**\n• Reservada con antelacion: 29 €\n• Comprada el mismo dia en taquilla: 25 €\n• Entrada de tarde (desde las 16:00): 20 € con antelacion / 16 € el mismo dia\n• Entrada con hora reservada y audioguia digital: desde 26 € online (entrada desde las 16:15; 42,59 € en horarios anteriores)\n• Ciudadanos de la UE 18-25: 2 € | Menores de 18: gratis\n\n**Entradas para la Accademia:**\n• Estandar: 16 € todo el ano\n• Entrada reservada desde 15-20 € online\n\n**Tour combinado (ambos museos):** Desde 89 € con guia y horas de entrada ya reservadas en ambos museos. Es la mejor relacion calidad-precio si quieres visitas guiadas.",
       },
       {
         heading: "Multitudes y esperas",
@@ -264,7 +264,7 @@ export const blogPostsEs: Record<string, BlogPostI18n> = {
       {
         heading: "Los numeros — Cuando compensa",
         content:
-          "Vamos a hacer cuentas para itinerarios tipicos:\n\n**Itinerario ligero (2-3 museos):**\nUffizi (29 €) + Accademia (16 €) = 45 €. La tarjeta cuesta 85 €. **No compensa.**\n\n**Itinerario estandar (4-5 museos):**\nUffizi (29 €) + Accademia (16 €) + Palazzo Pitti (16 €) + Boboli (10 €) = 71 €. Aun faltan 14 €. Anade el Bargello (9 €) = 80 €. **Se acerca pero todavia no llega.**\n\n**Itinerario intensivo (5+ museos):**\nUffizi (29 €) + Accademia (16 €) + Palazzo Pitti (16 €) + Boboli (10 €) + Bargello (9 €) + San Marco (8 €) = 88 €. **Se amortiza.**\n\nAnade el complejo del Duomo (30 €) o el Palazzo Vecchio (14 €) y la tarjeta se convierte en una verdadera ganga.\n\n**Entradas con hora reservada:** Una entrada reservada con audioguia digital cuesta desde 26 € online, lo que puede cambiar las cuentas.",
+          "Vamos a hacer cuentas para itinerarios tipicos:\n\n**Itinerario ligero (2-3 museos):**\nUffizi (29 €) + Accademia (16 €) = 45 €. La tarjeta cuesta 85 €. **No compensa.**\n\n**Itinerario estandar (4-5 museos):**\nUffizi (29 €) + Accademia (16 €) + Palazzo Pitti (16 €) + Boboli (10 €) = 71 €. Aun faltan 14 €. Anade el Bargello (9 €) = 80 €. **Se acerca pero todavia no llega.**\n\n**Itinerario intensivo (5+ museos):**\nUffizi (29 €) + Accademia (16 €) + Palazzo Pitti (16 €) + Boboli (10 €) + Bargello (9 €) + San Marco (8 €) = 88 €. **Se amortiza.**\n\nAnade el complejo del Duomo (30 €) o el Palazzo Vecchio (14 €) y la tarjeta se convierte en una verdadera ganga.\n\n**Entradas con hora reservada:** Una entrada reservada con audioguia digital cuesta desde 26 € online (entrada desde las 16:15; 42,59 € en horarios anteriores), lo que puede cambiar las cuentas.",
       },
       {
         heading: "El beneficio frente a las colas",

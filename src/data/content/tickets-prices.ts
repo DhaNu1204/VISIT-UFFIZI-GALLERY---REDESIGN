@@ -151,7 +151,7 @@ const en: TicketPricesContent = {
       {
         type: "In advance, local agency",
         price: "From \u20ac26",
-        notes: "Timed slot + digital audio guide, non-refundable",
+        notes: "Timed slot + digital audio guide, non-refundable. €26 from 16:15, €42.59 earlier",
       },
     ],
     footnote:
@@ -159,7 +159,7 @@ const en: TicketPricesContent = {
     recommendation:
       "My honest recommendation: book through a local agency. The price is competitive, and you get a guaranteed entry slot plus a digital audio guide. The ticket sold on this site is non-refundable and its date and time can't be changed, so book once your plans are fixed. On the day itself you simply walk to Door 1 at your reserved time and skip the ticket-office queue; the short security screening applies to everyone.",
   },
-  ctaTop: "Best Value \u2014 Uffizi Timed-Entry Ticket & Guide-Book App",
+  ctaTop: "Uffizi Timed-Entry Ticket & Audio Guide",
   freeEntryDays: {
     h2: "Free Entry Days",
     pPrefix: "The Uffizi and the Vasari Corridor are both free on the ",
@@ -220,11 +220,11 @@ const en: TicketPricesContent = {
   faq: [
     {
       q: "How much does the Uffizi Gallery cost in 2026?",
-      a: "Standard entry (before 4:00 PM) is \u20ac25 on the day or \u20ac29 in advance. Afternoon entry (from 4:00 PM) is \u20ac16 on the day or \u20ac20 in advance. EU citizens 18-25 pay \u20ac2, and under 18 is free with a nominative ticket. Uffizi + Vasari Corridor is \u20ac43 on the day or \u20ac47 in advance. Reserved timed-entry tickets with a digital audio guide start from \u20ac26.",
+      a: "Standard entry (before 4:00 PM) is \u20ac25 on the day or \u20ac29 in advance. Afternoon entry (from 4:00 PM) is \u20ac16 on the day or \u20ac20 in advance. EU citizens 18-25 pay \u20ac2, and under 18 is free with a nominative ticket. Uffizi + Vasari Corridor is \u20ac43 on the day or \u20ac47 in advance. Reserved timed-entry tickets with a digital audio guide start from \u20ac26 (entry from 16:15; €42.59 for earlier slots).",
     },
     {
       q: "Is there a booking fee for Uffizi tickets?",
-      a: "Yes \u2014 \u20ac4. That's the whole difference between the on-the-day price and the advance price (\u20ac25 versus \u20ac29 for standard entry): a reservation fee for locking in a specific date and time. Local agencies charge from \u20ac26 for a timed-entry ticket with a digital audio guide. The ticket sold on this site is non-refundable.",
+      a: "Yes \u2014 \u20ac4. That's the whole difference between the on-the-day price and the advance price (\u20ac25 versus \u20ac29 for standard entry): a reservation fee for locking in a specific date and time. Local agencies charge from \u20ac26 (entry from 16:15; €42.59 for earlier slots) for a timed-entry ticket with a digital audio guide. The ticket sold on this site is non-refundable.",
     },
     {
       q: "What is the PassePartout 5 Days pass?",
@@ -348,7 +348,7 @@ const it: TicketPricesContent = {
         type: "In prevendita, agenzia locale",
         price: "Da \u20ac26",
         notes:
-          "Orario prestabilito + audioguida digitale, non rimborsabile",
+          "Orario prestabilito + audioguida digitale, non rimborsabile. €26 dalle 16:15, €42,59 prima",
       },
     ],
     footnote:
@@ -356,7 +356,7 @@ const it: TicketPricesContent = {
     recommendation:
       "Il mio consiglio sincero: prenota tramite un'agenzia locale. Il prezzo \u00e8 competitivo, ti garantisci una fascia oraria e un'audioguida digitale. Il biglietto venduto su questo sito non è rimborsabile e data e orario non si possono cambiare: prenota quando i tuoi piani sono definitivi. Il giorno della visita ti presenti alla Porta 1 all'orario prenotato e salti la fila alla biglietteria; il rapido controllo di sicurezza vale per tutti.",
   },
-  ctaTop: "Miglior Prezzo \u2014 Biglietto Uffizi a Orario e App Guida",
+  ctaTop: "Biglietto Uffizi a Orario e Audioguida",
   freeEntryDays: {
     h2: "Giornate ad Ingresso Gratuito",
     pPrefix: "Gli Uffizi e il Corridoio Vasariano sono entrambi gratuiti la ",
@@ -417,11 +417,11 @@ const it: TicketPricesContent = {
   faq: [
     {
       q: "Quanto costa il biglietto per gli Uffizi nel 2026?",
-      a: "L'ingresso standard (prima delle 16:00) costa \u20ac25 in giornata o \u20ac29 in prevendita. L'ingresso pomeridiano (dalle 16:00) costa \u20ac16 in giornata o \u20ac20 in prevendita. I cittadini UE 18-25 anni pagano \u20ac2, gli under 18 entrano gratis con biglietto nominativo. Uffizi + Corridoio Vasariano costa \u20ac43 in giornata o \u20ac47 in prevendita. I biglietti con ingresso a orario prestabilito e audioguida digitale partono da \u20ac26.",
+      a: "L'ingresso standard (prima delle 16:00) costa \u20ac25 in giornata o \u20ac29 in prevendita. L'ingresso pomeridiano (dalle 16:00) costa \u20ac16 in giornata o \u20ac20 in prevendita. I cittadini UE 18-25 anni pagano \u20ac2, gli under 18 entrano gratis con biglietto nominativo. Uffizi + Corridoio Vasariano costa \u20ac43 in giornata o \u20ac47 in prevendita. I biglietti con ingresso a orario prestabilito e audioguida digitale partono da \u20ac26 (ingresso dalle 16:15; €42,59 per gli orari precedenti).",
     },
     {
       q: "C'\u00e8 una commissione per la prenotazione dei biglietti?",
-      a: "S\u00ec \u2014 \u20ac4. \u00c8 tutta la differenza tra il prezzo in giornata e quello in prevendita (\u20ac25 contro \u20ac29 per l'ingresso standard): \u00e8 il diritto di prenotazione che ti blocca data e orario. Le agenzie locali partono da \u20ac26 per un biglietto a orario prestabilito con audioguida digitale. Il biglietto venduto su questo sito non è rimborsabile.",
+      a: "S\u00ec \u2014 \u20ac4. \u00c8 tutta la differenza tra il prezzo in giornata e quello in prevendita (\u20ac25 contro \u20ac29 per l'ingresso standard): \u00e8 il diritto di prenotazione che ti blocca data e orario. Le agenzie locali partono da \u20ac26 (ingresso dalle 16:15; €42,59 per gli orari precedenti) per un biglietto a orario prestabilito con audioguida digitale. Il biglietto venduto su questo sito non è rimborsabile.",
     },
     {
       q: "Cos'\u00e8 il PassePartout 5 Days?",
@@ -543,7 +543,7 @@ const de: TicketPricesContent = {
       {
         type: "Im Vorverkauf, lokale Agentur",
         price: "Ab 26 €",
-        notes: "Festes Zeitfenster + digitaler Audioguide, nicht erstattungsfähig",
+        notes: "Festes Zeitfenster + digitaler Audioguide, nicht erstattungsfähig. 26 € ab 16:15, davor 42,59 €",
       },
     ],
     footnote:
@@ -551,7 +551,7 @@ const de: TicketPricesContent = {
     recommendation:
       "Meine ehrliche Empfehlung: Buchen Sie über eine lokale Agentur. Der Preis ist wettbewerbsfähig, Sie sichern sich ein garantiertes Zeitfenster samt digitalem Audioguide. Das auf dieser Website verkaufte Ticket ist nicht erstattungsfähig, und Datum und Uhrzeit können nicht geändert werden. Buchen Sie also, wenn Ihre Pläne feststehen. Am Besuchstag gehen Sie zu Ihrer reservierten Zeit einfach zu Eingang 1 und umgehen die Warteschlange an der Kasse; die kurze Sicherheitskontrolle gilt für alle.",
   },
-  ctaTop: "Bester Preis — Uffizi Ticket mit Zeitfenster & Guide-App",
+  ctaTop: "Uffizi Ticket mit Zeitfenster & Audioguide",
   freeEntryDays: {
     h2: "Tage mit freiem Eintritt",
     pPrefix: "Die Uffizien und der Vasarikorridor sind beide kostenlos am ",
@@ -612,11 +612,11 @@ const de: TicketPricesContent = {
   faq: [
     {
       q: "Was kostet der Eintritt in die Uffizi Galerie 2026?",
-      a: "Der Standardeintritt (vor 16:00 Uhr) kostet 25 € am Besuchstag oder 29 € im Vorverkauf. Der Nachmittagseintritt (ab 16:00 Uhr) kostet 16 € am Besuchstag oder 20 € im Vorverkauf. EU-Bürger von 18–25 Jahren zahlen 2 €, unter 18 ist der Eintritt mit personalisiertem Ticket kostenlos. Uffizi + Vasari-Korridor kostet 43 € am Besuchstag oder 47 € im Vorverkauf. Tickets mit festem Zeitfenster und digitalem Audioguide gibt es ab 26 €.",
+      a: "Der Standardeintritt (vor 16:00 Uhr) kostet 25 € am Besuchstag oder 29 € im Vorverkauf. Der Nachmittagseintritt (ab 16:00 Uhr) kostet 16 € am Besuchstag oder 20 € im Vorverkauf. EU-Bürger von 18–25 Jahren zahlen 2 €, unter 18 ist der Eintritt mit personalisiertem Ticket kostenlos. Uffizi + Vasari-Korridor kostet 43 € am Besuchstag oder 47 € im Vorverkauf. Tickets mit festem Zeitfenster und digitalem Audioguide gibt es ab 26 € (Einlass ab 16:15 Uhr; 42,59 € für frühere Zeiten).",
     },
     {
       q: "Gibt es eine Buchungsgebühr für Uffizi-Tickets?",
-      a: "Ja — 4 €. Das ist genau die Differenz zwischen dem Preis am Besuchstag und im Vorverkauf (25 € gegenüber 29 € beim Standardeintritt): die Reservierungsgebühr dafür, dass Sie sich ein festes Datum mit Uhrzeit sichern. Lokale Agenturen verlangen ab 26 € für ein Ticket mit Zeitfenster und digitalem Audioguide. Das auf dieser Website verkaufte Ticket ist nicht erstattungsfähig.",
+      a: "Ja — 4 €. Das ist genau die Differenz zwischen dem Preis am Besuchstag und im Vorverkauf (25 € gegenüber 29 € beim Standardeintritt): die Reservierungsgebühr dafür, dass Sie sich ein festes Datum mit Uhrzeit sichern. Lokale Agenturen verlangen ab 26 € (Einlass ab 16:15 Uhr; 42,59 € für frühere Zeiten) für ein Ticket mit Zeitfenster und digitalem Audioguide. Das auf dieser Website verkaufte Ticket ist nicht erstattungsfähig.",
     },
     {
       q: "Was ist der PassePartout 5 Days?",
@@ -738,7 +738,7 @@ const fr: TicketPricesContent = {
       {
         type: "En pr\u00e9vente, agence locale",
         price: "A partir de 26 \u20ac",
-        notes: "Horaire r\u00e9serv\u00e9 + audioguide numérique, non remboursable",
+        notes: "Horaire r\u00e9serv\u00e9 + audioguide numérique, non remboursable. 26 € dès 16h15, 42,59 € avant",
       },
     ],
     footnote:
@@ -746,7 +746,7 @@ const fr: TicketPricesContent = {
     recommendation:
       "Mon conseil sinc\u00e8re : r\u00e9servez via une agence locale. Le prix est comp\u00e9titif, vous vous assurez un cr\u00e9neau horaire garanti et un audioguide numérique. Le billet vendu sur ce site n'est pas remboursable et sa date et son horaire ne peuvent pas être modifiés : réservez quand vos plans sont définitifs. Le jour de la visite, vous vous pr\u00e9sentez \u00e0 la Porte 1 \u00e0 l'heure r\u00e9serv\u00e9e et vous \u00e9vitez la file d'attente \u00e0 la billetterie ; le court contr\u00f4le de s\u00e9curit\u00e9 s'applique \u00e0 tout le monde.",
   },
-  ctaTop: "Meilleur Prix \u2014 Billet Offices \u00e0 Horaire R\u00e9serv\u00e9 et Appli Guide",
+  ctaTop: "Billet Offices à Horaire Réservé et Audioguide",
   freeEntryDays: {
     h2: "Jours d'Entree Gratuite",
     pPrefix: "Les Offices et le Corridor de Vasari sont tous deux gratuits le ",
@@ -807,11 +807,11 @@ const fr: TicketPricesContent = {
   faq: [
     {
       q: "Combien coutent les billets des Offices en 2026 ?",
-      a: "L'entr\u00e9e standard (avant 16h) co\u00fbte 25 \u20ac le jour m\u00eame ou 29 \u20ac en pr\u00e9vente. L'entr\u00e9e de l'apr\u00e8s-midi (\u00e0 partir de 16h) co\u00fbte 16 \u20ac le jour m\u00eame ou 20 \u20ac en pr\u00e9vente. Les citoyens UE de 18 \u00e0 25 ans paient 2 \u20ac, les moins de 18 ans entrent gratuitement avec un billet nominatif. Offices + Corridor de Vasari : 43 \u20ac le jour m\u00eame ou 47 \u20ac en pr\u00e9vente. Les billets \u00e0 horaire r\u00e9serv\u00e9 avec audioguide num\u00e9rique d\u00e9marrent \u00e0 26 \u20ac.",
+      a: "L'entr\u00e9e standard (avant 16h) co\u00fbte 25 \u20ac le jour m\u00eame ou 29 \u20ac en pr\u00e9vente. L'entr\u00e9e de l'apr\u00e8s-midi (\u00e0 partir de 16h) co\u00fbte 16 \u20ac le jour m\u00eame ou 20 \u20ac en pr\u00e9vente. Les citoyens UE de 18 \u00e0 25 ans paient 2 \u20ac, les moins de 18 ans entrent gratuitement avec un billet nominatif. Offices + Corridor de Vasari : 43 \u20ac le jour m\u00eame ou 47 \u20ac en pr\u00e9vente. Les billets \u00e0 horaire r\u00e9serv\u00e9 avec audioguide num\u00e9rique d\u00e9marrent \u00e0 26 \u20ac (entrée à partir de 16h15 ; 42,59 € pour les créneaux précédents).",
     },
     {
       q: "Y a-t-il des frais de reservation pour les billets des Offices ?",
-      a: "Oui \u2014 4 \u20ac. C'est tout l'\u00e9cart entre le prix du jour m\u00eame et celui de la pr\u00e9vente (25 \u20ac contre 29 \u20ac pour l'entr\u00e9e standard) : ce sont les frais de r\u00e9servation qui bloquent une date et un horaire pr\u00e9cis. Les agences locales facturent \u00e0 partir de 26 \u20ac pour un billet \u00e0 horaire r\u00e9serv\u00e9 avec audioguide numérique. Le billet vendu sur ce site n'est pas remboursable.",
+      a: "Oui \u2014 4 \u20ac. C'est tout l'\u00e9cart entre le prix du jour m\u00eame et celui de la pr\u00e9vente (25 \u20ac contre 29 \u20ac pour l'entr\u00e9e standard) : ce sont les frais de r\u00e9servation qui bloquent une date et un horaire pr\u00e9cis. Les agences locales facturent \u00e0 partir de 26 \u20ac (entrée à partir de 16h15 ; 42,59 € pour les créneaux précédents) pour un billet \u00e0 horaire r\u00e9serv\u00e9 avec audioguide numérique. Le billet vendu sur ce site n'est pas remboursable.",
     },
     {
       q: "Qu'est-ce que le PassePartout 5 Days ?",
@@ -932,7 +932,7 @@ const es: TicketPricesContent = {
       {
         type: "Por adelantado, agencia local",
         price: "Desde 26 \u20ac",
-        notes: "Hora reservada + audioguía digital, no reembolsable",
+        notes: "Hora reservada + audioguía digital, no reembolsable. 26 € desde las 16:15, 42,59 € antes",
       },
     ],
     footnote:
@@ -940,7 +940,7 @@ const es: TicketPricesContent = {
     recommendation:
       "Mi recomendaci\u00f3n sincera: reserva a trav\u00e9s de una agencia local. El precio es competitivo, te aseguras una franja horaria garantizada y una audioguía digital. La entrada que se vende en este sitio no es reembolsable y la fecha y la hora no se pueden cambiar: reserva cuando tus planes sean definitivos. El d\u00eda de la visita te presentas en la Puerta 1 a tu hora reservada y te ahorras la cola de la taquilla; el breve control de seguridad se aplica a todo el mundo.",
   },
-  ctaTop: "Mejor Precio \u2014 Entrada Uffizi con Hora Reservada y App Gu\u00eda",
+  ctaTop: "Entrada Uffizi con Hora Reservada y Audioguía",
   freeEntryDays: {
     h2: "Dias de Entrada Gratuita",
     pPrefix: "Los Uffizi y el Corredor Vasariano son gratuitos el ",
@@ -1001,11 +1001,11 @@ const es: TicketPricesContent = {
   faq: [
     {
       q: "Cuanto cuestan las entradas de los Uffizi en 2026?",
-      a: "La entrada est\u00e1ndar (antes de las 16:00) cuesta 25 \u20ac el mismo d\u00eda o 29 \u20ac por adelantado. La entrada de tarde (desde las 16:00) cuesta 16 \u20ac el mismo d\u00eda o 20 \u20ac por adelantado. Los ciudadanos de la UE de 18 a 25 a\u00f1os pagan 2 \u20ac, y los menores de 18 entran gratis con entrada nominativa. Uffizi + Corredor Vasariano: 43 \u20ac el mismo d\u00eda o 47 \u20ac por adelantado. Las entradas con hora reservada y audiogu\u00eda digital parten de 26 \u20ac.",
+      a: "La entrada est\u00e1ndar (antes de las 16:00) cuesta 25 \u20ac el mismo d\u00eda o 29 \u20ac por adelantado. La entrada de tarde (desde las 16:00) cuesta 16 \u20ac el mismo d\u00eda o 20 \u20ac por adelantado. Los ciudadanos de la UE de 18 a 25 a\u00f1os pagan 2 \u20ac, y los menores de 18 entran gratis con entrada nominativa. Uffizi + Corredor Vasariano: 43 \u20ac el mismo d\u00eda o 47 \u20ac por adelantado. Las entradas con hora reservada y audiogu\u00eda digital parten de 26 \u20ac (entrada desde las 16:15; 42,59 € en horarios anteriores).",
     },
     {
       q: "Hay gastos de reserva para las entradas de los Uffizi?",
-      a: "S\u00ed \u2014 4 \u20ac. Es toda la diferencia entre el precio del mismo d\u00eda y el de la compra anticipada (25 \u20ac frente a 29 \u20ac en la entrada est\u00e1ndar): es la tarifa de reserva por bloquear una fecha y una hora concretas. Las agencias locales cobran desde 26 \u20ac por una entrada con hora reservada y audioguía digital. La entrada que se vende en este sitio no es reembolsable.",
+      a: "S\u00ed \u2014 4 \u20ac. Es toda la diferencia entre el precio del mismo d\u00eda y el de la compra anticipada (25 \u20ac frente a 29 \u20ac en la entrada est\u00e1ndar): es la tarifa de reserva por bloquear una fecha y una hora concretas. Las agencias locales cobran desde 26 \u20ac (entrada desde las 16:15; 42,59 € en horarios anteriores) por una entrada con hora reservada y audioguía digital. La entrada que se vende en este sitio no es reembolsable.",
     },
     {
       q: "Que es el PassePartout 5 Days?",
