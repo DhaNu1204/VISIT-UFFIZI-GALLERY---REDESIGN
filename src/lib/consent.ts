@@ -133,9 +133,16 @@ export function startConsentHandling() {
       const E = fc.ConsentModePurposeStatusEnum;
       const status = fc.getGoogleConsentModeValues()
         .analyticsStoragePurposeConsentStatus;
+      // The live CMP names these CONSENT_MODE_PURPOSE_STATUS_*; Google's
+      // reference also lists the short names. The fallbacks are the documented
+      // numeric values. Comparing with a missing name would never match.
+      const granted =
+        E?.CONSENT_MODE_PURPOSE_STATUS_GRANTED ?? E?.GRANTED ?? 1;
+      const notApplicable =
+        E?.CONSENT_MODE_PURPOSE_STATUS_NOT_APPLICABLE ?? E?.NOT_APPLICABLE ?? 3;
       allowed =
-        status === E.GRANTED ||
-        (ALLOW_WHEN_CMP_NOT_APPLICABLE && status === E.NOT_APPLICABLE);
+        status === granted ||
+        (ALLOW_WHEN_CMP_NOT_APPLICABLE && status === notApplicable);
     } catch {
       allowed = false;
     }

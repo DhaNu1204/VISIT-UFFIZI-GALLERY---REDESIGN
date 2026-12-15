@@ -133,6 +133,12 @@ Options -Indexes
 AddDefaultCharset UTF-8
 
 <IfModule mod_headers.c>
+  # HTML pages: browsers must check for a new version on every visit, so
+  # visitors never keep an old page (old prices, old consent code) after a deploy.
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+
   # Prevent clickjacking
   Header always set X-Frame-Options "SAMEORIGIN"
 
