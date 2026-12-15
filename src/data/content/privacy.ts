@@ -28,7 +28,7 @@ const en: PrivacyContent = {
   },
   "breadcrumb": "Privacy Policy",
   "h1": "Privacy Policy",
-  "lastUpdated": "Last updated: 14 December 2026",
+  "lastUpdated": "Last updated: 15 December 2026",
   "disclaimer": {
     "title": "Important notice",
     "text": "This website is run by Dhanushka Gunawardana, Florence, Italy (contact: contact@florencewithlocals.com). VisitUffizi.com is an independent website and NOT the official website of the Uffizi Galleries. Uffizi ticket products shown on this site are sold by the independent travel agency Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italy, VAT IT07564730484); some tours are booked through partners who pay a commission."
@@ -53,7 +53,7 @@ const en: PrivacyContent = {
         "Session recordings and heatmaps (Microsoft Clarity), only with your consent to analytics. How you use the pages (clicks, scrolling, mouse movements, pages viewed), device and browser type, approximate location and a random identifier, so that we can find pages that are hard to use. Text on the page and text you type are masked. Legal basis: consent (art. 6(1)(a) GDPR and art. 122 of the Italian Privacy Code). Microsoft Corporation acts as an independent controller and may also use the data for its own purposes, including advertising; how long Microsoft keeps it is set by Microsoft. See the Microsoft Privacy Statement: https://privacy.microsoft.com/privacystatement.",
         "Advertising (Google AdSense). With your consent, Google uses cookies to show, measure and personalise ads. Without consent, Google may show limited, non-personalised ads. Google decides how it uses this data as an independent controller. Legal basis for cookies: consent (art. 122 Italian Privacy Code).",
         "GetYourGuide widgets, only with your consent. GetYourGuide stores identifiers in your browser to show its tour list and attribute bookings to our partner account. Legal basis: consent.",
-        "Ticket bookings. The ticket products on this site are sold by Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italy, VAT IT07564730484) through its own checkout on widgets.bokun.io. Florence With Locals S.r.l. is the data controller for the details you enter there, and its privacy notice shown at checkout applies. This website only links to the checkout and does not receive your booking or payment data.",
+        "Ticket bookings. The ticket products and the small-group guided tour on this site are sold by Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italy, VAT IT07564730484) through its own checkout on widgets.bokun.io. Florence With Locals S.r.l. is the data controller for the details you enter there, and its privacy notice shown at checkout applies. This website only links to the checkout and does not receive your booking or payment data.",
         "Emails you send us. We use your message and contact details to reply. Legal basis: steps you ask for before a contract, or our legitimate interest in answering enquiries. Kept as long as needed to deal with your request."
       ]
     },
@@ -128,7 +128,7 @@ const it: PrivacyContent = {
   },
   "breadcrumb": "Informativa sulla Privacy",
   "h1": "Informativa sulla Privacy",
-  "lastUpdated": "Ultimo aggiornamento: 14 dicembre 2026",
+  "lastUpdated": "Ultimo aggiornamento: 15 dicembre 2026",
   "disclaimer": {
     "title": "Avviso importante",
     "text": "Questo sito è gestito da Dhanushka Gunawardana, Firenze (contatto: contact@florencewithlocals.com). VisitUffizi.com è un sito indipendente e NON è il sito ufficiale delle Gallerie degli Uffizi. I prodotti biglietto per gli Uffizi presenti sul sito sono venduti dall'agenzia di viaggi indipendente Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Firenze (FI), P.IVA IT07564730484); alcuni tour si prenotano tramite partner che ci riconoscono una commissione."
@@ -153,7 +153,7 @@ const it: PrivacyContent = {
         "Registrazioni di sessione e mappe di calore (Microsoft Clarity), solo con il tuo consenso alle statistiche. Come usi le pagine (clic, scorrimento, movimenti del mouse, pagine viste), tipo di dispositivo e browser, posizione approssimativa e un identificativo casuale, per capire quali pagine sono difficili da usare. I testi della pagina e quelli che digiti vengono mascherati. Base giuridica: consenso (art. 6.1.a GDPR e art. 122 Codice privacy). Microsoft Corporation agisce come titolare autonomo e può usare i dati anche per scopi propri, inclusa la pubblicità; la durata di conservazione è stabilita da Microsoft. Vedi l'Informativa sulla privacy di Microsoft: https://privacy.microsoft.com/privacystatement.",
         "Pubblicità (Google AdSense). Con il tuo consenso Google usa cookie per mostrare, misurare e personalizzare gli annunci. Senza consenso Google può mostrare annunci limitati non personalizzati. Google decide come usare questi dati come titolare autonomo. Base giuridica per i cookie: consenso (art. 122 Codice privacy).",
         "Widget di GetYourGuide, solo con il tuo consenso. GetYourGuide salva identificativi nel browser per mostrare l'elenco dei tour e attribuire le prenotazioni al nostro account partner. Base giuridica: consenso.",
-        "Prenotazione dei biglietti. I prodotti biglietto presenti sul sito sono venduti da Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Firenze (FI), P.IVA IT07564730484) tramite il proprio sistema di acquisto su widgets.bokun.io. Florence With Locals S.r.l. è titolare del trattamento dei dati che inserisci lì e si applica la sua informativa privacy mostrata al checkout. Questo sito rimanda soltanto al checkout e non riceve i tuoi dati di prenotazione o pagamento.",
+        "Prenotazione dei biglietti. I prodotti biglietto e la visita guidata in piccolo gruppo presenti sul sito sono venduti da Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Firenze (FI), P.IVA IT07564730484) tramite il proprio sistema di acquisto su widgets.bokun.io. Florence With Locals S.r.l. è titolare del trattamento dei dati che inserisci lì e si applica la sua informativa privacy mostrata al checkout. Questo sito rimanda soltanto al checkout e non riceve i tuoi dati di prenotazione o pagamento.",
         "E-mail che ci invii. Usiamo il messaggio e i tuoi dati di contatto per risponderti. Base giuridica: misure precontrattuali richieste da te o nostro legittimo interesse a rispondere alle richieste. Conservazione: per il tempo necessario a gestire la richiesta."
       ]
     },
@@ -228,7 +228,7 @@ const de: PrivacyContent = {
   },
   "breadcrumb": "Datenschutzerklärung",
   "h1": "Datenschutzerklärung",
-  "lastUpdated": "Zuletzt aktualisiert: 14. Dezember 2026",
+  "lastUpdated": "Zuletzt aktualisiert: 15. Dezember 2026",
   "disclaimer": {
     "title": "Wichtiger Hinweis",
     "text": "Diese Website wird von Dhanushka Gunawardana, Florenz, Italien, betrieben (Kontakt: contact@florencewithlocals.com). VisitUffizi.com ist eine unabhängige Website und NICHT die offizielle Website der Uffizien. Die hier angezeigten Uffizien-Ticketprodukte verkauft das unabhängige Reisebüro Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florenz (FI), Italien, USt-IdNr. IT07564730484); einige Touren werden über Partner gebucht, die uns eine Provision zahlen."
@@ -253,7 +253,7 @@ const de: PrivacyContent = {
         "Sitzungsaufzeichnungen und Heatmaps (Microsoft Clarity), nur mit Ihrer Einwilligung zur Statistik. Wie Sie die Seiten nutzen (Klicks, Scrollen, Mausbewegungen, aufgerufene Seiten), Geräte- und Browsertyp, ungefährer Standort und eine zufällige Kennung, damit wir schwer bedienbare Seiten erkennen. Texte auf der Seite und von Ihnen eingegebene Texte werden maskiert. Rechtsgrundlage: Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und Art. 122 des italienischen Datenschutzgesetzes). Microsoft Corporation handelt als eigenständiger Verantwortlicher und kann die Daten auch für eigene Zwecke nutzen, einschließlich Werbung; die Speicherdauer legt Microsoft fest. Siehe die Microsoft-Datenschutzerklärung: https://privacy.microsoft.com/privacystatement.",
         "Werbung (Google AdSense). Mit Ihrer Einwilligung verwendet Google Cookies, um Anzeigen auszuliefern, zu messen und zu personalisieren. Ohne Einwilligung kann Google eingeschränkte, nicht personalisierte Anzeigen zeigen. Google entscheidet als eigenständiger Verantwortlicher, wie diese Daten genutzt werden. Rechtsgrundlage für Cookies: Einwilligung (Art. 122 des italienischen Datenschutzgesetzes).",
         "GetYourGuide-Widgets, nur mit Ihrer Einwilligung. GetYourGuide speichert Kennungen in Ihrem Browser, um seine Tourliste anzuzeigen und Buchungen unserem Partnerkonto zuzuordnen. Rechtsgrundlage: Einwilligung.",
-        "Ticketbuchungen. Die Ticketprodukte auf dieser Website verkauft Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florenz (FI), Italien, USt-IdNr. IT07564730484) über seinen eigenen Checkout auf widgets.bokun.io. Florence With Locals S.r.l. ist Verantwortlicher für die dort eingegebenen Daten; es gilt deren beim Checkout angezeigte Datenschutzerklärung. Diese Website verlinkt nur auf den Checkout und erhält keine Buchungs- oder Zahlungsdaten.",
+        "Ticketbuchungen. Die Ticketprodukte und die Kleingruppen-Führung auf dieser Website verkauft Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florenz (FI), Italien, USt-IdNr. IT07564730484) über seinen eigenen Checkout auf widgets.bokun.io. Florence With Locals S.r.l. ist Verantwortlicher für die dort eingegebenen Daten; es gilt deren beim Checkout angezeigte Datenschutzerklärung. Diese Website verlinkt nur auf den Checkout und erhält keine Buchungs- oder Zahlungsdaten.",
         "E-Mails an uns. Wir nutzen Ihre Nachricht und Kontaktdaten, um zu antworten. Rechtsgrundlage: von Ihnen angefragte vorvertragliche Maßnahmen oder unser berechtigtes Interesse an der Beantwortung von Anfragen. Speicherdauer: so lange, wie es die Bearbeitung erfordert."
       ]
     },
@@ -328,7 +328,7 @@ const fr: PrivacyContent = {
   },
   "breadcrumb": "Politique de confidentialité",
   "h1": "Politique de confidentialité",
-  "lastUpdated": "Dernière mise à jour : 14 décembre 2026",
+  "lastUpdated": "Dernière mise à jour : 15 décembre 2026",
   "disclaimer": {
     "title": "Avis important",
     "text": "Ce site est exploité par Dhanushka Gunawardana, Florence, Italie (contact : contact@florencewithlocals.com). VisitUffizi.com est un site indépendant et n'est PAS le site officiel de la Galerie des Offices. Les billets pour les Offices présentés sur ce site sont vendus par l'agence de voyages indépendante Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italie, n° TVA IT07564730484) ; certaines visites sont réservées via des partenaires qui nous versent une commission."
@@ -353,7 +353,7 @@ const fr: PrivacyContent = {
         "Enregistrements de session et cartes de chaleur (Microsoft Clarity), uniquement avec votre consentement à la mesure d'audience. Votre utilisation des pages (clics, défilement, mouvements de souris, pages consultées), type d'appareil et de navigateur, localisation approximative et un identifiant aléatoire, afin de repérer les pages difficiles à utiliser. Les textes de la page et ceux que vous saisissez sont masqués. Base légale : consentement (art. 6.1.a RGPD et art. 122 du Code italien de la vie privée). Microsoft Corporation agit en tant que responsable indépendant et peut aussi utiliser les données à ses propres fins, y compris la publicité ; la durée de conservation est fixée par Microsoft. Voir la Déclaration de confidentialité de Microsoft : https://privacy.microsoft.com/privacystatement.",
         "Publicité (Google AdSense). Avec votre consentement, Google utilise des cookies pour diffuser, mesurer et personnaliser les annonces. Sans consentement, Google peut afficher des annonces limitées non personnalisées. Google décide de l'usage de ces données en tant que responsable indépendant. Base légale pour les cookies : consentement (art. 122 du Code italien de la vie privée).",
         "Widgets GetYourGuide, uniquement avec votre consentement. GetYourGuide enregistre des identifiants dans votre navigateur pour afficher sa liste de visites et attribuer les réservations à notre compte partenaire. Base légale : consentement.",
-        "Réservation de billets. Les billets proposés sur ce site sont vendus par Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italie, n° TVA IT07564730484) via son propre système de commande sur widgets.bokun.io. Florence With Locals S.r.l. est responsable des données que vous y saisissez, et sa politique de confidentialité affichée lors de la commande s'applique. Ce site renvoie seulement vers la commande et ne reçoit pas vos données de réservation ou de paiement.",
+        "Réservation de billets. Les billets et la visite guidée en petit groupe proposés sur ce site sont vendus par Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italie, n° TVA IT07564730484) via son propre système de commande sur widgets.bokun.io. Florence With Locals S.r.l. est responsable des données que vous y saisissez, et sa politique de confidentialité affichée lors de la commande s'applique. Ce site renvoie seulement vers la commande et ne reçoit pas vos données de réservation ou de paiement.",
         "E-mails que vous nous envoyez. Nous utilisons votre message et vos coordonnées pour vous répondre. Base légale : mesures précontractuelles que vous demandez ou notre intérêt légitime à répondre aux demandes. Durée : le temps nécessaire au traitement de votre demande."
       ]
     },
@@ -428,7 +428,7 @@ const es: PrivacyContent = {
   },
   "breadcrumb": "Política de Privacidad",
   "h1": "Política de Privacidad",
-  "lastUpdated": "Última actualización: 14 de diciembre de 2026",
+  "lastUpdated": "Última actualización: 15 de diciembre de 2026",
   "disclaimer": {
     "title": "Aviso importante",
     "text": "Este sitio web lo gestiona Dhanushka Gunawardana, Florencia, Italia (contacto: contact@florencewithlocals.com). VisitUffizi.com es un sitio independiente y NO es el sitio oficial de las Galerías Uffizi. Los productos de entrada a los Uffizi de este sitio los vende la agencia de viajes independiente Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florencia (FI), Italia, NIF-IVA IT07564730484); algunos tours se reservan a través de socios que nos pagan una comisión."
@@ -453,7 +453,7 @@ const es: PrivacyContent = {
         "Grabaciones de sesión y mapas de calor (Microsoft Clarity), solo con tu consentimiento a la analítica. Cómo usas las páginas (clics, desplazamiento, movimientos del ratón, páginas vistas), tipo de dispositivo y navegador, ubicación aproximada y un identificador aleatorio, para detectar las páginas difíciles de usar. Los textos de la página y los que escribes se ocultan. Base jurídica: consentimiento (art. 6.1.a RGPD y art. 122 del Código de privacidad italiano). Microsoft Corporation actúa como responsable independiente y puede usar los datos también para sus propios fines, incluida la publicidad; el plazo de conservación lo fija Microsoft. Consulta la Declaración de privacidad de Microsoft: https://privacy.microsoft.com/privacystatement.",
         "Publicidad (Google AdSense). Con tu consentimiento, Google usa cookies para mostrar, medir y personalizar anuncios. Sin consentimiento, Google puede mostrar anuncios limitados no personalizados. Google decide cómo usa estos datos como responsable independiente. Base jurídica para las cookies: consentimiento (art. 122 del Código de privacidad italiano).",
         "Widgets de GetYourGuide, solo con tu consentimiento. GetYourGuide guarda identificadores en tu navegador para mostrar su lista de tours y atribuir las reservas a nuestra cuenta de socio. Base jurídica: consentimiento.",
-        "Reservas de entradas. Los productos de entrada de este sitio los vende Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florencia (FI), Italia, NIF-IVA IT07564730484) a través de su propio proceso de compra en widgets.bokun.io. Florence With Locals S.r.l. es responsable de los datos que introduces allí y se aplica su política de privacidad mostrada en la compra. Este sitio solo enlaza al proceso de compra y no recibe tus datos de reserva ni de pago.",
+        "Reservas de entradas. Los productos de entrada y la visita guiada en grupo reducido de este sitio los vende Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florencia (FI), Italia, NIF-IVA IT07564730484) a través de su propio proceso de compra en widgets.bokun.io. Florence With Locals S.r.l. es responsable de los datos que introduces allí y se aplica su política de privacidad mostrada en la compra. Este sitio solo enlaza al proceso de compra y no recibe tus datos de reserva ni de pago.",
         "Correos que nos envías. Usamos tu mensaje y tus datos de contacto para responderte. Base jurídica: medidas precontractuales que nos solicitas o nuestro interés legítimo en responder consultas. Conservación: el tiempo necesario para gestionar tu solicitud."
       ]
     },

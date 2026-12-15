@@ -44,7 +44,7 @@ const en: ToursContent = {
     {
       title: "Guided Uffizi Gallery Tour",
       description:
-        "Small-group tour (max 15) led by a licensed art historian. Covers Botticelli, Leonardo, Michelangelo & more. Reserved timed entry included.",
+        "Small-group tour (max 9) led by a licensed art historian. Covers Botticelli, Leonardo, Michelangelo & more. Reserved timed entry included.",
     },
     {
       title: "Private Uffizi Tour",
@@ -68,7 +68,7 @@ const en: ToursContent = {
     h2: "Which Tour Is Right for You?",
     guided: {
       h3: "Guided Group Tour — Best for Most Visitors",
-      p: "The sweet spot between value and experience. Small groups (max 15 people) with a licensed guide, covering all the highlights in about 2 hours. You'll see Botticelli Hall, the Leonardo room, Michelangelo's Doni Tondo, and the panoramic terrace. Reserved timed entry is included.",
+      p: "The sweet spot between value and experience. Small groups (max 9 people) with a licensed guide, covering the highlights in 90 minutes. You'll see Botticelli's Birth of Venus and Primavera, Leonardo's Annunciation, Michelangelo's Doni Tondo and Raphael's Madonna of the Goldfinch. Reserved timed entry is included.",
       link: "Full details →",
     },
     private: {
@@ -85,7 +85,7 @@ const en: ToursContent = {
   whatToExpect: {
     h2: "What to Expect on Your Tour",
     paragraphs: [
-      "All tours follow a similar pattern. You'll meet your guide at a designated point near the Uffizi (usually Piazza della Signoria). They'll give a brief introduction to the gallery's history, then walk you through the security check at Door 1, where everyone now enters. Inside, your guide uses a whisper system so you can hear clearly even in crowded rooms.",
+      "All tours follow a similar pattern. You'll meet your guide at a designated point near the Uffizi (for the small-group tour, the Leonardo da Vinci statue in Piazzale degli Uffizi). They'll give a brief introduction to the gallery's history, then walk you through the security check at Door 1, where everyone now enters. On many tours the guide uses a whisper system so you can hear clearly even in crowded rooms.",
       "A typical guided route covers 15-20 key rooms, stopping at approximately 25-30 artworks. The guide won't rush you — there's always time for questions and photos. After the tour ends inside the gallery, you're free to continue exploring on your own. Your entry ticket doesn't have an expiration time once you're inside.",
     ],
   },
@@ -94,7 +94,7 @@ const en: ToursContent = {
   faq: [
     {
       q: "How long is a guided Uffizi tour?",
-      a: "Most guided tours are about 2 hours long, covering 15-20 key rooms and 25-30 major artworks. Private tours are typically 2.5 hours but can be extended. After the tour, you're free to continue exploring on your own.",
+      a: "The small-group guided tour lasts 90 minutes. Private tours are typically 2.5 hours but can be extended. After the tour, you're free to continue exploring on your own.",
     },
     {
       q: "Are Uffizi tours worth the money?",
@@ -102,7 +102,7 @@ const en: ToursContent = {
     },
     {
       q: "What's the difference between a guided and private tour?",
-      a: "A guided tour is a small group (typically 10-15 people) following a set route at a fixed time. A private tour is just you and your guide — you choose the pace, the focus areas, and can ask as many questions as you want. Private tours cost more but offer a fully personalized experience.",
+      a: "A guided tour is a small group (max 9 people) following a set route at a fixed time. A private tour is just you and your guide — you choose the pace, the focus areas, and can ask as many questions as you want. Private tours cost more but offer a fully personalized experience.",
     },
     {
       q: "Can children join guided tours?",
@@ -110,7 +110,7 @@ const en: ToursContent = {
     },
     {
       q: "What if my tour is cancelled?",
-      a: "Most tours offer free cancellation up to 24 hours in advance. If the tour operator cancels (very rare), you'll receive a full refund or alternative date. Always check the specific cancellation policy when booking.",
+      a: "The small-group guided tour is free to cancel more than 1 day before it starts; after that there is no refund. Private and combo tours have their own conditions. If the tour operator cancels (very rare), you'll receive a full refund or alternative date. Always check the specific cancellation policy when booking.",
     },
   ],
 };
@@ -131,7 +131,7 @@ const it: ToursContent = {
     {
       title: "Visita Guidata Galleria degli Uffizi",
       description:
-        "Tour in piccoli gruppi (max 15) con storico dell'arte abilitato. Botticelli, Leonardo, Michelangelo e molto altro. Ingresso a orario prestabilito incluso.",
+        "Tour in piccoli gruppi (max 9) con storico dell'arte abilitato. Botticelli, Leonardo, Michelangelo e molto altro. Ingresso a orario prestabilito incluso.",
     },
     {
       title: "Tour Privato degli Uffizi",
@@ -155,7 +155,7 @@ const it: ToursContent = {
     h2: "Quale Tour Fa per Te?",
     guided: {
       h3: "Tour di Gruppo — Ideale per la Maggior Parte dei Visitatori",
-      p: "Il miglior rapporto qualità-prezzo. Piccoli gruppi (max 15 persone) con guida abilitata, che copre tutti i punti salienti in circa 2 ore. Vedrai la Sala di Botticelli, la sala di Leonardo, il Tondo Doni di Michelangelo e la terrazza panoramica. Ingresso a orario prestabilito incluso.",
+      p: "Il miglior rapporto qualità-prezzo. Piccoli gruppi (max 9 persone) con guida abilitata, che copre i punti salienti in 90 minuti. Vedrai la Nascita di Venere e la Primavera di Botticelli, l'Annunciazione di Leonardo, il Tondo Doni di Michelangelo e la Madonna del Cardellino di Raffaello. Ingresso a orario prestabilito incluso.",
       link: "Tutti i dettagli →",
     },
     private: {
@@ -172,7 +172,7 @@ const it: ToursContent = {
   whatToExpect: {
     h2: "Cosa Aspettarti dal Tour",
     paragraphs: [
-      "Tutti i tour seguono una struttura simile. Incontrerai la guida in un punto designato vicino agli Uffizi (di solito Piazza della Signoria). Ti darà una breve introduzione sulla storia della galleria, poi ti accompagnerà al controllo di sicurezza alla Porta 1, da dove oggi entrano tutti. All'interno, la guida usa un sistema di auricolari per farti sentire chiaramente anche nelle sale affollate.",
+      "Tutti i tour seguono una struttura simile. Incontrerai la guida in un punto designato vicino agli Uffizi (per il tour in piccolo gruppo, la statua di Leonardo da Vinci in Piazzale degli Uffizi). Ti darà una breve introduzione sulla storia della galleria, poi ti accompagnerà al controllo di sicurezza alla Porta 1, da dove oggi entrano tutti. In molti tour la guida usa un sistema di auricolari per farti sentire chiaramente anche nelle sale affollate.",
       "Un percorso guidato tipico copre 15-20 sale principali, con soste davanti a circa 25-30 opere. La guida non ti metterà fretta — c'è sempre tempo per domande e foto. Quando il tour finisce all'interno della galleria, sei libero di continuare a esplorare per conto tuo. Il tuo biglietto d'ingresso non ha scadenza una volta dentro.",
     ],
   },
@@ -181,7 +181,7 @@ const it: ToursContent = {
   faq: [
     {
       q: "Quanto dura una visita guidata agli Uffizi?",
-      a: "La maggior parte delle visite guidate dura circa 2 ore, coprendo 15-20 sale principali e 25-30 opere importanti. I tour privati durano in genere 2,5 ore ma possono essere prolungati. Dopo il tour, sei libero di continuare a esplorare per conto tuo.",
+      a: "La visita guidata in piccolo gruppo dura 90 minuti. I tour privati durano in genere 2,5 ore ma possono essere prolungati. Dopo il tour, sei libero di continuare a esplorare per conto tuo.",
     },
     {
       q: "Vale la pena fare un tour guidato agli Uffizi?",
@@ -189,7 +189,7 @@ const it: ToursContent = {
     },
     {
       q: "Che differenza c'è tra tour guidato e tour privato?",
-      a: "Il tour guidato è un piccolo gruppo (10-15 persone) che segue un percorso prestabilito a un orario fisso. Il tour privato è solo tu e la tua guida — scegli tu il ritmo, gli argomenti e puoi fare tutte le domande che vuoi. Il tour privato costa di più ma offre un'esperienza completamente personalizzata.",
+      a: "Il tour guidato è un piccolo gruppo (max 9 persone) che segue un percorso prestabilito a un orario fisso. Il tour privato è solo tu e la tua guida — scegli tu il ritmo, gli argomenti e puoi fare tutte le domande che vuoi. Il tour privato costa di più ma offre un'esperienza completamente personalizzata.",
     },
     {
       q: "I bambini possono partecipare alle visite guidate?",
@@ -197,7 +197,7 @@ const it: ToursContent = {
     },
     {
       q: "Cosa succede se il tour viene cancellato?",
-      a: "La maggior parte dei tour offre la cancellazione gratuita fino a 24 ore prima. Se l'operatore cancella il tour (cosa molto rara), riceverai un rimborso completo o una data alternativa. Controlla sempre la politica di cancellazione al momento della prenotazione.",
+      a: "La visita guidata in piccolo gruppo si cancella gratis più di 1 giorno prima dell'inizio; dopo non è previsto rimborso. I tour privati e combinati hanno condizioni proprie. Se l'operatore cancella il tour (cosa molto rara), riceverai un rimborso completo o una data alternativa. Controlla sempre la politica di cancellazione al momento della prenotazione.",
     },
   ],
 };
@@ -218,7 +218,7 @@ const de: ToursContent = {
     {
       title: "Geführte Uffizi Galerie Tour",
       description:
-        "Kleingruppen-Führung (max. 15 Personen) mit lizenziertem Kunsthistoriker. Botticelli, Leonardo, Michelangelo und mehr. Ticket mit Zeitfenster inklusive.",
+        "Kleingruppen-Führung (max. 9 Personen) mit lizenziertem Kunsthistoriker. Botticelli, Leonardo, Michelangelo und mehr. Ticket mit Zeitfenster inklusive.",
     },
     {
       title: "Private Uffizi Führung",
@@ -242,7 +242,7 @@ const de: ToursContent = {
     h2: "Welche Tour passt zu Ihnen?",
     guided: {
       h3: "Gruppenführung — Die beste Wahl für die meisten Besucher",
-      p: "Das optimale Verhältnis von Preis und Erlebnis. Kleine Gruppen (max. 15 Personen) mit lizenziertem Guide, alle Highlights in etwa 2 Stunden. Sie sehen den Botticelli-Saal, den Leonardo-Raum, Michelangelos Tondo Doni und die Panoramaterrasse. Das Ticket mit Zeitfenster ist inklusive.",
+      p: "Das optimale Verhältnis von Preis und Erlebnis. Kleine Gruppen (max. 9 Personen) mit lizenziertem Guide, die Highlights in 90 Minuten. Sie sehen Botticellis Geburt der Venus und Primavera, Leonardos Verkündigung, Michelangelos Tondo Doni und Raffaels Madonna mit dem Stieglitz. Das Ticket mit Zeitfenster ist inklusive.",
       link: "Alle Details →",
     },
     private: {
@@ -259,7 +259,7 @@ const de: ToursContent = {
   whatToExpect: {
     h2: "Was Sie bei Ihrer Führung erwartet",
     paragraphs: [
-      "Alle Touren folgen einem ähnlichen Ablauf. Sie treffen Ihren Guide an einem festgelegten Treffpunkt nahe den Uffizien (in der Regel Piazza della Signoria). Nach einer kurzen Einführung in die Geschichte der Galerie führt er Sie durch die Sicherheitskontrolle an Eingang 1, durch den heute alle Besucher eintreten. Im Inneren nutzt Ihr Guide ein Flüstersystem mit Kopfhörern, damit Sie auch in vollen Sälen alles klar verstehen.",
+      "Alle Touren folgen einem ähnlichen Ablauf. Sie treffen Ihren Guide an einem festgelegten Treffpunkt nahe den Uffizien (bei der Kleingruppen-Führung die Leonardo-da-Vinci-Statue auf dem Piazzale degli Uffizi). Nach einer kurzen Einführung in die Geschichte der Galerie führt er Sie durch die Sicherheitskontrolle an Eingang 1, durch den heute alle Besucher eintreten. Bei vielen Touren nutzt der Guide ein Flüstersystem mit Kopfhörern, damit Sie auch in vollen Sälen alles klar verstehen.",
       "Eine typische Führung umfasst 15–20 wichtige Säle mit Halt vor etwa 25–30 Kunstwerken. Der Guide hetzt Sie nicht — es bleibt immer Zeit für Fragen und Fotos. Nach Ende der Führung innerhalb der Galerie können Sie auf eigene Faust weiter erkunden. Ihr Eintrittticket hat nach dem Einlass keine zeitliche Begrenzung.",
     ],
   },
@@ -268,7 +268,7 @@ const de: ToursContent = {
   faq: [
     {
       q: "Wie lange dauert eine geführte Uffizi-Tour?",
-      a: "Die meisten Gruppenführungen dauern etwa 2 Stunden und umfassen 15–20 wichtige Säle mit 25–30 bedeutenden Kunstwerken. Privatführungen dauern in der Regel 2,5 Stunden, können aber verlängert werden. Nach der Tour können Sie die Galerie auf eigene Faust weiter erkunden.",
+      a: "Die Kleingruppen-Führung dauert 90 Minuten. Privatführungen dauern in der Regel 2,5 Stunden, können aber verlängert werden. Nach der Tour können Sie die Galerie auf eigene Faust weiter erkunden.",
     },
     {
       q: "Lohnt sich eine geführte Tour durch die Uffizien?",
@@ -276,7 +276,7 @@ const de: ToursContent = {
     },
     {
       q: "Was ist der Unterschied zwischen Gruppenführung und Privatführung?",
-      a: "Bei der Gruppenführung folgen 10–15 Personen einer festgelegten Route zu einer festen Uhrzeit. Bei der Privatführung sind nur Sie und Ihr Guide unterwegs — Sie bestimmen das Tempo, die Schwerpunkte und können so viele Fragen stellen, wie Sie möchten. Privatführungen kosten mehr, bieten aber ein vollständig individuelles Erlebnis.",
+      a: "Bei der Gruppenführung folgen maximal 9 Personen einer festgelegten Route zu einer festen Uhrzeit. Bei der Privatführung sind nur Sie und Ihr Guide unterwegs — Sie bestimmen das Tempo, die Schwerpunkte und können so viele Fragen stellen, wie Sie möchten. Privatführungen kosten mehr, bieten aber ein vollständig individuelles Erlebnis.",
     },
     {
       q: "Können Kinder an der Gruppenführung teilnehmen?",
@@ -284,7 +284,7 @@ const de: ToursContent = {
     },
     {
       q: "Was passiert, wenn meine Tour storniert wird?",
-      a: "Die meisten Touren bieten kostenlose Stornierung bis 24 Stunden vor Beginn. Falls der Anbieter die Tour absagt (sehr selten), erhalten Sie eine vollständige Rückerstattung oder einen Alternativtermin. Prüfen Sie beim Buchen immer die genauen Stornierungsbedingungen.",
+      a: "Die Kleingruppen-Führung können Sie mehr als 1 Tag vor Beginn kostenlos stornieren; danach gibt es keine Erstattung. Für Privat- und Kombi-Touren gelten eigene Bedingungen. Falls der Anbieter die Tour absagt (sehr selten), erhalten Sie eine vollständige Rückerstattung oder einen Alternativtermin. Prüfen Sie beim Buchen immer die genauen Stornierungsbedingungen.",
     },
   ],
 };
@@ -305,7 +305,7 @@ const fr: ToursContent = {
     {
       title: "Visite Guidee de la Galerie des Offices",
       description:
-        "Visite en petit groupe (max 15) avec un historien de l'art agree. Botticelli, Leonard de Vinci, Michel-Ange et plus encore. Entree a horaire reserve incluse.",
+        "Visite en petit groupe (max 9) avec un historien de l'art agree. Botticelli, Leonard de Vinci, Michel-Ange et plus encore. Entree a horaire reserve incluse.",
     },
     {
       title: "Visite Privee des Offices",
@@ -329,7 +329,7 @@ const fr: ToursContent = {
     h2: "Quelle visite guidee des Offices vous convient ?",
     guided: {
       h3: "Visite en Groupe -- Le meilleur choix pour la plupart des visiteurs",
-      p: "Le meilleur equilibre entre prix et experience. Petits groupes (max 15 personnes) avec un guide agree, couvrant tous les points forts en environ 2 heures. Vous verrez la Salle Botticelli, la salle Leonard de Vinci, le Tondo Doni de Michel-Ange et la terrasse panoramique. Entree a horaire reserve incluse.",
+      p: "Le meilleur equilibre entre prix et experience. Petits groupes (max 9 personnes) avec un guide agree, couvrant les points forts en 90 minutes. Vous verrez la Naissance de Venus et le Printemps de Botticelli, l'Annonciation de Leonard de Vinci, le Tondo Doni de Michel-Ange et la Madone au Chardonneret de Raphael. Entree a horaire reserve incluse.",
       link: "Tous les details \u2192",
     },
     private: {
@@ -346,7 +346,7 @@ const fr: ToursContent = {
   whatToExpect: {
     h2: "A quoi s'attendre lors de votre visite guidee",
     paragraphs: [
-      "Toutes les visites suivent un deroulement similaire. Vous retrouverez votre guide a un point de rendez-vous designe pres des Offices (generalement Piazza della Signoria). Il vous donnera une breve introduction sur l'histoire de la galerie, puis vous accompagnera au controle de securite a la Porte 1, par laquelle tout le monde entre desormais. A l'interieur, votre guide utilise un systeme de chuchotement avec ecouteurs pour que vous puissiez entendre clairement meme dans les salles bondees.",
+      "Toutes les visites suivent un deroulement similaire. Vous retrouverez votre guide a un point de rendez-vous designe pres des Offices (pour la visite en petit groupe, la statue de Leonard de Vinci sur le Piazzale degli Uffizi). Il vous donnera une breve introduction sur l'histoire de la galerie, puis vous accompagnera au controle de securite a la Porte 1, par laquelle tout le monde entre desormais. Lors de nombreuses visites, le guide utilise un systeme de chuchotement avec ecouteurs pour que vous puissiez entendre clairement meme dans les salles bondees.",
       "Un parcours guide typique couvre 15 a 20 salles cles, avec des arrets devant environ 25 a 30 oeuvres. Le guide ne vous pressera pas -- il y a toujours du temps pour les questions et les photos. A la fin de la visite a l'interieur de la galerie, vous etes libre de continuer a explorer par vous-meme. Votre billet d'entree n'a pas de limite de temps une fois que vous etes a l'interieur.",
     ],
   },
@@ -355,7 +355,7 @@ const fr: ToursContent = {
   faq: [
     {
       q: "Combien de temps dure une visite guidee des Offices ?",
-      a: "La plupart des visites guidees durent environ 2 heures, couvrant 15 a 20 salles cles et 25 a 30 oeuvres majeures. Les visites privees durent generalement 2h30 mais peuvent etre prolongees. Apres la visite, vous etes libre de continuer a explorer par vous-meme.",
+      a: "La visite guidee en petit groupe dure 90 minutes. Les visites privees durent generalement 2h30 mais peuvent etre prolongees. Apres la visite, vous etes libre de continuer a explorer par vous-meme.",
     },
     {
       q: "Une visite guidee des Offices vaut-elle le prix ?",
@@ -363,7 +363,7 @@ const fr: ToursContent = {
     },
     {
       q: "Quelle est la difference entre une visite guidee et une visite privee ?",
-      a: "La visite guidee est un petit groupe (generalement 10 a 15 personnes) suivant un parcours defini a un horaire fixe. La visite privee, c'est vous et votre guide uniquement -- vous choisissez le rythme, les themes et vous pouvez poser autant de questions que vous le souhaitez. La visite privee coute plus cher mais offre une experience entierement personnalisee.",
+      a: "La visite guidee est un petit groupe (9 personnes maximum) suivant un parcours defini a un horaire fixe. La visite privee, c'est vous et votre guide uniquement -- vous choisissez le rythme, les themes et vous pouvez poser autant de questions que vous le souhaitez. La visite privee coute plus cher mais offre une experience entierement personnalisee.",
     },
     {
       q: "Les enfants peuvent-ils participer aux visites guidees ?",
@@ -371,7 +371,7 @@ const fr: ToursContent = {
     },
     {
       q: "Que se passe-t-il si ma visite est annulee ?",
-      a: "La plupart des visites offrent l'annulation gratuite jusqu'a 24 heures a l'avance. Si l'operateur annule la visite (tres rare), vous recevrez un remboursement complet ou une date alternative. Verifiez toujours la politique d'annulation au moment de la reservation.",
+      a: "La visite guidee en petit groupe s'annule sans frais plus d'un jour avant le debut ; ensuite, aucun remboursement. Les visites privees et combinees ont leurs propres conditions. Si l'operateur annule la visite (tres rare), vous recevrez un remboursement complet ou une date alternative. Verifiez toujours la politique d'annulation au moment de la reservation.",
     },
   ],
 };
@@ -392,7 +392,7 @@ const es: ToursContent = {
     {
       title: "Visita Guiada a la Galeria Uffizi",
       description:
-        "Tour en grupo reducido (max 15) con un historiador del arte autorizado. Botticelli, Leonardo, Miguel Angel y mas. Entrada con hora reservada incluida.",
+        "Tour en grupo reducido (max 9) con un historiador del arte autorizado. Botticelli, Leonardo, Miguel Angel y mas. Entrada con hora reservada incluida.",
     },
     {
       title: "Tour Privado de los Uffizi",
@@ -416,7 +416,7 @@ const es: ToursContent = {
     h2: "Cual es el tour Uffizi adecuado para ti?",
     guided: {
       h3: "Tour en Grupo -- La mejor opcion para la mayoria de los visitantes",
-      p: "El mejor equilibrio entre precio y experiencia. Grupos reducidos (max 15 personas) con guia autorizado, cubriendo todos los puntos destacados en unas 2 horas. Veras la Sala Botticelli, la sala de Leonardo, el Tondo Doni de Miguel Angel y la terraza panoramica. Entrada con hora reservada incluida.",
+      p: "El mejor equilibrio entre precio y experiencia. Grupos reducidos (max 9 personas) con guia autorizado, cubriendo los puntos destacados en 90 minutos. Veras el Nacimiento de Venus y la Primavera de Botticelli, la Anunciacion de Leonardo, el Tondo Doni de Miguel Angel y la Virgen del Jilguero de Rafael. Entrada con hora reservada incluida.",
       link: "Todos los detalles \u2192",
     },
     private: {
@@ -433,7 +433,7 @@ const es: ToursContent = {
   whatToExpect: {
     h2: "Que esperar de tu visita guiada Uffizi",
     paragraphs: [
-      "Todos los tours siguen una estructura similar. Te encontraras con tu guia en un punto de encuentro designado cerca de los Uffizi (normalmente en la Piazza della Signoria). Te dara una breve introduccion sobre la historia de la galeria y luego te acompanara al control de seguridad en la Puerta 1, por donde ahora entra todo el mundo. En el interior, tu guia utiliza un sistema de susurro con auriculares para que puedas escuchar con claridad incluso en las salas mas concurridas.",
+      "Todos los tours siguen una estructura similar. Te encontraras con tu guia en un punto de encuentro designado cerca de los Uffizi (para el tour en grupo reducido, la estatua de Leonardo da Vinci en el Piazzale degli Uffizi). Te dara una breve introduccion sobre la historia de la galeria y luego te acompanara al control de seguridad en la Puerta 1, por donde ahora entra todo el mundo. En muchos tours, el guia utiliza un sistema de susurro con auriculares para que puedas escuchar con claridad incluso en las salas mas concurridas.",
       "Un recorrido guiado tipico cubre entre 15 y 20 salas clave, con paradas ante unas 25 a 30 obras. El guia no te metera prisa -- siempre hay tiempo para preguntas y fotos. Cuando la visita termina dentro de la galeria, eres libre de seguir explorando por tu cuenta. Tu entrada no tiene limite de tiempo una vez que estas dentro.",
     ],
   },
@@ -442,7 +442,7 @@ const es: ToursContent = {
   faq: [
     {
       q: "Cuanto dura una visita guiada a los Uffizi?",
-      a: "La mayoria de las visitas guiadas duran unas 2 horas, cubriendo entre 15 y 20 salas clave y entre 25 y 30 obras importantes. Los tours privados suelen durar 2,5 horas, pero pueden ampliarse. Despues del tour, eres libre de seguir explorando por tu cuenta.",
+      a: "La visita guiada en grupo reducido dura 90 minutos. Los tours privados suelen durar 2,5 horas, pero pueden ampliarse. Despues del tour, eres libre de seguir explorando por tu cuenta.",
     },
     {
       q: "Merece la pena una visita guiada a los Uffizi?",
@@ -450,7 +450,7 @@ const es: ToursContent = {
     },
     {
       q: "Cual es la diferencia entre un tour guiado y un tour privado?",
-      a: "El tour guiado es un grupo reducido (generalmente 10-15 personas) que sigue un recorrido establecido en un horario fijo. El tour privado sois solo tu y tu guia -- tu eliges el ritmo, los temas y puedes hacer todas las preguntas que quieras. El tour privado cuesta mas, pero ofrece una experiencia completamente personalizada.",
+      a: "El tour guiado es un grupo reducido (maximo 9 personas) que sigue un recorrido establecido en un horario fijo. El tour privado sois solo tu y tu guia -- tu eliges el ritmo, los temas y puedes hacer todas las preguntas que quieras. El tour privado cuesta mas, pero ofrece una experiencia completamente personalizada.",
     },
     {
       q: "Pueden los ninos participar en las visitas guiadas?",
@@ -458,7 +458,7 @@ const es: ToursContent = {
     },
     {
       q: "Que pasa si mi tour se cancela?",
-      a: "La mayoria de los tours ofrecen cancelacion gratuita hasta 24 horas antes. Si el operador cancela el tour (algo muy raro), recibiras un reembolso completo o una fecha alternativa. Consulta siempre la politica de cancelacion al momento de reservar.",
+      a: "La visita guiada en grupo reducido se cancela gratis mas de 1 dia antes del inicio; despues no hay reembolso. Los tours privados y combinados tienen sus propias condiciones. Si el operador cancela el tour (algo muy raro), recibiras un reembolso completo o una fecha alternativa. Consulta siempre la politica de cancelacion al momento de reservar.",
     },
   ],
 };

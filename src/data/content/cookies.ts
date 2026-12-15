@@ -28,7 +28,7 @@ const en: CookiesContent = {
   },
   "breadcrumb": "Cookie Policy",
   "h1": "Cookie Policy",
-  "lastUpdated": "Last updated: 14 December 2026",
+  "lastUpdated": "Last updated: 15 December 2026",
   "sections": [
     {
       "title": "1. Who is responsible",
@@ -198,7 +198,7 @@ const en: CookiesContent = {
     {
       "title": "8. Ticket checkout (Bokun)",
       "paragraphs": [
-        "When you book one of the ticket products, you continue to the checkout of Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italy, VAT IT07564730484) on widgets.bokun.io, run on the Bokun booking system. Cookies used on those pages are covered by that company's policies, not by this one."
+        "When you book one of the ticket products or the small-group guided tour, you continue to the checkout of Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italy, VAT IT07564730484) on widgets.bokun.io, run on the Bokun booking system. Cookies used on those pages are covered by that company's policies, not by this one."
       ]
     },
     {
@@ -227,7 +227,7 @@ const it: CookiesContent = {
   },
   "breadcrumb": "Cookie Policy",
   "h1": "Cookie Policy",
-  "lastUpdated": "Ultimo aggiornamento: 14 dicembre 2026",
+  "lastUpdated": "Ultimo aggiornamento: 15 dicembre 2026",
   "sections": [
     {
       "title": "1. Titolare del trattamento",
@@ -397,7 +397,7 @@ const it: CookiesContent = {
     {
       "title": "8. Pagamento dei biglietti (Bokun)",
       "paragraphs": [
-        "Quando prenoti uno dei prodotti biglietto, prosegui sul checkout di Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Firenze (FI), P.IVA IT07564730484) su widgets.bokun.io, basato sul sistema di prenotazione Bokun. I cookie usati su quelle pagine sono disciplinati dalle policy di quella società, non da questa."
+        "Quando prenoti uno dei prodotti biglietto o la visita guidata in piccolo gruppo, prosegui sul checkout di Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Firenze (FI), P.IVA IT07564730484) su widgets.bokun.io, basato sul sistema di prenotazione Bokun. I cookie usati su quelle pagine sono disciplinati dalle policy di quella società, non da questa."
       ]
     },
     {
@@ -426,7 +426,7 @@ const de: CookiesContent = {
   },
   "breadcrumb": "Cookie-Richtlinie",
   "h1": "Cookie-Richtlinie",
-  "lastUpdated": "Zuletzt aktualisiert: 14. Dezember 2026",
+  "lastUpdated": "Zuletzt aktualisiert: 15. Dezember 2026",
   "sections": [
     {
       "title": "1. Verantwortlicher",
@@ -596,7 +596,7 @@ const de: CookiesContent = {
     {
       "title": "8. Ticketkauf (Bokun)",
       "paragraphs": [
-        "Wenn Sie eines der Ticketprodukte buchen, gelangen Sie zum Checkout von Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florenz (FI), Italien, USt-IdNr. IT07564730484) auf widgets.bokun.io, der auf dem Buchungssystem Bokun läuft. Für die dort verwendeten Cookies gelten die Richtlinien dieses Unternehmens, nicht diese."
+        "Wenn Sie eines der Ticketprodukte oder die Kleingruppen-Führung buchen, gelangen Sie zum Checkout von Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florenz (FI), Italien, USt-IdNr. IT07564730484) auf widgets.bokun.io, der auf dem Buchungssystem Bokun läuft. Für die dort verwendeten Cookies gelten die Richtlinien dieses Unternehmens, nicht diese."
       ]
     },
     {
@@ -625,7 +625,7 @@ const fr: CookiesContent = {
   },
   "breadcrumb": "Politique relative aux cookies",
   "h1": "Politique relative aux cookies",
-  "lastUpdated": "Dernière mise à jour : 14 décembre 2026",
+  "lastUpdated": "Dernière mise à jour : 15 décembre 2026",
   "sections": [
     {
       "title": "1. Responsable du traitement",
@@ -795,7 +795,7 @@ const fr: CookiesContent = {
     {
       "title": "8. Achat des billets (Bokun)",
       "paragraphs": [
-        "Lorsque vous réservez l'un des billets, vous poursuivez sur la page de commande de Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italie, n° TVA IT07564730484) sur widgets.bokun.io, qui utilise le système de réservation Bokun. Les cookies utilisés sur ces pages relèvent des politiques de cette société, pas de celle-ci."
+        "Lorsque vous réservez l'un des billets ou la visite guidée en petit groupe, vous poursuivez sur la page de commande de Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italie, n° TVA IT07564730484) sur widgets.bokun.io, qui utilise le système de réservation Bokun. Les cookies utilisés sur ces pages relèvent des politiques de cette société, pas de celle-ci."
       ]
     },
     {
@@ -824,7 +824,7 @@ const es: CookiesContent = {
   },
   "breadcrumb": "Política de Cookies",
   "h1": "Política de Cookies",
-  "lastUpdated": "Última actualización: 14 de diciembre de 2026",
+  "lastUpdated": "Última actualización: 15 de diciembre de 2026",
   "sections": [
     {
       "title": "1. Responsable",
@@ -994,7 +994,7 @@ const es: CookiesContent = {
     {
       "title": "8. Compra de entradas (Bokun)",
       "paragraphs": [
-        "Cuando reservas uno de los productos de entrada, continúas en el proceso de compra de Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florencia (FI), Italia, NIF-IVA IT07564730484) en widgets.bokun.io, basado en el sistema de reservas Bokun. Las cookies usadas en esas páginas se rigen por las políticas de esa empresa, no por esta."
+        "Cuando reservas uno de los productos de entrada o la visita guiada en grupo reducido, continúas en el proceso de compra de Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florencia (FI), Italia, NIF-IVA IT07564730484) en widgets.bokun.io, basado en el sistema de reservas Bokun. Las cookies usadas en esas páginas se rigen por las políticas de esa empresa, no por esta."
       ]
     },
     {

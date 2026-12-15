@@ -5,6 +5,7 @@ import FAQ from "@/components/ui/FAQ";
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import Hreflang from "@/components/seo/Hreflang";
 import StickyMobileCTA from "@/components/ui/StickyMobileCTA";
+import { guidedTourLink, guidedTourPrice } from "@/lib/links";
 import { getToursGuidedContent } from "@/data/content/tours-guided";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -70,10 +71,10 @@ export default async function GuidedTourPage({ params }: Props) {
         <BookingCard
           type="tour"
           title={c.bookingCtaTop}
-          price="49"
-          duration="2 hours"
-          includes="Reserved timed entry, licensed guide, headsets"
-          link="https://www.getyourguide.com/florence-l32/florence-uffizi-gallery-guided-tour-with-vasari-corridor-t1142368/?partner_id=Z35Q282&utm_medium=online_publisher&cmp=visit_uffizi_tour_page"
+          price={guidedTourPrice(locale)}
+          duration={c.tourDetails.duration.value}
+          includes={c.tourDetails.includes.value}
+          link={guidedTourLink(locale)}
           urgent
         />
 
@@ -144,9 +145,9 @@ export default async function GuidedTourPage({ params }: Props) {
         <BookingCard
           type="tour"
           title={c.bookingCtaBottom}
-          price="49"
-          duration="2 hours"
-          link="https://www.getyourguide.com/florence-l32/florence-uffizi-gallery-guided-tour-with-vasari-corridor-t1142368/?partner_id=Z35Q282&utm_medium=online_publisher&cmp=visit_uffizi_tour_page"
+          price={guidedTourPrice(locale)}
+          duration={c.tourDetails.duration.value}
+          link={guidedTourLink(locale)}
         />
 
         <FAQ title={c.faqTitle} items={c.faq} />
@@ -154,8 +155,8 @@ export default async function GuidedTourPage({ params }: Props) {
 
       <StickyMobileCTA
         label={c.bookingCtaBottom}
-        price="49"
-        link="https://www.getyourguide.com/florence-l32/florence-uffizi-gallery-guided-tour-with-vasari-corridor-t1142368/?partner_id=Z35Q282&utm_medium=online_publisher&cmp=visit_uffizi_tour_page"
+        price={guidedTourPrice(locale)}
+        link={guidedTourLink(locale)}
       />
     </>
   );

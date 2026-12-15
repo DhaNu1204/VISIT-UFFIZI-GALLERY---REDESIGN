@@ -76,10 +76,10 @@ const en: ToursComboContent = {
     items: [
       "Uffizi timed-entry ticket: ~\u20AC25\u201329",
       "Accademia timed-entry ticket: ~\u20AC20\u201325",
-      "Guided Uffizi tour: ~\u20AC49",
+      "Guided Uffizi tour: ~\u20AC54",
       "Guided Accademia tour: ~\u20AC39",
     ],
-    total: "Total if bought separately: ~\u20AC88\u201393+",
+    total: "Total if bought separately: ~\u20AC93+",
     closing:
       "The combo tour starts at \u20AC89 and includes everything \u2014 reserved timed entry to both museums, a licensed guide for both, and headsets. You save money and time, and you don't have to organize logistics between the two visits. For first-time Florence visitors, it's the most efficient way to see both museums.",
   },
@@ -153,10 +153,10 @@ const it: ToursComboContent = {
     items: [
       "Biglietto a orario prestabilito Uffizi: ~\u20AC25\u201329",
       "Biglietto a orario prestabilito Accademia: ~\u20AC20\u201325",
-      "Tour guidato Uffizi: ~\u20AC49",
+      "Tour guidato Uffizi: ~\u20AC54",
       "Tour guidato Accademia: ~\u20AC39",
     ],
-    total: "Totale acquistando separatamente: ~\u20AC88\u201393+",
+    total: "Totale acquistando separatamente: ~\u20AC93+",
     closing:
       "Il tour combinato parte da \u20AC89 e include tutto \u2014 ingresso a orario prestabilito in entrambi i musei, guida abilitata per entrambi e auricolari. Risparmiate tempo e denaro, e non dovete organizzare la logistica tra le due visite. Per chi visita Firenze per la prima volta, \u00E8 il modo pi\u00F9 efficiente per vedere entrambi i musei.",
   },
@@ -230,10 +230,10 @@ const de: ToursComboContent = {
     items: [
       "Uffizi-Ticket mit Zeitfenster: ~25\u201329 \u20AC",
       "Accademia-Ticket mit Zeitfenster: ~20\u201325 \u20AC",
-      "Gef\u00FChrte Uffizi-Tour: ~49 \u20AC",
+      "Gef\u00FChrte Uffizi-Tour: ~54 \u20AC",
       "Gef\u00FChrte Accademia-Tour: ~39 \u20AC",
     ],
-    total: "Gesamtkosten einzeln: ~88\u201393+ \u20AC",
+    total: "Gesamtkosten einzeln: ~93+ \u20AC",
     closing:
       "Die Kombi-Tour beginnt bei 89 \u20AC und beinhaltet alles \u2014 Eintritt mit reserviertem Zeitfenster in beide Museen, einen lizenzierten Guide f\u00FCr beide und Headsets. Sie sparen Geld und Zeit und m\u00FCssen die Logistik zwischen den beiden Besuchen nicht selbst organisieren. F\u00FCr Florenz-Erstbesucher ist es die effizienteste Art, beide Museen zu sehen.",
   },
@@ -307,10 +307,10 @@ const fr: ToursComboContent = {
     items: [
       "Billet a horaire reserve Offices : ~25 a 29 EUR",
       "Billet a horaire reserve Accademia : ~20 a 25 EUR",
-      "Visite guidee Offices : ~49 EUR",
+      "Visite guidee Offices : ~54 EUR",
       "Visite guidee Accademia : ~39 EUR",
     ],
-    total: "Total en achetant separement : ~88 a 93+ EUR",
+    total: "Total en achetant separement : ~93+ EUR",
     closing:
       "Le tour combine commence a 89 EUR et inclut tout -- entree a horaire reserve aux deux musees, un guide agree pour les deux et des casques audio. Vous economisez de l'argent et du temps, et vous n'avez pas a organiser la logistique entre les deux visites. Pour les primo-visiteurs a Florence, c'est le moyen le plus efficace de voir les deux musees.",
   },
@@ -384,10 +384,10 @@ const es: ToursComboContent = {
     items: [
       "Entrada con hora reservada Uffizi: ~25 a 29 EUR",
       "Entrada con hora reservada Accademia: ~20 a 25 EUR",
-      "Tour guiado Uffizi: ~49 EUR",
+      "Tour guiado Uffizi: ~54 EUR",
       "Tour guiado Accademia: ~39 EUR",
     ],
-    total: "Total comprando por separado: ~88 a 93+ EUR",
+    total: "Total comprando por separado: ~93+ EUR",
     closing:
       "El tour combinado empieza en 89 EUR e incluye todo -- entrada con hora reservada a ambos museos, guia autorizado para ambos y auriculares. Ahorras dinero y tiempo, y no tienes que organizar la logistica entre las dos visitas. Para quienes visitan Florencia por primera vez, es la forma mas eficiente de ver ambos museos.",
   },

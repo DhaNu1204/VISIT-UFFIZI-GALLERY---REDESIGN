@@ -29,7 +29,7 @@ const en: TermsContent = {
   },
   breadcrumb: "Terms of Service",
   h1: "Terms of Service",
-  lastUpdated: "Last updated: 14 December 2026",
+  lastUpdated: "Last updated: 15 December 2026",
   disclaimer: {
     title: "Important Notice",
     text: "This website is run by Dhanushka Gunawardana, Florence, Italy (contact: contact@florencewithlocals.com). VisitUffizi.com is an independent information website and NOT the official website of the Uffizi Galleries. Uffizi ticket products shown on this site are sold by the independent travel agency Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italy · VAT IT07564730484 · REA FI-712305); some tours are booked through partners who pay a commission.",
@@ -50,24 +50,24 @@ const en: TermsContent = {
       list: [
         "Information about the Uffizi Gallery in Florence, Italy",
         "Travel tips, visitor guides, and artwork information",
-        "Uffizi ticket products sold directly by Florence With Locals S.r.l., and links to third-party partners for guided tours",
+        "Uffizi ticket products and a small-group guided tour sold directly by Florence With Locals S.r.l., and links to third-party partners for other tours",
         "Advertising through Google AdSense",
         "",
         "We are NOT affiliated with, endorsed by, or officially connected to the Gallerie degli Uffizi, the Italian Ministry of Culture, or the city of Florence.",
       ],
     },
     {
-      title: "3. Ticket Sales by Florence With Locals S.r.l.",
+      title: "3. Ticket and Guided Tour Sales by Florence With Locals S.r.l.",
       paragraphs: [
-        "Uffizi Gallery ticket products offered on this website (for example the reserved timed-entry ticket with digital guide-book app, or with audio guide) are sold by Florence With Locals S.r.l., an independent travel agency in Florence, through its own online checkout (powered by Bokun). When you purchase one of these products, your contract is with Florence With Locals S.r.l., which is responsible for booking confirmation, fulfilment, customer service, cancellations and refunds in accordance with the booking conditions shown at checkout and applicable Italian consumer law (Codice del Consumo, Legislative Decree 206/2005).",
-        "Right of withdrawal: our ticket products are leisure services for a specific date and time slot. Under art. 59(1)(n) of the Italian Consumer Code (Legislative Decree 206/2005), the 14-day right of withdrawal for distance contracts does not apply to them. Cancellation and refund conditions are those shown at checkout before you pay.",
+        "Uffizi Gallery ticket products offered on this website (for example the reserved timed-entry ticket with digital guide-book app, or with audio guide) and the small-group Uffizi guided tour are sold by Florence With Locals S.r.l., an independent travel agency in Florence, through its own online checkout (powered by Bokun). When you purchase one of these products, your contract is with Florence With Locals S.r.l., which is responsible for booking confirmation, fulfilment, customer service, cancellations and refunds in accordance with the booking conditions shown at checkout and applicable Italian consumer law (Codice del Consumo, Legislative Decree 206/2005).",
+        "Right of withdrawal: our ticket products and guided tour are leisure services for a specific date and time slot. Under art. 59(1)(n) of the Italian Consumer Code (Legislative Decree 206/2005), the 14-day right of withdrawal for distance contracts does not apply to them. Cancellation and refund conditions are those shown at checkout before you pay.",
         "Florence With Locals S.r.l. is an independent travel agency and is NOT the Uffizi Galleries' official ticket office. Museum tickets at the base price are available from the museum's own service (b-ticket.com/uffizi). Our ticket products include additional services (reservation handling, digital guide content and customer support) and are priced accordingly; the price shown is the total price including these services.",
       ],
     },
     {
       title: "4. Tour Bookings via Partners and Affiliate Commissions",
       paragraphs: [
-        "Guided tours and certain other experiences on this website may be booked through third-party partners such as GetYourGuide and its tour operators. When you click such a link you are redirected to the partner's website; your contract is with that partner (or the tour operator it represents) and the partner's terms and conditions apply. We are not responsible for fulfilment, refunds, cancellations or customer service for bookings made with partners.",
+        "Other guided tours and certain other experiences on this website may be booked through third-party partners such as GetYourGuide and its tour operators. When you click such a link you are redirected to the partner's website; your contract is with that partner (or the tour operator it represents) and the partner's terms and conditions apply. We are not responsible for fulfilment, refunds, cancellations or customer service for bookings made with partners.",
         "VisitUffizi.com participates in these partners' affiliate programmes and may earn a commission on bookings made through such links, at no additional cost to you. Prices on partner sites may differ from the museum's official prices.",
       ],
     },
@@ -174,7 +174,7 @@ const it: TermsContent = {
   },
   breadcrumb: "Termini di Servizio",
   h1: "Termini di Servizio",
-  lastUpdated: "Ultimo aggiornamento: 14 dicembre 2026",
+  lastUpdated: "Ultimo aggiornamento: 15 dicembre 2026",
   disclaimer: {
     title: "Avviso Importante",
     text: "Questo sito è gestito da Dhanushka Gunawardana, Firenze (contatto: contact@florencewithlocals.com). VisitUffizi.com è un sito indipendente di informazione e NON è il sito ufficiale delle Gallerie degli Uffizi. I prodotti biglietto per gli Uffizi presenti sul sito sono venduti dall'agenzia di viaggi indipendente Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Firenze (FI) · P.IVA IT07564730484 · REA FI-712305); alcuni tour si prenotano tramite partner che ci riconoscono una commissione.",
@@ -195,24 +195,24 @@ const it: TermsContent = {
       list: [
         "Informazioni sulla Galleria degli Uffizi a Firenze, Italia",
         "Consigli di viaggio, guide per visitatori e informazioni sulle opere d'arte",
-        "Prodotti biglietto per gli Uffizi venduti direttamente da Florence With Locals S.r.l. e link a partner terzi per le visite guidate",
+        "Prodotti biglietto per gli Uffizi e una visita guidata in piccolo gruppo venduti direttamente da Florence With Locals S.r.l., e link a partner terzi per altri tour",
         "Pubblicità tramite Google AdSense",
         "",
         "NON siamo affiliati, approvati o ufficialmente collegati alle Gallerie degli Uffizi, al Ministero della Cultura italiano o alla città di Firenze.",
       ],
     },
     {
-      title: "3. Vendita di Biglietti da parte di Florence With Locals S.r.l.",
+      title: "3. Vendita di Biglietti e Visite Guidate da parte di Florence With Locals S.r.l.",
       paragraphs: [
-        "I prodotti biglietto per la Galleria degli Uffizi offerti su questo sito (ad esempio il biglietto a orario riservato con app guida digitale o con audioguida) sono venduti da Florence With Locals S.r.l., agenzia di viaggi indipendente di Firenze, tramite il proprio sistema di acquisto online (basato su Bokun). Acquistando uno di questi prodotti, il tuo contratto è con Florence With Locals S.r.l., responsabile della conferma della prenotazione, dell'erogazione del servizio, dell'assistenza clienti, delle cancellazioni e dei rimborsi secondo le condizioni di prenotazione mostrate al momento dell'acquisto e la normativa italiana applicabile (Codice del Consumo, D.lgs. 206/2005).",
-        "Diritto di recesso: i nostri prodotti biglietto sono servizi relativi al tempo libero con data e fascia oraria specifiche. Ai sensi dell'art. 59, comma 1, lett. n) del Codice del Consumo (D.Lgs. 206/2005), il diritto di recesso di 14 giorni previsto per i contratti a distanza non si applica. Le condizioni di cancellazione e rimborso sono quelle indicate al checkout prima del pagamento.",
+        "I prodotti biglietto per la Galleria degli Uffizi offerti su questo sito (ad esempio il biglietto a orario riservato con app guida digitale o con audioguida) e la visita guidata agli Uffizi in piccolo gruppo sono venduti da Florence With Locals S.r.l., agenzia di viaggi indipendente di Firenze, tramite il proprio sistema di acquisto online (basato su Bokun). Acquistando uno di questi prodotti, il tuo contratto è con Florence With Locals S.r.l., responsabile della conferma della prenotazione, dell'erogazione del servizio, dell'assistenza clienti, delle cancellazioni e dei rimborsi secondo le condizioni di prenotazione mostrate al momento dell'acquisto e la normativa italiana applicabile (Codice del Consumo, D.lgs. 206/2005).",
+        "Diritto di recesso: i nostri prodotti biglietto e la visita guidata sono servizi relativi al tempo libero con data e fascia oraria specifiche. Ai sensi dell'art. 59, comma 1, lett. n) del Codice del Consumo (D.Lgs. 206/2005), il diritto di recesso di 14 giorni previsto per i contratti a distanza non si applica. Le condizioni di cancellazione e rimborso sono quelle indicate al checkout prima del pagamento.",
         "Florence With Locals S.r.l. è un'agenzia di viaggi indipendente e NON è la biglietteria ufficiale delle Gallerie degli Uffizi. I biglietti del museo al prezzo base sono disponibili tramite il servizio ufficiale del museo (b-ticket.com/uffizi). I nostri prodotti biglietto includono servizi aggiuntivi (gestione della prenotazione, contenuti guida digitali e assistenza clienti) e hanno un prezzo corrispondente; il prezzo indicato è il prezzo totale comprensivo di tali servizi.",
       ],
     },
     {
       title: "4. Prenotazione di Tour tramite Partner e Commissioni di Affiliazione",
       paragraphs: [
-        "Le visite guidate e alcune altre esperienze presenti su questo sito possono essere prenotate tramite partner terzi come GetYourGuide e i relativi operatori. Cliccando su tali link verrai reindirizzato al sito del partner; il tuo contratto è con quel partner (o con l'operatore turistico che rappresenta) e si applicano i termini e le condizioni del partner. Non siamo responsabili dell'erogazione, dei rimborsi, delle cancellazioni o dell'assistenza clienti per le prenotazioni effettuate con i partner.",
+        "Altre visite guidate e alcune altre esperienze presenti su questo sito possono essere prenotate tramite partner terzi come GetYourGuide e i relativi operatori. Cliccando su tali link verrai reindirizzato al sito del partner; il tuo contratto è con quel partner (o con l'operatore turistico che rappresenta) e si applicano i termini e le condizioni del partner. Non siamo responsabili dell'erogazione, dei rimborsi, delle cancellazioni o dell'assistenza clienti per le prenotazioni effettuate con i partner.",
         "VisitUffizi.com partecipa ai programmi di affiliazione di questi partner e può ricevere una commissione sulle prenotazioni effettuate tramite tali link, senza costi aggiuntivi per te. I prezzi sui siti dei partner possono differire dai prezzi ufficiali del museo.",
       ],
     },
@@ -319,7 +319,7 @@ const de: TermsContent = {
   },
   breadcrumb: "Nutzungsbedingungen",
   h1: "Nutzungsbedingungen",
-  lastUpdated: "Zuletzt aktualisiert: 14. Dezember 2026",
+  lastUpdated: "Zuletzt aktualisiert: 15. Dezember 2026",
   disclaimer: {
     title: "Wichtiger Hinweis",
     text: "Diese Website wird von Dhanushka Gunawardana, Florenz, Italien, betrieben (Kontakt: contact@florencewithlocals.com). VisitUffizi.com ist eine unabhängige Informationswebsite und NICHT die offizielle Website der Uffizien. Die hier angezeigten Uffizien-Ticketprodukte verkauft das unabhängige Reisebüro Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florenz (FI), Italien · USt-IdNr. IT07564730484 · REA FI-712305); einige Touren werden über Partner gebucht, die uns eine Provision zahlen.",
@@ -347,17 +347,17 @@ const de: TermsContent = {
       ],
     },
     {
-      title: "3. Ticketverkauf durch Florence With Locals S.r.l.",
+      title: "3. Verkauf von Tickets und Führungen durch Florence With Locals S.r.l.",
       paragraphs: [
-        "Die auf dieser Website angebotenen Ticketprodukte für die Uffizien (z. B. das Ticket mit reserviertem Zeitfenster und digitaler Guide-App oder mit Audioguide) werden von Florence With Locals S.r.l., einem unabhängigen Reisebüro in Florenz, über dessen eigenen Online-Checkout (auf Basis von Bokun) verkauft. Beim Kauf eines dieser Produkte kommt Ihr Vertrag mit Florence With Locals S.r.l. zustande, die für Buchungsbestätigung, Leistungserbringung, Kundenservice, Stornierungen und Rückerstattungen gemäß den beim Checkout angezeigten Buchungsbedingungen und dem anwendbaren italienischen Verbraucherrecht (Codice del Consumo, Gesetzesdekret 206/2005) verantwortlich ist.",
-        "Widerrufsrecht: Unsere Ticketprodukte sind Freizeitdienstleistungen für einen bestimmten Termin und ein bestimmtes Zeitfenster. Nach Art. 59 Abs. 1 Buchst. n des italienischen Verbrauchergesetzbuchs (Codice del Consumo, Gesetzesdekret 206/2005) besteht für sie kein 14-tägiges Widerrufsrecht für Fernabsatzverträge. Es gelten die vor der Zahlung im Checkout angezeigten Stornierungs- und Erstattungsbedingungen.",
+        "Die auf dieser Website angebotenen Ticketprodukte für die Uffizien (z. B. das Ticket mit reserviertem Zeitfenster und digitaler Guide-App oder mit Audioguide) und die Kleingruppen-Führung durch die Uffizien werden von Florence With Locals S.r.l., einem unabhängigen Reisebüro in Florenz, über dessen eigenen Online-Checkout (auf Basis von Bokun) verkauft. Beim Kauf eines dieser Produkte kommt Ihr Vertrag mit Florence With Locals S.r.l. zustande, die für Buchungsbestätigung, Leistungserbringung, Kundenservice, Stornierungen und Rückerstattungen gemäß den beim Checkout angezeigten Buchungsbedingungen und dem anwendbaren italienischen Verbraucherrecht (Codice del Consumo, Gesetzesdekret 206/2005) verantwortlich ist.",
+        "Widerrufsrecht: Unsere Ticketprodukte und die Führung sind Freizeitdienstleistungen für einen bestimmten Termin und ein bestimmtes Zeitfenster. Nach Art. 59 Abs. 1 Buchst. n des italienischen Verbrauchergesetzbuchs (Codice del Consumo, Gesetzesdekret 206/2005) besteht für sie kein 14-tägiges Widerrufsrecht für Fernabsatzverträge. Es gelten die vor der Zahlung im Checkout angezeigten Stornierungs- und Erstattungsbedingungen.",
         "Florence With Locals S.r.l. ist ein unabhängiges Reisebüro und NICHT die offizielle Ticketstelle der Uffizien. Museumstickets zum Grundpreis sind über den eigenen Dienst des Museums (b-ticket.com/uffizi) erhältlich. Unsere Ticketprodukte enthalten zusätzliche Leistungen (Reservierungsabwicklung, digitale Guide-Inhalte und Kundensupport) und sind entsprechend bepreist; der angezeigte Preis ist der Gesamtpreis einschließlich dieser Leistungen.",
       ],
     },
     {
       title: "4. Tourbuchungen über Partner und Affiliate-Provisionen",
       paragraphs: [
-        "Führungen und bestimmte andere Erlebnisse auf dieser Website können über Drittpartner wie GetYourGuide und deren Tourveranstalter gebucht werden. Wenn Sie auf einen solchen Link klicken, werden Sie auf die Website des Partners weitergeleitet; Ihr Vertrag kommt mit diesem Partner (bzw. dem von ihm vertretenen Tourveranstalter) zustande, und es gelten dessen Geschäftsbedingungen. Für Leistungserbringung, Rückerstattungen, Stornierungen oder Kundenservice bei Buchungen über Partner sind wir nicht verantwortlich.",
+        "Andere Führungen und bestimmte weitere Erlebnisse auf dieser Website können über Drittpartner wie GetYourGuide und deren Tourveranstalter gebucht werden. Wenn Sie auf einen solchen Link klicken, werden Sie auf die Website des Partners weitergeleitet; Ihr Vertrag kommt mit diesem Partner (bzw. dem von ihm vertretenen Tourveranstalter) zustande, und es gelten dessen Geschäftsbedingungen. Für Leistungserbringung, Rückerstattungen, Stornierungen oder Kundenservice bei Buchungen über Partner sind wir nicht verantwortlich.",
         "VisitUffizi.com nimmt an den Affiliate-Programmen dieser Partner teil und kann für über solche Links getätigte Buchungen eine Provision erhalten, ohne zusätzliche Kosten für Sie. Die Preise auf Partnerseiten können von den offiziellen Museumspreisen abweichen.",
       ],
     },
@@ -464,7 +464,7 @@ const fr: TermsContent = {
   },
   breadcrumb: "Conditions d'Utilisation",
   h1: "Conditions d'Utilisation",
-  lastUpdated: "Dernière mise à jour : 14 décembre 2026",
+  lastUpdated: "Dernière mise à jour : 15 décembre 2026",
   disclaimer: {
     title: "Avis Important",
     text: "Ce site est exploité par Dhanushka Gunawardana, Florence, Italie (contact : contact@florencewithlocals.com). VisitUffizi.com est un site d'information indépendant et n'est PAS le site officiel de la Galerie des Offices. Les billets pour les Offices présentés sur ce site sont vendus par l'agence de voyages indépendante Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italie · TVA IT07564730484 · REA FI-712305) ; certaines visites sont réservées via des partenaires qui nous versent une commission.",
@@ -485,24 +485,24 @@ const fr: TermsContent = {
       list: [
         "Des informations sur la Galerie des Offices à Florence, Italie",
         "Des conseils de voyage, des guides pour visiteurs et des informations sur les œuvres d'art",
-        "Des produits billetterie pour les Offices vendus directement par Florence With Locals S.r.l., et des liens vers des partenaires tiers pour les visites guidées",
+        "Des produits billetterie pour les Offices et une visite guidée en petit groupe vendus directement par Florence With Locals S.r.l., et des liens vers des partenaires tiers pour d'autres visites",
         "De la publicité via Google AdSense",
         "",
         "Nous ne sommes PAS affiliés, approuvés ou officiellement connectés aux Gallerie degli Uffizi, au Ministère de la Culture italien ou à la ville de Florence.",
       ],
     },
     {
-      title: "3. Vente de Billets par Florence With Locals S.r.l.",
+      title: "3. Vente de Billets et de Visites Guidées par Florence With Locals S.r.l.",
       paragraphs: [
-        "Les produits billetterie pour la Galerie des Offices proposés sur ce site (par exemple le billet à horaire réservé avec appli guide numérique ou avec audioguide) sont vendus par Florence With Locals S.r.l., agence de voyages indépendante à Florence, via son propre système de paiement en ligne (propulsé par Bokun). Lorsque vous achetez l'un de ces produits, votre contrat est conclu avec Florence With Locals S.r.l., responsable de la confirmation de réservation, de l'exécution, du service client, des annulations et des remboursements conformément aux conditions de réservation affichées lors du paiement et au droit italien de la consommation applicable (Codice del Consumo, décret législatif 206/2005).",
-        "Droit de rétractation : nos billets sont des services de loisirs prévus à une date et un créneau horaire déterminés. Conformément à l'art. 59, al. 1, let. n) du Code italien de la consommation (décret législatif 206/2005), le droit de rétractation de 14 jours applicable aux contrats à distance ne s'applique pas. Les conditions d'annulation et de remboursement sont celles indiquées lors de la commande, avant le paiement.",
+        "Les produits billetterie pour la Galerie des Offices proposés sur ce site (par exemple le billet à horaire réservé avec appli guide numérique ou avec audioguide) et la visite guidée des Offices en petit groupe sont vendus par Florence With Locals S.r.l., agence de voyages indépendante à Florence, via son propre système de paiement en ligne (propulsé par Bokun). Lorsque vous achetez l'un de ces produits, votre contrat est conclu avec Florence With Locals S.r.l., responsable de la confirmation de réservation, de l'exécution, du service client, des annulations et des remboursements conformément aux conditions de réservation affichées lors du paiement et au droit italien de la consommation applicable (Codice del Consumo, décret législatif 206/2005).",
+        "Droit de rétractation : nos billets et notre visite guidée sont des services de loisirs prévus à une date et un créneau horaire déterminés. Conformément à l'art. 59, al. 1, let. n) du Code italien de la consommation (décret législatif 206/2005), le droit de rétractation de 14 jours applicable aux contrats à distance ne s'applique pas. Les conditions d'annulation et de remboursement sont celles indiquées lors de la commande, avant le paiement.",
         "Florence With Locals S.r.l. est une agence de voyages indépendante et n'est PAS la billetterie officielle des Galeries des Offices. Les billets du musée au tarif de base sont disponibles auprès du service officiel du musée (b-ticket.com/uffizi). Nos produits billetterie incluent des services supplémentaires (gestion de la réservation, contenu de guide numérique et assistance client) et sont tarifés en conséquence ; le prix affiché est le prix total incluant ces services.",
       ],
     },
     {
       title: "4. Réservation de Visites via des Partenaires et Commissions d'Affiliation",
       paragraphs: [
-        "Les visites guidées et certaines autres expériences présentées sur ce site peuvent être réservées via des partenaires tiers tels que GetYourGuide et ses organisateurs de visites. En cliquant sur un tel lien, vous êtes redirigé vers le site du partenaire ; votre contrat est conclu avec ce partenaire (ou l'opérateur qu'il représente) et les conditions générales du partenaire s'appliquent. Nous ne sommes pas responsables de l'exécution, des remboursements, des annulations ou du service client pour les réservations effectuées auprès de partenaires.",
+        "D'autres visites guidées et certaines autres expériences présentées sur ce site peuvent être réservées via des partenaires tiers tels que GetYourGuide et ses organisateurs de visites. En cliquant sur un tel lien, vous êtes redirigé vers le site du partenaire ; votre contrat est conclu avec ce partenaire (ou l'opérateur qu'il représente) et les conditions générales du partenaire s'appliquent. Nous ne sommes pas responsables de l'exécution, des remboursements, des annulations ou du service client pour les réservations effectuées auprès de partenaires.",
         "VisitUffizi.com participe aux programmes d'affiliation de ces partenaires et peut percevoir une commission sur les réservations effectuées via ces liens, sans frais supplémentaires pour vous. Les prix sur les sites partenaires peuvent différer des prix officiels du musée.",
       ],
     },
@@ -609,7 +609,7 @@ const es: TermsContent = {
   },
   breadcrumb: "Términos de Servicio",
   h1: "Términos de Servicio",
-  lastUpdated: "Última actualización: 14 de diciembre de 2026",
+  lastUpdated: "Última actualización: 15 de diciembre de 2026",
   disclaimer: {
     title: "Aviso Importante",
     text: "Este sitio web lo gestiona Dhanushka Gunawardana, Florencia, Italia (contacto: contact@florencewithlocals.com). VisitUffizi.com es un sitio de información independiente y NO es el sitio oficial de las Galerías Uffizi. Los productos de entrada a los Uffizi de este sitio los vende la agencia de viajes independiente Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florencia (FI), Italia · IVA IT07564730484 · REA FI-712305); algunos tours se reservan a través de socios que nos pagan una comisión.",
@@ -630,24 +630,24 @@ const es: TermsContent = {
       list: [
         "Información sobre la Galería Uffizi en Florencia, Italia",
         "Consejos de viaje, guías para visitantes e información sobre obras de arte",
-        "Productos de entradas para los Uffizi vendidos directamente por Florence With Locals S.r.l. y enlaces a socios externos para visitas guiadas",
+        "Productos de entradas para los Uffizi y una visita guiada en grupo reducido vendidos directamente por Florence With Locals S.r.l., y enlaces a socios externos para otros tours",
         "Publicidad a través de Google AdSense",
         "",
         "NO estamos afiliados, respaldados o conectados oficialmente con las Gallerie degli Uffizi, el Ministerio de Cultura italiano o la ciudad de Florencia.",
       ],
     },
     {
-      title: "3. Venta de Entradas por Florence With Locals S.r.l.",
+      title: "3. Venta de Entradas y Visitas Guiadas por Florence With Locals S.r.l.",
       paragraphs: [
-        "Los productos de entradas para la Galería Uffizi ofrecidos en este sitio web (por ejemplo, la entrada con hora reservada con app guía digital o con audioguía) los vende Florence With Locals S.r.l., agencia de viajes independiente de Florencia, a través de su propio sistema de compra en línea (basado en Bokun). Al comprar uno de estos productos, su contrato es con Florence With Locals S.r.l., responsable de la confirmación de la reserva, la prestación del servicio, la atención al cliente, las cancelaciones y los reembolsos conforme a las condiciones de reserva mostradas al pagar y a la legislación italiana de consumo aplicable (Codice del Consumo, Decreto Legislativo 206/2005).",
-        "Derecho de desistimiento: nuestros productos de entrada son servicios de ocio para una fecha y una franja horaria concretas. Según el art. 59.1.n del Código del Consumo italiano (Decreto Legislativo 206/2005), no se les aplica el derecho de desistimiento de 14 días de los contratos a distancia. Las condiciones de cancelación y reembolso son las indicadas en el proceso de compra antes del pago.",
+        "Los productos de entradas para la Galería Uffizi ofrecidos en este sitio web (por ejemplo, la entrada con hora reservada con app guía digital o con audioguía) y la visita guiada a los Uffizi en grupo reducido los vende Florence With Locals S.r.l., agencia de viajes independiente de Florencia, a través de su propio sistema de compra en línea (basado en Bokun). Al comprar uno de estos productos, su contrato es con Florence With Locals S.r.l., responsable de la confirmación de la reserva, la prestación del servicio, la atención al cliente, las cancelaciones y los reembolsos conforme a las condiciones de reserva mostradas al pagar y a la legislación italiana de consumo aplicable (Codice del Consumo, Decreto Legislativo 206/2005).",
+        "Derecho de desistimiento: nuestros productos de entrada y la visita guiada son servicios de ocio para una fecha y una franja horaria concretas. Según el art. 59.1.n del Código del Consumo italiano (Decreto Legislativo 206/2005), no se les aplica el derecho de desistimiento de 14 días de los contratos a distancia. Las condiciones de cancelación y reembolso son las indicadas en el proceso de compra antes del pago.",
         "Florence With Locals S.r.l. es una agencia de viajes independiente y NO es la taquilla oficial de las Galerías Uffizi. Las entradas del museo al precio base están disponibles en el servicio oficial del museo (b-ticket.com/uffizi). Nuestros productos de entradas incluyen servicios adicionales (gestión de la reserva, contenido de guía digital y atención al cliente) y tienen el precio correspondiente; el precio mostrado es el precio total con estos servicios incluidos.",
       ],
     },
     {
       title: "4. Reserva de Tours a través de Socios y Comisiones de Afiliados",
       paragraphs: [
-        "Las visitas guiadas y algunas otras experiencias de este sitio web pueden reservarse a través de socios externos como GetYourGuide y sus operadores turísticos. Al hacer clic en uno de esos enlaces será redirigido al sitio web del socio; su contrato es con ese socio (o con el operador turístico al que representa) y se aplican los términos y condiciones del socio. No somos responsables de la prestación, los reembolsos, las cancelaciones ni la atención al cliente de las reservas realizadas con socios.",
+        "Otras visitas guiadas y algunas otras experiencias de este sitio web pueden reservarse a través de socios externos como GetYourGuide y sus operadores turísticos. Al hacer clic en uno de esos enlaces será redirigido al sitio web del socio; su contrato es con ese socio (o con el operador turístico al que representa) y se aplican los términos y condiciones del socio. No somos responsables de la prestación, los reembolsos, las cancelaciones ni la atención al cliente de las reservas realizadas con socios.",
         "VisitUffizi.com participa en los programas de afiliados de estos socios y puede recibir una comisión por las reservas realizadas a través de dichos enlaces, sin coste adicional para usted. Los precios en los sitios de los socios pueden diferir de los precios oficiales del museo.",
       ],
     },

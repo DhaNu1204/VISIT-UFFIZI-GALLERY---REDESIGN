@@ -101,7 +101,7 @@ const en: ToursPrivateContent = {
   },
   comparison: {
     h2: "Private vs. Group Tour \u2014 Honest Comparison",
-    p: 'A guided group tour costs about \u20AC49 per person. A private tour starts at \u20AC189 for the entire group. For a couple, that\'s about \u20AC95 per person \u2014 more expensive, but you get a completely personalized experience. For a family of four, it\'s about \u20AC47 per person \u2014 roughly the same as a group tour but with your own guide. For larger groups (6\u20138 people), a private tour becomes the clear value choice.',
+    p: 'A guided group tour costs about \u20AC54 per person. A private tour starts at \u20AC189 for the entire group. For a couple, that\'s about \u20AC95 per person \u2014 more expensive, but you get a completely personalized experience. For a family of four, it\'s about \u20AC47 per person \u2014 roughly the same as a group tour but with your own guide. For larger groups (6\u20138 people), a private tour becomes the clear value choice.',
   },
   bookingCtaBottom: "Book Your Private Uffizi Tour",
   faqTitle: "Frequently Asked Questions",
@@ -197,7 +197,7 @@ const it: ToursPrivateContent = {
   },
   comparison: {
     h2: "Tour privato vs. tour di gruppo \u2014 confronto onesto",
-    p: "Un tour di gruppo guidato costa circa \u20AC49 a persona. Un tour privato parte da \u20AC189 per l'intero gruppo. Per una coppia, sono circa \u20AC95 a persona \u2014 pi\u00F9 caro, ma con un'esperienza completamente personalizzata. Per una famiglia di quattro, sono circa \u20AC47 a persona \u2014 pi\u00F9 o meno come un tour di gruppo, ma con la vostra guida personale. Per gruppi pi\u00F9 numerosi (6\u20138 persone), il tour privato diventa la scelta pi\u00F9 conveniente.",
+    p: "Un tour di gruppo guidato costa circa \u20AC54 a persona. Un tour privato parte da \u20AC189 per l'intero gruppo. Per una coppia, sono circa \u20AC95 a persona \u2014 pi\u00F9 caro, ma con un'esperienza completamente personalizzata. Per una famiglia di quattro, sono circa \u20AC47 a persona \u2014 pi\u00F9 o meno come un tour di gruppo, ma con la vostra guida personale. Per gruppi pi\u00F9 numerosi (6\u20138 persone), il tour privato diventa la scelta pi\u00F9 conveniente.",
   },
   bookingCtaBottom: "Prenota il tuo tour privato agli Uffizi",
   faqTitle: "Domande frequenti",
@@ -293,7 +293,7 @@ const de: ToursPrivateContent = {
   },
   comparison: {
     h2: "Privat vs. Gruppenf\u00FChrung \u2014 ehrlicher Vergleich",
-    p: "Eine gef\u00FChrte Gruppentour kostet etwa 49 \u20AC pro Person. Eine private Tour beginnt bei 189 \u20AC f\u00FCr die gesamte Gruppe. F\u00FCr ein Paar sind das etwa 95 \u20AC pro Person \u2014 teurer, aber Sie erhalten ein v\u00F6llig individuelles Erlebnis. F\u00FCr eine vierK\u00F6pfige Familie sind es etwa 47 \u20AC pro Person \u2014 ungef\u00E4hr so viel wie eine Gruppenf\u00FChrung, aber mit Ihrem eigenen Guide. F\u00FCr gr\u00F6\u00DFere Gruppen (6\u20138 Personen) wird die private Tour zur klar besseren Wahl.",
+    p: "Eine gef\u00FChrte Gruppentour kostet etwa 54 \u20AC pro Person. Eine private Tour beginnt bei 189 \u20AC f\u00FCr die gesamte Gruppe. F\u00FCr ein Paar sind das etwa 95 \u20AC pro Person \u2014 teurer, aber Sie erhalten ein v\u00F6llig individuelles Erlebnis. F\u00FCr eine vierK\u00F6pfige Familie sind es etwa 47 \u20AC pro Person \u2014 ungef\u00E4hr so viel wie eine Gruppenf\u00FChrung, aber mit Ihrem eigenen Guide. F\u00FCr gr\u00F6\u00DFere Gruppen (6\u20138 Personen) wird die private Tour zur klar besseren Wahl.",
   },
   bookingCtaBottom: "Private Uffizi Tour jetzt buchen",
   faqTitle: "H\u00E4ufig gestellte Fragen",
@@ -389,7 +389,7 @@ const fr: ToursPrivateContent = {
   },
   comparison: {
     h2: "Visite privee vs. groupe -- comparaison honnete",
-    p: "Une visite guidee en groupe coute environ 49 EUR par personne. Une visite privee commence a 189 EUR pour le groupe entier. Pour un couple, cela fait environ 95 EUR par personne -- plus cher, mais vous beneficiez d'une experience entierement personnalisee. Pour une famille de quatre, c'est environ 47 EUR par personne -- a peu pres le meme prix qu'un tour de groupe, mais avec votre propre guide. Pour les groupes plus importants (6 a 8 personnes), la visite privee devient clairement le meilleur rapport qualite-prix.",
+    p: "Une visite guidee en groupe coute environ 54 EUR par personne. Une visite privee commence a 189 EUR pour le groupe entier. Pour un couple, cela fait environ 95 EUR par personne -- plus cher, mais vous beneficiez d'une experience entierement personnalisee. Pour une famille de quatre, c'est environ 47 EUR par personne -- a peu pres le meme prix qu'un tour de groupe, mais avec votre propre guide. Pour les groupes plus importants (6 a 8 personnes), la visite privee devient clairement le meilleur rapport qualite-prix.",
   },
   bookingCtaBottom: "Reservez votre visite privee des Offices",
   faqTitle: "Questions frequentes",
@@ -485,7 +485,7 @@ const es: ToursPrivateContent = {
   },
   comparison: {
     h2: "Tour privado vs. en grupo -- comparacion honesta",
-    p: "Un tour guiado en grupo cuesta alrededor de 49 EUR por persona. Un tour privado empieza en 189 EUR para todo el grupo. Para una pareja, eso es unos 95 EUR por persona -- mas caro, pero obtienes una experiencia completamente personalizada. Para una familia de cuatro, son unos 47 EUR por persona -- aproximadamente lo mismo que un tour de grupo pero con tu propio guia. Para grupos mas grandes (6 a 8 personas), el tour privado se convierte claramente en la mejor opcion.",
+    p: "Un tour guiado en grupo cuesta alrededor de 54 EUR por persona. Un tour privado empieza en 189 EUR para todo el grupo. Para una pareja, eso es unos 95 EUR por persona -- mas caro, pero obtienes una experiencia completamente personalizada. Para una familia de cuatro, son unos 47 EUR por persona -- aproximadamente lo mismo que un tour de grupo pero con tu propio guia. Para grupos mas grandes (6 a 8 personas), el tour privado se convierte claramente en la mejor opcion.",
   },
   bookingCtaBottom: "Reserva tu tour privado de los Uffizi",
   faqTitle: "Preguntas frecuentes",

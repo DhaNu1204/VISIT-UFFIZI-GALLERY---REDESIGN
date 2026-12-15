@@ -27,7 +27,7 @@ const PRICE_ROWS: Record<string, PriceRow[]> = {
     { type: "PassePartout 5 Days", price: "€40", notes: "Uffizi, Pitti, Boboli & Bardini — Uffizi first" },
     { type: "Timed-Entry Ticket + Guide-Book App", price: "From €26", notes: "Reserved entry time" },
     { type: "Timed-Entry Ticket + Audio Guide", price: "From €49", notes: "Reserved entry time" },
-    { type: "Guided Tour + Entry", price: "From €49", notes: "2-hour expert tour" },
+    { type: "Guided Tour + Entry", price: "From €54.26", notes: "90-minute small-group tour" },
   ],
   it: [
     { type: "Biglietto Online", price: "€29", notes: "Prenotato in anticipo" },
@@ -39,7 +39,7 @@ const PRICE_ROWS: Record<string, PriceRow[]> = {
     { type: "PassePartout 5 Giorni", price: "€40", notes: "Uffizi, Pitti, Boboli e Bardini — Uffizi per primo" },
     { type: "Biglietto con Orario + App Guida", price: "Da €26", notes: "Orario di ingresso riservato" },
     { type: "Biglietto con Orario + Audioguida", price: "Da €49", notes: "Orario di ingresso riservato" },
-    { type: "Visita Guidata + Ingresso", price: "Da €49", notes: "Tour di 2 ore" },
+    { type: "Visita Guidata + Ingresso", price: "Da €54,26", notes: "Tour di 90 minuti in piccolo gruppo" },
   ],
   de: [
     { type: "Online-Ticket", price: "€29", notes: "Im Voraus gebucht" },
@@ -51,7 +51,7 @@ const PRICE_ROWS: Record<string, PriceRow[]> = {
     { type: "PassePartout 5 Tage", price: "€40", notes: "Uffizien, Pitti, Boboli & Bardini — Uffizien zuerst" },
     { type: "Ticket mit Zeitfenster + Guide-App", price: "Ab €26", notes: "Reservierte Eintrittszeit" },
     { type: "Ticket mit Zeitfenster + Audioguide", price: "Ab €49", notes: "Reservierte Eintrittszeit" },
-    { type: "Führung + Eintritt", price: "Ab €49", notes: "2-stündige Expertenführung" },
+    { type: "Führung + Eintritt", price: "Ab €54,26", notes: "90-minütige Kleingruppen-Führung" },
   ],
   es: [
     { type: "Entrada Online", price: "€29", notes: "Reservada con antelación" },
@@ -63,7 +63,7 @@ const PRICE_ROWS: Record<string, PriceRow[]> = {
     { type: "PassePartout 5 Días", price: "€40", notes: "Uffizi, Pitti, Boboli y Bardini — Uffizi primero" },
     { type: "Entrada con Hora Reservada + App Guía", price: "Desde €26", notes: "Hora de entrada reservada" },
     { type: "Entrada con Hora Reservada + Audioguía", price: "Desde €49", notes: "Hora de entrada reservada" },
-    { type: "Visita Guiada + Entrada", price: "Desde €49", notes: "Visita de 2 horas" },
+    { type: "Visita Guiada + Entrada", price: "Desde €54,26", notes: "Visita de 90 minutos en grupo reducido" },
   ],
   fr: [
     { type: "Billet en Ligne", price: "€29", notes: "Réservé à l'avance" },
@@ -75,7 +75,7 @@ const PRICE_ROWS: Record<string, PriceRow[]> = {
     { type: "PassePartout 5 Jours", price: "€40", notes: "Offices, Pitti, Boboli & Bardini — Offices en premier" },
     { type: "Billet à Horaire Réservé + Appli Guide", price: "Dès €26", notes: "Heure d'entrée réservée" },
     { type: "Billet à Horaire Réservé + Audioguide", price: "Dès €49", notes: "Heure d'entrée réservée" },
-    { type: "Visite Guidée + Entrée", price: "Dès €49", notes: "Visite de 2 heures" },
+    { type: "Visite Guidée + Entrée", price: "Dès €54,26", notes: "Visite de 90 minutes en petit groupe" },
   ],
 };
 

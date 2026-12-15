@@ -189,7 +189,7 @@ const en: TwoHoursContent = {
     },
     {
       q: "Should I get a guided tour or go alone?",
-      a: "Both work well. A guided tour (about 2 hours, from \u20ac49) adds expert context that transforms the experience. Going solo with this itinerary gives you flexibility and saves money. First-time visitors benefit most from a guide.",
+      a: "Both work well. A guided tour (90 minutes, from \u20ac54.26) adds expert context that transforms the experience. Going solo with this itinerary gives you flexibility and saves money. First-time visitors benefit most from a guide.",
     },
     {
       q: "What if I want to see more than the highlights?",
@@ -359,7 +359,7 @@ const it: TwoHoursContent = {
     },
     {
       q: "Meglio una visita guidata o andare da soli?",
-      a: "Entrambe le opzioni funzionano bene. Una visita guidata (circa 2 ore, da €49) aggiunge il contesto di un esperto che trasforma l'esperienza. Andare da soli con questo itinerario offre flessibilità e risparmio. Chi visita per la prima volta trae il massimo beneficio da una guida.",
+      a: "Entrambe le opzioni funzionano bene. Una visita guidata (90 minuti, da €54,26) aggiunge il contesto di un esperto che trasforma l'esperienza. Andare da soli con questo itinerario offre flessibilità e risparmio. Chi visita per la prima volta trae il massimo beneficio da una guida.",
     },
     {
       q: "E se voglio vedere più dei soli capolavori principali?",
@@ -529,7 +529,7 @@ const de: TwoHoursContent = {
     },
     {
       q: "Fuehrung oder allein?",
-      a: "Beides funktioniert. Eine Fuehrung (ca. 2 Stunden, ab €49) bietet Expertenkontext. Allein mit diesem Plan bietet Flexibilitaet und spart Geld.",
+      a: "Beides funktioniert. Eine Fuehrung (90 Minuten, ab €54,26) bietet Expertenkontext. Allein mit diesem Plan bietet Flexibilitaet und spart Geld.",
     },
     {
       q: "Was wenn ich mehr sehen moechte?",
@@ -691,7 +691,7 @@ const fr: TwoHoursContent = {
   faq: [
     { q: "Peut-on voir les Offices en 2 heures ?", a: "Oui — avec un parcours planifie. Ce parcours couvre Giotto, Botticelli, Leonard, Michel-Ange, Raphael, Titien et Le Caravage." },
     { q: "A quelle heure arriver ?", a: "Le creneau de 8h15 est ideal. Galerie presque vide la premiere heure. Fin d'apres-midi (16h+) en deuxieme choix." },
-    { q: "Visite guidee ou libre ?", a: "Les deux fonctionnent. Guidee (~2h, des €49) pour le contexte expert. Libre avec cet itineraire pour la flexibilite." },
+    { q: "Visite guidee ou libre ?", a: "Les deux fonctionnent. Guidee (90 min, des €54,26) pour le contexte expert. Libre avec cet itineraire pour la flexibilite." },
     { q: "Et si je veux voir plus ?", a: "Prevoyez 3-4 heures. Les Offices ont 101 salles avec des milliers d'oeuvres." },
     { q: "Combien coutent les billets ?", a: "€25 le jour meme ou €29 en reservant a l'avance (les €4 d'ecart sont les frais de reservation). UE 18-25 : €2. Moins de 18 : gratuit." },
     { q: "Quelle entree utiliser ?", a: "Tout le monde entre par la Porte 1, cote est. Pas d'entree coupe-file separee ni de bon a echanger : votre QR code recu par e-mail et le controle de securite suffisent. La Porte 3 est fermee." },
@@ -837,7 +837,7 @@ const es: TwoHoursContent = {
   faq: [
     { q: "Se pueden ver los Uffizi en 2 horas?", a: "Si — con un recorrido planificado. Cubre Giotto, Botticelli, Leonardo, Miguel Angel, Rafael, Tiziano y Caravaggio." },
     { q: "A que hora llegar?", a: "La franja de las 8:15 es ideal. Galeria casi vacia la primera hora. Tarde (16:00+) en segundo lugar." },
-    { q: "Visita guiada o por libre?", a: "Ambas funcionan. Guiada (~2h, desde €49) para contexto experto. Por libre con este itinerario para flexibilidad." },
+    { q: "Visita guiada o por libre?", a: "Ambas funcionan. Guiada (90 min, desde €54,26) para contexto experto. Por libre con este itinerario para flexibilidad." },
     { q: "Y si quiero ver mas?", a: "Planifica 3-4 horas. Los Uffizi tienen 101 salas con miles de obras." },
     { q: "Cuanto cuestan las entradas?", a: "€25 el mismo dia o €29 reservando por anticipado (los €4 de diferencia son los gastos de reserva). UE 18-25: €2. Menores de 18: gratis." },
     { q: "Que entrada uso?", a: "Todo el mundo entra por la Puerta 1, lado este. No hay entrada sin colas separada ni bono que canjear: basta con el codigo QR del correo y el control de seguridad. La Puerta 3 esta cerrada." },

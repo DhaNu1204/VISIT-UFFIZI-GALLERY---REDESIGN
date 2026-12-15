@@ -8,6 +8,8 @@ import GetYourGuideWidget from "@/components/ui/GetYourGuideWidget";
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import Hreflang from "@/components/seo/Hreflang";
 import StickyMobileCTA from "@/components/ui/StickyMobileCTA";
+import { guidedTourLink, guidedTourPrice } from "@/lib/links";
+import { getToursGuidedContent } from "@/data/content/tours-guided";
 import { DisplayAd } from "@/components/ads";
 import { getToursContent } from "@/data/content/tours";
 
@@ -50,6 +52,7 @@ export default async function ToursPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
   const c = getToursContent(locale);
+  const tour = getToursGuidedContent(locale).tourDetails;
 
   return (
     <>
@@ -145,10 +148,10 @@ export default async function ToursPage({ params }: Props) {
         <BookingCard
           type="tour"
           title={c.bookingCtaTitle}
-          price="49"
-          link="https://www.getyourguide.com/florence-l32/florence-uffizi-gallery-guided-tour-with-vasari-corridor-t1142368/?partner_id=Z35Q282&utm_medium=online_publisher&cmp=visit_uffizi_tour_page"
-          duration="2 hours"
-          includes="Reserved timed entry, licensed guide, headsets"
+          price={guidedTourPrice(locale)}
+          link={guidedTourLink(locale)}
+          duration={tour.duration.value}
+          includes={tour.includes.value}
         />
 
         <FAQ title={c.faqTitle} items={c.faq} />
@@ -162,8 +165,8 @@ export default async function ToursPage({ params }: Props) {
 
       <StickyMobileCTA
         label={c.bookingCtaTitle}
-        price="49"
-        link="https://www.getyourguide.com/florence-l32/florence-uffizi-gallery-guided-tour-with-vasari-corridor-t1142368/?partner_id=Z35Q282&utm_medium=online_publisher&cmp=visit_uffizi_tour_page"
+        price={guidedTourPrice(locale)}
+        link={guidedTourLink(locale)}
       />
     </>
   );

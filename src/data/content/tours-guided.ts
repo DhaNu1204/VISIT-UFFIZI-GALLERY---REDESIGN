@@ -37,7 +37,7 @@ const en: ToursGuidedContent = {
   meta: {
     title: "Uffizi Gallery Guided Tour 2026 | Expert-Led, Timed Entry",
     description:
-      "Join a small-group Uffizi guided tour with a licensed Florentine art historian. Reserved timed entry, see Botticelli, Leonardo & Michelangelo. From \u20AC49.",
+      "Join a small-group Uffizi guided tour with a licensed Florentine art historian. Reserved timed entry, see Botticelli, Leonardo & Michelangelo. From \u20AC54.26.",
   },
   breadcrumbs: {
     tours: "Tours",
@@ -79,23 +79,23 @@ const en: ToursGuidedContent = {
   },
   tourDetails: {
     h2: "Tour Details",
-    duration: { label: "Duration", value: "Approximately 2 hours" },
-    groupSize: { label: "Group Size", value: "Maximum 15 people" },
+    duration: { label: "Duration", value: "1 hour 30 minutes" },
+    groupSize: { label: "Group Size", value: "Maximum 9 people" },
     languages: {
       label: "Languages",
-      value: "English, Italian, Spanish, French, German",
+      value: "English; Spanish and Italian on selected dates",
     },
     meetingPoint: {
       label: "Meeting Point",
-      value: "Piazza della Signoria (exact location sent after booking)",
+      value: "Leonardo da Vinci statue, Piazzale degli Uffizi (the courtyard, not Door 1)",
     },
     includes: {
       label: "Includes",
-      value: "Reserved timed-entry ticket, licensed guide, audio headsets",
+      value: "Reserved timed-entry ticket, licensed guide",
     },
     cancellation: {
       label: "Cancellation",
-      value: "Free up to 24 hours before",
+      value: "Free if you cancel more than 1 day before the tour; no refund after that",
     },
   },
   guides: {
@@ -105,8 +105,8 @@ const en: ToursGuidedContent = {
   tips: {
     h2: "Tips for Your Tour",
     items: [
-      "Arrive 10-15 minutes before the meeting time",
-      "Wear comfortable shoes \u2014 you'll be standing and walking for 2 hours",
+      "Arrive at least 15 minutes before the start — the group enters together and latecomers may not be able to join",
+      "Wear comfortable shoes \u2014 you'll be standing and walking for about 90 minutes",
       "Bring your charged phone \u2014 you'll want to take photos",
       "Don't bring large bags \u2014 they must be checked and can delay your entry",
       "After the tour, stay to explore rooms your guide didn't cover \u2014 your ticket lets you stay until closing",
@@ -117,19 +117,19 @@ const en: ToursGuidedContent = {
   faq: [
     {
       q: "How big is the tour group?",
-      a: "Groups are limited to 15 people maximum. This ensures everyone can hear the guide clearly and see the artworks without crowding. Audio headsets are provided so you can hear the guide even when standing at the back.",
+      a: "Groups are limited to 9 people, so it's easier to hear the guide and see the artworks.",
     },
     {
       q: "Can I explore on my own after the guided tour?",
-      a: "Yes! After the 2-hour guided portion ends, you're free to stay in the Uffizi as long as you want. Many visitors spend an additional 1-2 hours exploring rooms the tour didn't cover.",
+      a: "Yes! After the 90-minute guided portion ends, you're free to stay in the Uffizi as long as you want. Many visitors spend an additional 1-2 hours exploring rooms the tour didn't cover.",
     },
     {
       q: "Is this tour suitable for children?",
-      a: "Children are welcome, but the standard guided tour is designed for adults. For families with young children, consider a private tour where the guide can adapt content and pacing. Children under 18 enter free but must be accompanied by an adult.",
+      a: "Children are welcome, but the standard guided tour is designed for adults. For families with young children, consider a private tour where the guide can adapt content and pacing. Museum entry is free for under-18s, but a child's place on this tour is charged: the price is shown at checkout. Children must be accompanied by an adult.",
     },
     {
       q: "What happens if it rains?",
-      a: "The tour is entirely indoors, so rain doesn't affect the experience. You'll meet your guide outside at Piazza della Signoria, so bring an umbrella for the brief outdoor meeting point \u2014 then it's straight inside.",
+      a: "The tour is entirely indoors, so rain doesn't affect the experience. You'll meet your guide outside in Piazzale degli Uffizi, so bring an umbrella for the brief outdoor meeting point \u2014 then it's straight inside.",
     },
   ],
 };
@@ -138,7 +138,7 @@ const it: ToursGuidedContent = {
   meta: {
     title: "Visita Guidata Uffizi 2026 | Guida Esperta, Orario Riservato",
     description:
-      "Visita guidata agli Uffizi in piccolo gruppo con storico dell'arte fiorentino. Ingresso a orario prestabilito: Botticelli, Leonardo e Michelangelo. Da \u20AC49.",
+      "Visita guidata agli Uffizi in piccolo gruppo con storico dell'arte fiorentino. Ingresso a orario prestabilito: Botticelli, Leonardo e Michelangelo. Da \u20AC54,26.",
   },
   breadcrumbs: {
     tours: "Tour",
@@ -180,23 +180,23 @@ const it: ToursGuidedContent = {
   },
   tourDetails: {
     h2: "Dettagli del Tour",
-    duration: { label: "Durata", value: "Circa 2 ore" },
-    groupSize: { label: "Gruppo", value: "Massimo 15 persone" },
+    duration: { label: "Durata", value: "1 ora e 30 minuti" },
+    groupSize: { label: "Gruppo", value: "Massimo 9 persone" },
     languages: {
       label: "Lingue",
-      value: "Italiano, inglese, spagnolo, francese, tedesco",
+      value: "Inglese; italiano e spagnolo in date selezionate",
     },
     meetingPoint: {
       label: "Punto d'incontro",
-      value: "Piazza della Signoria (posizione esatta inviata dopo la prenotazione)",
+      value: "Statua di Leonardo da Vinci, Piazzale degli Uffizi (nel cortile, non alla Porta 1)",
     },
     includes: {
       label: "Include",
-      value: "Biglietto a orario prestabilito, guida abilitata, auricolari",
+      value: "Biglietto a orario prestabilito, guida abilitata",
     },
     cancellation: {
       label: "Cancellazione",
-      value: "Gratuita fino a 24 ore prima",
+      value: "Gratuita se cancelli più di 1 giorno prima del tour; dopo, nessun rimborso",
     },
   },
   guides: {
@@ -206,8 +206,8 @@ const it: ToursGuidedContent = {
   tips: {
     h2: "Consigli per la Visita",
     items: [
-      "Arriva 10-15 minuti prima dell'orario di incontro",
-      "Indossa scarpe comode \u2014 starai in piedi e camminerai per 2 ore",
+      "Arriva almeno 15 minuti prima dell'inizio — il gruppo entra insieme e chi è in ritardo potrebbe non potersi unire",
+      "Indossa scarpe comode \u2014 starai in piedi e camminerai per circa 90 minuti",
       "Porta il telefono carico \u2014 vorrai scattare foto",
       "Non portare borse grandi \u2014 vanno lasciate al guardaroba e possono ritardare l'ingresso",
       "Dopo il tour, fermati a esplorare le sale non coperte dalla guida \u2014 il biglietto ti permette di restare fino alla chiusura",
@@ -218,19 +218,19 @@ const it: ToursGuidedContent = {
   faq: [
     {
       q: "Quante persone ci sono nel gruppo?",
-      a: "I gruppi sono limitati a massimo 15 persone. Questo garantisce che tutti possano sentire la guida chiaramente e vedere le opere senza ressa. Vengono forniti auricolari per sentire la guida anche stando in fondo al gruppo.",
+      a: "I gruppi sono limitati a 9 persone, così è più facile sentire la guida e vedere le opere.",
     },
     {
       q: "Posso esplorare per conto mio dopo la visita guidata?",
-      a: "Certo! Al termine delle 2 ore di visita guidata, sei libero di restare agli Uffizi quanto vuoi. Molti visitatori trascorrono 1-2 ore aggiuntive esplorando le sale non coperte dal tour.",
+      a: "Certo! Al termine dei 90 minuti di visita guidata, sei libero di restare agli Uffizi quanto vuoi. Molti visitatori trascorrono 1-2 ore aggiuntive esplorando le sale non coperte dal tour.",
     },
     {
       q: "Il tour \u00E8 adatto ai bambini?",
-      a: "I bambini sono i benvenuti, ma il tour guidato standard \u00E8 pensato per gli adulti. Per le famiglie con bambini piccoli, consigliamo un tour privato in cui la guida pu\u00F2 adattare contenuti e ritmo. I minori di 18 anni entrano gratis ma devono essere accompagnati da un adulto.",
+      a: "I bambini sono i benvenuti, ma il tour guidato standard \u00E8 pensato per gli adulti. Per le famiglie con bambini piccoli, consigliamo un tour privato in cui la guida pu\u00F2 adattare contenuti e ritmo. L'ingresso al museo è gratuito sotto i 18 anni, ma il posto di un bambino in questo tour si paga: il prezzo è indicato al checkout. I minori devono essere accompagnati da un adulto.",
     },
     {
       q: "Cosa succede se piove?",
-      a: "Il tour si svolge interamente al coperto, quindi la pioggia non influisce sull'esperienza. Incontrerai la guida all'aperto in Piazza della Signoria, quindi porta un ombrello per il breve momento all'esterno \u2014 poi si entra subito dentro.",
+      a: "Il tour si svolge interamente al coperto, quindi la pioggia non influisce sull'esperienza. Incontrerai la guida all'aperto in Piazzale degli Uffizi, quindi porta un ombrello per il breve momento all'esterno \u2014 poi si entra subito dentro.",
     },
   ],
 };
@@ -239,7 +239,7 @@ const de: ToursGuidedContent = {
   meta: {
     title: "Geführte Uffizi Tour 2026 | Führung mit Zeitfenster-Ticket",
     description:
-      "Geführte Uffizi Galerie Tour in Kleingruppe mit lizenziertem Florentiner Kunsthistoriker. Mit Zeitfenster-Ticket: Botticelli, Leonardo & Michelangelo. Ab 49 €.",
+      "Geführte Uffizi Galerie Tour in Kleingruppe mit lizenziertem Florentiner Kunsthistoriker. Mit Zeitfenster-Ticket: Botticelli, Leonardo & Michelangelo. Ab 54,26 €.",
   },
   breadcrumbs: {
     tours: "Touren",
@@ -281,23 +281,23 @@ const de: ToursGuidedContent = {
   },
   tourDetails: {
     h2: "Tour-Details",
-    duration: { label: "Dauer", value: "Etwa 2 Stunden" },
-    groupSize: { label: "Gruppengröße", value: "Maximal 15 Personen" },
+    duration: { label: "Dauer", value: "1 Stunde 30 Minuten" },
+    groupSize: { label: "Gruppengröße", value: "Maximal 9 Personen" },
     languages: {
       label: "Sprachen",
-      value: "Deutsch, Englisch, Italienisch, Spanisch, Französisch",
+      value: "Englisch; Spanisch und Italienisch an ausgewählten Terminen",
     },
     meetingPoint: {
       label: "Treffpunkt",
-      value: "Piazza della Signoria (genauer Standort wird nach der Buchung mitgeteilt)",
+      value: "Leonardo-da-Vinci-Statue, Piazzale degli Uffizi (im Hof, nicht Eingang 1)",
     },
     includes: {
       label: "Inklusive",
-      value: "Ticket mit Zeitfenster, lizenzierter Guide, Audio-Headsets",
+      value: "Ticket mit Zeitfenster, lizenzierter Guide",
     },
     cancellation: {
       label: "Stornierung",
-      value: "Kostenlos bis 24 Stunden vorher",
+      value: "Kostenlos bei Stornierung mehr als 1 Tag vor der Tour; danach keine Erstattung",
     },
   },
   guides: {
@@ -307,8 +307,8 @@ const de: ToursGuidedContent = {
   tips: {
     h2: "Tipps für Ihren Besuch",
     items: [
-      "Seien Sie 10–15 Minuten vor der vereinbarten Treffzeit vor Ort",
-      "Tragen Sie bequeme Schuhe — Sie werden 2 Stunden lang stehen und gehen",
+      "Seien Sie mindestens 15 Minuten vor Beginn vor Ort — die Gruppe geht gemeinsam hinein, Nachzügler können eventuell nicht mehr teilnehmen",
+      "Tragen Sie bequeme Schuhe — Sie werden etwa 90 Minuten lang stehen und gehen",
       "Bringen Sie Ihr aufgeladenes Handy mit — Sie werden fotografieren wollen",
       "Verzichten Sie auf große Taschen — diese müssen abgegeben werden und können den Einlass verzögern",
       "Bleiben Sie nach der Führung, um Säle zu erkunden, die Ihr Guide nicht behandelt hat — Ihr Ticket gilt bis zur Schließung",
@@ -319,19 +319,19 @@ const de: ToursGuidedContent = {
   faq: [
     {
       q: "Wie groß ist die Gruppe bei der Führung?",
-      a: "Gruppen sind auf maximal 15 Personen begrenzt. So kann jeder den Guide klar verstehen und die Kunstwerke ohne Gedränge betrachten. Audio-Headsets werden bereitgestellt, damit Sie den Guide auch vom hinteren Teil der Gruppe aus hören.",
+      a: "Gruppen sind auf 9 Personen begrenzt. So verstehen Sie den Guide leichter und sehen die Kunstwerke besser.",
     },
     {
       q: "Kann ich nach der Führung auf eigene Faust weiter erkunden?",
-      a: "Ja, selbstverständlich! Nach dem zweistündigen geführten Teil können Sie so lange in den Uffizien bleiben, wie Sie möchten. Viele Besucher verbringen noch 1–2 zusätzliche Stunden in Sälen, die der Rundgang nicht abgedeckt hat.",
+      a: "Ja, selbstverständlich! Nach dem 90-minütigen geführten Teil können Sie so lange in den Uffizien bleiben, wie Sie möchten. Viele Besucher verbringen noch 1–2 zusätzliche Stunden in Sälen, die der Rundgang nicht abgedeckt hat.",
     },
     {
       q: "Ist die Tour für Kinder geeignet?",
-      a: "Kinder sind willkommen, allerdings ist die reguläre Gruppenführung auf Erwachsene ausgelegt. Für Familien mit kleinen Kindern empfehlen wir eine Privatführung, bei der der Guide Inhalte und Tempo anpassen kann. Kinder und Jugendliche unter 18 Jahren haben freien Eintritt, müssen aber von einem Erwachsenen begleitet werden.",
+      a: "Kinder sind willkommen, allerdings ist die reguläre Gruppenführung auf Erwachsene ausgelegt. Für Familien mit kleinen Kindern empfehlen wir eine Privatführung, bei der der Guide Inhalte und Tempo anpassen kann. Der Museumseintritt ist unter 18 Jahren frei, der Platz eines Kindes bei dieser Tour ist jedoch kostenpflichtig: Der Preis wird im Checkout angezeigt. Kinder müssen von einem Erwachsenen begleitet werden.",
     },
     {
       q: "Was passiert bei Regen?",
-      a: "Die Tour findet vollständig in Innenräumen statt, Regen beeinträchtigt das Erlebnis also nicht. Sie treffen Ihren Guide draußen an der Piazza della Signoria — bringen Sie für diesen kurzen Moment im Freien einen Regenschirm mit, danach geht es direkt hinein.",
+      a: "Die Tour findet vollständig in Innenräumen statt, Regen beeinträchtigt das Erlebnis also nicht. Sie treffen Ihren Guide draußen auf dem Piazzale degli Uffizi — bringen Sie für diesen kurzen Moment im Freien einen Regenschirm mit, danach geht es direkt hinein.",
     },
   ],
 };
@@ -340,7 +340,7 @@ const fr: ToursGuidedContent = {
   meta: {
     title: "Visite Guidee Offices 2026 | Avec Expert, Horaire Reserve",
     description:
-      "Visite guidee des Offices en petit groupe avec historien de l'art florentin agree. Billet a horaire reserve : Botticelli, Leonard de Vinci, Michel-Ange. Des 49 EUR.",
+      "Visite guidee des Offices en petit groupe avec historien de l'art florentin agree. Billet a horaire reserve : Botticelli, Leonard de Vinci, Michel-Ange. Des 54,26 EUR.",
   },
   breadcrumbs: {
     tours: "Visites",
@@ -382,23 +382,23 @@ const fr: ToursGuidedContent = {
   },
   tourDetails: {
     h2: "Details de la Visite",
-    duration: { label: "Duree", value: "Environ 2 heures" },
-    groupSize: { label: "Taille du groupe", value: "15 personnes maximum" },
+    duration: { label: "Duree", value: "1 h 30" },
+    groupSize: { label: "Taille du groupe", value: "9 personnes maximum" },
     languages: {
       label: "Langues",
-      value: "Francais, anglais, italien, espagnol, allemand",
+      value: "Anglais ; espagnol et italien a certaines dates",
     },
     meetingPoint: {
       label: "Point de rendez-vous",
-      value: "Piazza della Signoria (emplacement exact communique apres la reservation)",
+      value: "Statue de Leonard de Vinci, Piazzale degli Uffizi (dans la cour, pas a la Porte 1)",
     },
     includes: {
       label: "Inclus",
-      value: "Billet a horaire reserve, guide agree, casques audio",
+      value: "Billet a horaire reserve, guide agree",
     },
     cancellation: {
       label: "Annulation",
-      value: "Gratuite jusqu'a 24 heures avant",
+      value: "Gratuite si vous annulez plus d'un jour avant la visite ; aucun remboursement ensuite",
     },
   },
   guides: {
@@ -408,8 +408,8 @@ const fr: ToursGuidedContent = {
   tips: {
     h2: "Conseils pour votre visite",
     items: [
-      "Arrivez 10 a 15 minutes avant l'heure du rendez-vous",
-      "Portez des chaussures confortables -- vous serez debout et marcherez pendant 2 heures",
+      "Arrivez au moins 15 minutes avant le debut -- le groupe entre ensemble et les retardataires risquent de ne pas pouvoir le rejoindre",
+      "Portez des chaussures confortables -- vous serez debout et marcherez pendant environ 90 minutes",
       "Apportez votre telephone charge -- vous voudrez prendre des photos",
       "N'apportez pas de grands sacs -- ils doivent etre deposes au vestiaire et peuvent retarder votre entree",
       "Apres la visite, restez pour explorer les salles non couvertes par le guide -- votre billet vous permet de rester jusqu'a la fermeture",
@@ -420,19 +420,19 @@ const fr: ToursGuidedContent = {
   faq: [
     {
       q: "Quelle est la taille du groupe pour la visite guidee ?",
-      a: "Les groupes sont limites a 15 personnes maximum. Cela garantit que chacun puisse entendre le guide clairement et voir les oeuvres sans cohue. Des casques audio sont fournis pour entendre le guide meme depuis l'arriere du groupe.",
+      a: "Les groupes sont limites a 9 personnes : il est plus facile d'entendre le guide et de voir les oeuvres.",
     },
     {
       q: "Puis-je explorer par moi-meme apres la visite guidee ?",
-      a: "Bien sur ! A la fin des 2 heures de visite guidee, vous etes libre de rester aux Offices aussi longtemps que vous le souhaitez. De nombreux visiteurs passent 1 a 2 heures supplementaires a explorer les salles non couvertes par la visite.",
+      a: "Bien sur ! A la fin des 90 minutes de visite guidee, vous etes libre de rester aux Offices aussi longtemps que vous le souhaitez. De nombreux visiteurs passent 1 a 2 heures supplementaires a explorer les salles non couvertes par la visite.",
     },
     {
       q: "Cette visite est-elle adaptee aux enfants ?",
-      a: "Les enfants sont les bienvenus, mais la visite guidee standard est concue pour les adultes. Pour les familles avec de jeunes enfants, envisagez une visite privee ou le guide peut adapter le contenu et le rythme. Les moins de 18 ans entrent gratuitement mais doivent etre accompagnes d'un adulte.",
+      a: "Les enfants sont les bienvenus, mais la visite guidee standard est concue pour les adultes. Pour les familles avec de jeunes enfants, envisagez une visite privee ou le guide peut adapter le contenu et le rythme. L'entree du musee est gratuite pour les moins de 18 ans, mais la place d'un enfant dans cette visite est payante : le prix est indique lors de la commande. Les enfants doivent etre accompagnes d'un adulte.",
     },
     {
       q: "Que se passe-t-il s'il pleut ?",
-      a: "La visite se deroule entierement en interieur, la pluie n'affecte donc pas l'experience. Vous retrouverez votre guide en exterieur sur la Piazza della Signoria -- prevoyez un parapluie pour ce bref moment dehors, puis c'est directement a l'interieur.",
+      a: "La visite se deroule entierement en interieur, la pluie n'affecte donc pas l'experience. Vous retrouverez votre guide en exterieur sur le Piazzale degli Uffizi -- prevoyez un parapluie pour ce bref moment dehors, puis c'est directement a l'interieur.",
     },
   ],
 };
@@ -441,7 +441,7 @@ const es: ToursGuidedContent = {
   meta: {
     title: "Visita Guiada Uffizi 2026 | Con Experto, Hora Reservada",
     description:
-      "Visita guiada a la Galeria Uffizi en grupo reducido con historiador del arte. Entrada con hora reservada: Botticelli, Leonardo y Miguel Angel. Desde 49\u20AC.",
+      "Visita guiada a la Galeria Uffizi en grupo reducido con historiador del arte. Entrada con hora reservada: Botticelli, Leonardo y Miguel Angel. Desde 54,26\u20AC.",
   },
   breadcrumbs: {
     tours: "Tours",
@@ -483,23 +483,23 @@ const es: ToursGuidedContent = {
   },
   tourDetails: {
     h2: "Detalles del Tour",
-    duration: { label: "Duracion", value: "Aproximadamente 2 horas" },
-    groupSize: { label: "Tamano del grupo", value: "Maximo 15 personas" },
+    duration: { label: "Duracion", value: "1 hora y 30 minutos" },
+    groupSize: { label: "Tamano del grupo", value: "Maximo 9 personas" },
     languages: {
       label: "Idiomas",
-      value: "Espanol, ingles, italiano, frances, aleman",
+      value: "Ingles; espanol e italiano en fechas seleccionadas",
     },
     meetingPoint: {
       label: "Punto de encuentro",
-      value: "Piazza della Signoria (ubicacion exacta enviada tras la reserva)",
+      value: "Estatua de Leonardo da Vinci, Piazzale degli Uffizi (en el patio, no en la Puerta 1)",
     },
     includes: {
       label: "Incluye",
-      value: "Entrada con hora reservada, guia autorizado, auriculares de audio",
+      value: "Entrada con hora reservada, guia autorizado",
     },
     cancellation: {
       label: "Cancelacion",
-      value: "Gratuita hasta 24 horas antes",
+      value: "Gratuita si cancelas mas de 1 dia antes del tour; despues, sin reembolso",
     },
   },
   guides: {
@@ -509,8 +509,8 @@ const es: ToursGuidedContent = {
   tips: {
     h2: "Consejos para tu visita",
     items: [
-      "Llega 10-15 minutos antes de la hora de encuentro",
-      "Lleva calzado comodo -- estaras de pie y caminando durante 2 horas",
+      "Llega al menos 15 minutos antes del inicio -- el grupo entra junto y quien llegue tarde quiza no pueda unirse",
+      "Lleva calzado comodo -- estaras de pie y caminando durante unos 90 minutos",
       "Trae tu telefono cargado -- querras hacer fotos",
       "No traigas bolsas grandes -- deben dejarse en el guardarropa y pueden retrasar tu entrada",
       "Despues del tour, quedate a explorar las salas que tu guia no cubrio -- tu entrada te permite permanecer hasta el cierre",
@@ -521,19 +521,19 @@ const es: ToursGuidedContent = {
   faq: [
     {
       q: "Cual es el tamano del grupo en la visita guiada?",
-      a: "Los grupos estan limitados a un maximo de 15 personas. Esto garantiza que todos puedan escuchar al guia con claridad y ver las obras sin aglomeraciones. Se proporcionan auriculares de audio para que puedas escuchar al guia incluso desde la parte trasera del grupo.",
+      a: "Los grupos estan limitados a 9 personas, asi es mas facil escuchar al guia y ver las obras.",
     },
     {
       q: "Puedo explorar por mi cuenta despues de la visita guiada?",
-      a: "Por supuesto! Tras las 2 horas de visita guiada, eres libre de quedarte en los Uffizi todo el tiempo que quieras. Muchos visitantes dedican 1-2 horas adicionales a explorar salas que el tour no cubrio.",
+      a: "Por supuesto! Tras los 90 minutos de visita guiada, eres libre de quedarte en los Uffizi todo el tiempo que quieras. Muchos visitantes dedican 1-2 horas adicionales a explorar salas que el tour no cubrio.",
     },
     {
       q: "Es adecuado este tour para ninos?",
-      a: "Los ninos son bienvenidos, pero la visita guiada estandar esta disenada para adultos. Para familias con ninos pequenos, considera un tour privado donde el guia pueda adaptar el contenido y el ritmo. Los menores de 18 anos entran gratis, pero deben ir acompanados de un adulto.",
+      a: "Los ninos son bienvenidos, pero la visita guiada estandar esta disenada para adultos. Para familias con ninos pequenos, considera un tour privado donde el guia pueda adaptar el contenido y el ritmo. La entrada al museo es gratuita para menores de 18 anos, pero la plaza de un nino en este tour se paga: el precio aparece al hacer la reserva. Los ninos deben ir acompanados de un adulto.",
     },
     {
       q: "Que pasa si llueve?",
-      a: "El tour se realiza completamente en interiores, asi que la lluvia no afecta la experiencia. Te encontraras con tu guia al aire libre en la Piazza della Signoria -- lleva un paraguas para ese breve momento en el exterior y luego se entra directamente.",
+      a: "El tour se realiza completamente en interiores, asi que la lluvia no afecta la experiencia. Te encontraras con tu guia al aire libre en el Piazzale degli Uffizi -- lleva un paraguas para ese breve momento en el exterior y luego se entra directamente.",
     },
   ],
 };
