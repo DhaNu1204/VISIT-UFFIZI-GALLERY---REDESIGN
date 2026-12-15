@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import BookingCard from "@/components/ui/BookingCard";
+import { guidedTourLink, guidedTourPrice } from "@/lib/links";
+import { getToursGuidedContent } from "@/data/content/tours-guided";
 import FAQ from "@/components/ui/FAQ";
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import Hreflang from "@/components/seo/Hreflang";
@@ -96,6 +98,7 @@ export default async function BlogPostPage({ params }: Props) {
   if (!post) notFound();
 
   const c = getBlogPageContent(locale);
+  const guidedTour = getToursGuidedContent(locale);
 
   // Related posts (exclude current, take 3)
   const related = getLocalizedBlogPosts(locale)
@@ -103,16 +106,17 @@ export default async function BlogPostPage({ params }: Props) {
     .slice(0, 3);
 
   /* On free-entry guides the paid entry ticket is the wrong pitch — entry costs
-     nothing that day. Offer the guided tour instead: its value is the guide. */
+     nothing that day. Offer the guided tour instead. Its price includes a paid
+     entry ticket, so the card title must not suggest "free entry + guide". */
   const isFreeEntryPost = slug === "uffizi-gallery-free-sundays-2026";
   const ctaProps = isFreeEntryPost
     ? {
         type: "tour" as const,
-        title: c.ctaTourTitle,
-        price: "49",
-        duration: "2 hours",
-        includes: "Licensed art historian",
-        link: "https://www.getyourguide.com/florence-l32/florence-uffizi-gallery-guided-tour-with-vasari-corridor-t1142368/?partner_id=Z35Q282&utm_medium=online_publisher&cmp=visit_uffizi_tour_page",
+        title: guidedTour.bookingCtaTop,
+        price: guidedTourPrice(locale),
+        duration: guidedTour.tourDetails.duration.value,
+        includes: guidedTour.tourDetails.includes.value,
+        link: guidedTourLink(locale),
       }
     : {
         type: "tickets" as const,

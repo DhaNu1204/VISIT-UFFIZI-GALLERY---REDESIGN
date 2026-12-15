@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import BookingCard from "@/components/ui/BookingCard";
+import { guidedTourLink, guidedTourPrice } from "@/lib/links";
+import { getToursGuidedContent } from "@/data/content/tours-guided";
 import ArtistInfoBox from "@/components/ui/ArtistInfoBox";
 import FAQ from "@/components/ui/FAQ";
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
@@ -11,6 +13,16 @@ import JsonLd from "@/components/seo/JsonLd";
 import { getLocalizedArtists, getLocalizedArtistBySlug, getAllArtistSlugs } from "@/data/artists";
 import { getArtistsPageContent } from "@/data/content/artists-page";
 import { routing } from "@/i18n/routing";
+
+/** Artists whose works the guided tour (Bokun 1324950) stops at. */
+const ARTISTS_ON_TOUR = [
+  "giotto",
+  "sandro-botticelli",
+  "leonardo-da-vinci",
+  "michelangelo",
+  "raphael",
+  "titian",
+];
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -66,6 +78,8 @@ export default async function ArtistPage({ params }: Props) {
   const c = getArtistsPageContent(locale);
 
   // Find related artists (exclude current)
+  const guidedTour = getToursGuidedContent(locale);
+  const tour = guidedTour.tourDetails;
   const related = getLocalizedArtists(locale)
     .filter((a) => a.slug !== slug)
     .slice(0, 4);
@@ -144,11 +158,15 @@ export default async function ArtistPage({ params }: Props) {
         {/* CTA */}
         <BookingCard
           type="tour"
-          title={`${c.ctaDetailPrefix}${artist.name}${c.ctaDetailSuffix}`}
-          price="49"
-          duration="2 hours"
-          includes="Reserved timed entry, licensed art historian"
-          link="https://www.getyourguide.com/florence-l32/florence-uffizi-gallery-guided-tour-with-vasari-corridor-t1142368/?partner_id=Z35Q282&utm_medium=online_publisher&cmp=visit_uffizi_tour_page"
+          title={
+            ARTISTS_ON_TOUR.includes(slug)
+              ? `${c.ctaDetailPrefix}${artist.name}${c.ctaDetailSuffix}`
+              : guidedTour.bookingCtaTop
+          }
+          price={guidedTourPrice(locale)}
+          duration={tour.duration.value}
+          includes={tour.includes.value}
+          link={guidedTourLink(locale)}
         />
 
         {/* FAQ */}

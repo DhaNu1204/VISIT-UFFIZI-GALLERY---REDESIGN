@@ -44,7 +44,7 @@ const en: TicketsContent = {
     options: [
       {
         h3: "1. Online Pre-Booking (Recommended)",
-        p: "Book through an independent local agency to get a reserved timed-entry ticket with a digital audio guide. You'll receive a QR code by email — show it on your phone or print it, there's nothing to collect. Walk straight to Door 1 at your reserved time, pass the short security check, and you're in. Available up to several months in advance, and I strongly recommend booking at least 2 weeks ahead during spring and summer.",
+        p: "Book through a local agency to get a reserved timed-entry ticket with a digital audio guide. You'll receive a QR code by email — show it on your phone or print it, there's nothing to collect. Walk straight to Door 1 at your reserved time, pass the short security check, and you're in. Available up to several months in advance, and I strongly recommend booking at least 2 weeks ahead during spring and summer.",
       },
       {
         h3: "2. Official Website (b-ticket.com/uffizi)",
@@ -92,7 +92,7 @@ const en: TicketsContent = {
     },
     {
       q: "Can I get a refund on Uffizi tickets?",
-      a: "Most pre-booked tickets offer free cancellation up to 24 hours before your visit. Check the cancellation policy when booking. Official museum tickets from b-ticket.com are generally non-refundable.",
+      a: "No. The timed-entry ticket sold on this site is non-refundable, and its date and time can't be changed after booking. Official museum tickets from b-ticket.com are generally non-refundable too. Other sellers set their own terms, so check the conditions before you pay.",
     },
     {
       q: "Is the Uffizi ever free?",
@@ -126,7 +126,7 @@ const it: TicketsContent = {
     options: [
       {
         h3: "1. Prenotazione Online (Consigliata)",
-        p: "Prenota tramite un'agenzia locale indipendente per ottenere un biglietto con ingresso a orario prestabilito e audioguida digitale. Riceverai un QR code via email — mostralo sul telefono o stampalo, non c'è nulla da ritirare. Vai direttamente alla Porta 1 all'orario prenotato, supera il rapido controllo di sicurezza e sei dentro. Disponibile con mesi di anticipo: consiglio di prenotare almeno 2 settimane prima in primavera e in estate.",
+        p: "Prenota tramite un'agenzia locale per ottenere un biglietto con ingresso a orario prestabilito e audioguida digitale. Riceverai un QR code via email — mostralo sul telefono o stampalo, non c'è nulla da ritirare. Vai direttamente alla Porta 1 all'orario prenotato, supera il rapido controllo di sicurezza e sei dentro. Disponibile con mesi di anticipo: consiglio di prenotare almeno 2 settimane prima in primavera e in estate.",
       },
       {
         h3: "2. Sito Ufficiale (b-ticket.com/uffizi)",
@@ -174,7 +174,7 @@ const it: TicketsContent = {
     },
     {
       q: "Posso ottenere un rimborso sui biglietti degli Uffizi?",
-      a: "La maggior parte dei biglietti prenotati offre la cancellazione gratuita fino a 24 ore prima della visita. Verifica le condizioni di cancellazione al momento della prenotazione. I biglietti ufficiali del museo da b-ticket.com sono generalmente non rimborsabili.",
+      a: "No. Il biglietto a orario prestabilito venduto su questo sito non è rimborsabile, e data e orario non si possono cambiare dopo la prenotazione. Anche i biglietti ufficiali del museo da b-ticket.com sono generalmente non rimborsabili. Altri venditori hanno condizioni proprie: controllale prima di pagare.",
     },
     {
       q: "Gli Uffizi sono mai gratuiti?",
@@ -208,7 +208,7 @@ const de: TicketsContent = {
     options: [
       {
         h3: "1. Online-Vorausbuchung (Empfohlen)",
-        p: "Buchen Sie über eine unabhängige lokale Agentur ein Ticket mit Zeitfenster und digitalem Audioguide. Sie erhalten einen QR-Code per E-Mail — zeigen Sie ihn auf dem Handy vor oder drucken Sie ihn aus, es muss nichts abgeholt werden. Gehen Sie zu Ihrer reservierten Zeit direkt zu Eingang 1, passieren Sie die kurze Sicherheitskontrolle, und schon sind Sie drin. Buchbar bis zu mehrere Monate im Voraus — in der Frühlings- und Sommersaison empfehle ich, mindestens 2 Wochen vorher zu buchen.",
+        p: "Buchen Sie über eine lokale Agentur ein Ticket mit Zeitfenster und digitalem Audioguide. Sie erhalten einen QR-Code per E-Mail — zeigen Sie ihn auf dem Handy vor oder drucken Sie ihn aus, es muss nichts abgeholt werden. Gehen Sie zu Ihrer reservierten Zeit direkt zu Eingang 1, passieren Sie die kurze Sicherheitskontrolle, und schon sind Sie drin. Buchbar bis zu mehrere Monate im Voraus — in der Frühlings- und Sommersaison empfehle ich, mindestens 2 Wochen vorher zu buchen.",
       },
       {
         h3: "2. Offizielle Website (b-ticket.com/uffizi)",
@@ -256,7 +256,7 @@ const de: TicketsContent = {
     },
     {
       q: "Kann ich Uffizi-Tickets stornieren?",
-      a: "Die meisten vorab gebuchten Tickets bieten eine kostenlose Stornierung bis 24 Stunden vor dem Besuch. Prüfen Sie die Stornierungsbedingungen bei der Buchung. Offizielle Museumstickets über b-ticket.com sind in der Regel nicht erstattungsfähig.",
+      a: "Nein. Das auf dieser Website verkaufte Ticket mit Zeitfenster ist nicht erstattungsfähig, und Datum und Uhrzeit können nach der Buchung nicht geändert werden. Auch offizielle Museumstickets über b-ticket.com sind in der Regel nicht erstattungsfähig. Andere Anbieter haben eigene Bedingungen: Prüfen Sie diese vor der Zahlung.",
     },
     {
       q: "Gibt es freien Eintritt in die Uffizien?",
@@ -290,7 +290,7 @@ const fr: TicketsContent = {
     options: [
       {
         h3: "1. Reservation en Ligne (Recommande)",
-        p: "Réservez auprès d'une agence locale indépendante pour obtenir un billet à horaire réservé avec audioguide numérique. Vous recevrez un QR code par e-mail — montrez-le sur votre téléphone ou imprimez-le, il n'y a rien à retirer. Rendez-vous directement à la Porte 1 à l'heure réservée, passez le rapide contrôle de sécurité et vous êtes à l'intérieur. Disponible plusieurs mois à l'avance : je recommande vivement de réserver au moins 2 semaines avant au printemps et en été.",
+        p: "Réservez auprès d'une agence locale pour obtenir un billet à horaire réservé avec audioguide numérique. Vous recevrez un QR code par e-mail — montrez-le sur votre téléphone ou imprimez-le, il n'y a rien à retirer. Rendez-vous directement à la Porte 1 à l'heure réservée, passez le rapide contrôle de sécurité et vous êtes à l'intérieur. Disponible plusieurs mois à l'avance : je recommande vivement de réserver au moins 2 semaines avant au printemps et en été.",
       },
       {
         h3: "2. Site Officiel (b-ticket.com/uffizi)",
@@ -338,7 +338,7 @@ const fr: TicketsContent = {
     },
     {
       q: "Peut-on obtenir un remboursement des billets des Offices ?",
-      a: "La plupart des billets reserves offrent une annulation gratuite jusqu'a 24 heures avant la visite. Verifiez les conditions d'annulation lors de la reservation. Les billets officiels du musee achetes sur b-ticket.com sont generalement non remboursables.",
+      a: "Non. Le billet a horaire reserve vendu sur ce site n'est pas remboursable, et sa date et son horaire ne peuvent pas etre modifies apres la reservation. Les billets officiels du musee achetes sur b-ticket.com ne sont generalement pas remboursables non plus. Les autres vendeurs ont leurs propres conditions : verifiez-les avant de payer.",
     },
     {
       q: "Les Offices sont-ils parfois gratuits ?",
@@ -372,7 +372,7 @@ const es: TicketsContent = {
     options: [
       {
         h3: "1. Reserva Online (Recomendado)",
-        p: "Reserva a través de una agencia local independiente para obtener una entrada con hora reservada y audioguía digital. Recibirás un código QR por correo electrónico — muéstralo en tu móvil o imprímelo, no hay nada que recoger. Ve directamente a la Puerta 1 a tu hora reservada, pasa el breve control de seguridad y ya estás dentro. Disponible con meses de antelación: recomiendo encarecidamente reservar al menos 2 semanas antes en primavera y verano.",
+        p: "Reserva a través de una agencia local para obtener una entrada con hora reservada y audioguía digital. Recibirás un código QR por correo electrónico — muéstralo en tu móvil o imprímelo, no hay nada que recoger. Ve directamente a la Puerta 1 a tu hora reservada, pasa el breve control de seguridad y ya estás dentro. Disponible con meses de antelación: recomiendo encarecidamente reservar al menos 2 semanas antes en primavera y verano.",
       },
       {
         h3: "2. Web Oficial (b-ticket.com/uffizi)",
@@ -420,7 +420,7 @@ const es: TicketsContent = {
     },
     {
       q: "Se puede obtener un reembolso de las entradas de los Uffizi?",
-      a: "La mayoria de las entradas reservadas ofrecen cancelacion gratuita hasta 24 horas antes de la visita. Consulta las condiciones de cancelacion al reservar. Las entradas oficiales del museo en b-ticket.com generalmente no son reembolsables.",
+      a: "No. La entrada con hora reservada que se vende en este sitio no es reembolsable, y la fecha y la hora no se pueden cambiar despues de reservar. Las entradas oficiales del museo en b-ticket.com tampoco suelen ser reembolsables. Otros vendedores tienen sus propias condiciones: consultalas antes de pagar.",
     },
     {
       q: "Los Uffizi son alguna vez gratuitos?",

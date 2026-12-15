@@ -31,7 +31,7 @@ const en: PrivacyContent = {
   "lastUpdated": "Last updated: 15 December 2026",
   "disclaimer": {
     "title": "Important notice",
-    "text": "This website is run by Dhanushka Gunawardana, Florence, Italy (contact: contact@florencewithlocals.com). VisitUffizi.com is an independent website and NOT the official website of the Uffizi Galleries. Uffizi ticket products shown on this site are sold by the independent travel agency Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italy, VAT IT07564730484); some tours are booked through partners who pay a commission."
+    "text": "This website is run by Dhanushka Gunawardana, Florence, Italy (contact: contact@florencewithlocals.com). VisitUffizi.com is a website and NOT the official website of the Uffizi Galleries. Uffizi ticket products shown on this site are sold by the travel agency Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italy, VAT IT07564730484); some tours are booked through partners who pay a commission."
   },
   "sections": [
     {
@@ -131,7 +131,7 @@ const it: PrivacyContent = {
   "lastUpdated": "Ultimo aggiornamento: 15 dicembre 2026",
   "disclaimer": {
     "title": "Avviso importante",
-    "text": "Questo sito è gestito da Dhanushka Gunawardana, Firenze (contatto: contact@florencewithlocals.com). VisitUffizi.com è un sito indipendente e NON è il sito ufficiale delle Gallerie degli Uffizi. I prodotti biglietto per gli Uffizi presenti sul sito sono venduti dall'agenzia di viaggi indipendente Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Firenze (FI), P.IVA IT07564730484); alcuni tour si prenotano tramite partner che ci riconoscono una commissione."
+    "text": "Questo sito è gestito da Dhanushka Gunawardana, Firenze (contatto: contact@florencewithlocals.com). VisitUffizi.com è un sito e NON è il sito ufficiale delle Gallerie degli Uffizi. I prodotti biglietto per gli Uffizi presenti sul sito sono venduti dall'agenzia di viaggi Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Firenze (FI), P.IVA IT07564730484); alcuni tour si prenotano tramite partner che ci riconoscono una commissione."
   },
   "sections": [
     {
@@ -231,7 +231,7 @@ const de: PrivacyContent = {
   "lastUpdated": "Zuletzt aktualisiert: 15. Dezember 2026",
   "disclaimer": {
     "title": "Wichtiger Hinweis",
-    "text": "Diese Website wird von Dhanushka Gunawardana, Florenz, Italien, betrieben (Kontakt: contact@florencewithlocals.com). VisitUffizi.com ist eine unabhängige Website und NICHT die offizielle Website der Uffizien. Die hier angezeigten Uffizien-Ticketprodukte verkauft das unabhängige Reisebüro Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florenz (FI), Italien, USt-IdNr. IT07564730484); einige Touren werden über Partner gebucht, die uns eine Provision zahlen."
+    "text": "Diese Website wird von Dhanushka Gunawardana, Florenz, Italien, betrieben (Kontakt: contact@florencewithlocals.com). VisitUffizi.com ist eine Website und NICHT die offizielle Website der Uffizien. Die hier angezeigten Uffizien-Ticketprodukte verkauft das Reisebüro Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florenz (FI), Italien, USt-IdNr. IT07564730484); einige Touren werden über Partner gebucht, die uns eine Provision zahlen."
   },
   "sections": [
     {
@@ -331,7 +331,7 @@ const fr: PrivacyContent = {
   "lastUpdated": "Dernière mise à jour : 15 décembre 2026",
   "disclaimer": {
     "title": "Avis important",
-    "text": "Ce site est exploité par Dhanushka Gunawardana, Florence, Italie (contact : contact@florencewithlocals.com). VisitUffizi.com est un site indépendant et n'est PAS le site officiel de la Galerie des Offices. Les billets pour les Offices présentés sur ce site sont vendus par l'agence de voyages indépendante Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italie, n° TVA IT07564730484) ; certaines visites sont réservées via des partenaires qui nous versent une commission."
+    "text": "Ce site est exploité par Dhanushka Gunawardana, Florence, Italie (contact : contact@florencewithlocals.com). VisitUffizi.com est un site et n'est PAS le site officiel de la Galerie des Offices. Les billets pour les Offices présentés sur ce site sont vendus par l'agence de voyages Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florence (FI), Italie, n° TVA IT07564730484) ; certaines visites sont réservées via des partenaires qui nous versent une commission."
   },
   "sections": [
     {
@@ -431,7 +431,7 @@ const es: PrivacyContent = {
   "lastUpdated": "Última actualización: 15 de diciembre de 2026",
   "disclaimer": {
     "title": "Aviso importante",
-    "text": "Este sitio web lo gestiona Dhanushka Gunawardana, Florencia, Italia (contacto: contact@florencewithlocals.com). VisitUffizi.com es un sitio independiente y NO es el sitio oficial de las Galerías Uffizi. Los productos de entrada a los Uffizi de este sitio los vende la agencia de viajes independiente Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florencia (FI), Italia, NIF-IVA IT07564730484); algunos tours se reservan a través de socios que nos pagan una comisión."
+    "text": "Este sitio web lo gestiona Dhanushka Gunawardana, Florencia, Italia (contacto: contact@florencewithlocals.com). VisitUffizi.com es un sitio y NO es el sitio oficial de las Galerías Uffizi. Los productos de entrada a los Uffizi de este sitio los vende la agencia de viajes Florence With Locals S.r.l. (Via Taddea 35/R, 50123 Florencia (FI), Italia, NIF-IVA IT07564730484); algunos tours se reservan a través de socios que nos pagan una comisión."
   },
   "sections": [
     {

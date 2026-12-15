@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { setRequestLocale } from "next-intl/server";
 import BookingCard from "@/components/ui/BookingCard";
+import { guidedTourLink, guidedTourPrice } from "@/lib/links";
+import { getToursGuidedContent } from "@/data/content/tours-guided";
 import Breadcrumbs from "@/components/layout/Breadcrumbs";
 import Hreflang from "@/components/seo/Hreflang";
 import { getLocalizedArtists } from "@/data/artists";
@@ -47,6 +49,8 @@ export default async function ArtistsPage({ params }: Props) {
   setRequestLocale(locale);
   const c = getArtistsPageContent(locale);
   const localizedArtists = getLocalizedArtists(locale);
+  const guidedTour = getToursGuidedContent(locale);
+  const tour = guidedTour.tourDetails;
 
   return (
     <>
@@ -102,10 +106,10 @@ export default async function ArtistsPage({ params }: Props) {
       <div className="mx-auto max-w-[720px] px-4 pb-12">
         <BookingCard
           type="tour"
-          title={c.ctaTitle}
-          price="49"
-          duration="2 hours"
-          link="https://www.getyourguide.com/florence-l32/florence-uffizi-gallery-guided-tour-with-vasari-corridor-t1142368/?partner_id=Z35Q282&utm_medium=online_publisher&cmp=visit_uffizi_tour_page"
+          title={guidedTour.bookingCtaTop}
+          price={guidedTourPrice(locale)}
+          duration={tour.duration.value}
+          link={guidedTourLink(locale)}
         />
       </div>
     </>

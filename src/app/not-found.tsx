@@ -109,7 +109,7 @@ export default function NotFound() {
           }}
         >
           <p style={{ margin: "0 0 0.5rem" }}>
-            Visit Uffizi is an independent information website. It is NOT the
+            Visit Uffizi is a information website. It is NOT the
             official website of the Uffizi Galleries or of their ticket office
             (b-ticket.com/uffizi).
           </p>
