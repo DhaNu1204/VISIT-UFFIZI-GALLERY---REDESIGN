@@ -106,6 +106,15 @@ function deleteAnalyticsCookies() {
     });
 }
 
+/**
+ * When a visitor makes or changes a choice, Google's CMP sends the TCF event
+ * "useractioncomplete" about 10-30 ms BEFORE it updates the values returned by
+ * getGoogleConsentModeValues() (measured on the live site, 23 Dec 2026).
+ * Reading them once at the event returns the previous choice, so they are read
+ * again at these delays (ms). Evaluating twice with the same value does nothing.
+ */
+const RECHECK_DELAYS = [50, 200, 1000, 3000];
+
 let started = false;
 let reloading = false;
 
@@ -166,6 +175,10 @@ export function startConsentHandling() {
       w.clarity?.("consentv2", { ad_Storage: "denied", analytics_Storage: "denied" });
       deleteAnalyticsCookies();
       reloadOnce();
+    } else if (!allowed) {
+      // No consent and nothing loaded: remove analytics cookies left over from
+      // an earlier visit (e.g. consent withdrawn before this was handled).
+      deleteAnalyticsCookies();
     }
   };
 
@@ -196,7 +209,9 @@ export function startConsentHandling() {
           return;
         evaluateGyg(tcData);
         // Re-read consent mode values after a new choice (e.g. withdrawal).
-        if (tcData.eventStatus === "useractioncomplete") evaluateAnalytics();
+        if (tcData.eventStatus === "useractioncomplete") {
+          RECHECK_DELAYS.forEach((ms) => setTimeout(evaluateAnalytics, ms));
+        }
       });
     },
   });
